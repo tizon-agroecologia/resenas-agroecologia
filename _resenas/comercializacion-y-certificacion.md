@@ -1,5 +1,5 @@
 ---
-title: "¿Cómo vender alimentos agroecológicos a un precio justo y con garantías para quien compra?"
+title: "¿Cómo vender alimentos agroecológicos a un precio justo y con garantías para quien compra? (2018-2021)"
 enfoque: investigacion
 respuesta: "Los trabajos muestran un camino común: vender cerca, sin intermediarios o con organizaciones aliadas, y agregar valor en el lugar. En Cruz del Eje, la venta de bolsones a través de sindicatos dio a los productores un ingreso semanal y un precio más estable, y a las familias un ahorro frente al supermercado. Para garantizar que el producto es agroecológico se proponen sistemas participativos, en los que controlan productores, consumidores e instituciones. En estos casos, esos sistemas recién empezaban."
 autores:                       # quien escribe la RESEÑA
@@ -33,6 +33,8 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: 2020
     titulo: "Algodón agroecológico: valor agregado y comercialización"
     publicacion: "INTA, EEA Santiago del Estero"
+licencia: "CC BY 4.0"
+licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true
 ---
 

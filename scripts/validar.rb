@@ -63,6 +63,11 @@ Dir["_resenas/*.md"].sort.each do |ruta|
   (del_tema - obras.map { |o| o["archivo"] }).each { |a| error.("falta en 'obras' el trabajo del tema: #{a}") }
   (obras.map { |o| o["archivo"] } - del_tema).each { |a| error.("la obra #{a} no figura en el tema en _data/trabajos.yml") }
 
+  # El título termina con los años del trabajo más viejo y del más nuevo.
+  anios = obras.map { |o| o["anio"].to_s[/\d{4}/] }.compact
+  rango = "(#{anios.min}-#{anios.max})"
+  error.("el título debe terminar con #{rango}") unless anios.empty? || d["title"].to_s.end_with?(rango)
+
   autores = d["autores"]
   if autores.is_a?(Array) && autores.any?
     autores.each do |a|

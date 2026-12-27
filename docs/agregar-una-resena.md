@@ -5,7 +5,7 @@ Hay una reseña por tema. Reúne todos los trabajos del tema y responde una sola
 1. Confirmar que los trabajos son de agroecología y producidos por INTA, y que figuran en `_data/trabajos.yml` con ese `tema`. Pueden ser de cualquier fecha.
 2. Si el tema es nuevo, copiar `plantillas/tema.md` a `_temas/nombre-del-tema.md` y completarlo.
 3. Copiar `plantillas/resena.md` a `_resenas/nombre-del-tema.md`, con el mismo nombre que la ficha del tema. Ese nombre forma la dirección de la página: `/resenas/nombre-del-tema/`.
-4. Escribir la pregunta en `title`, su tipo en `enfoque` (`investigacion` o `iap`) y la respuesta breve en `respuesta`.
+4. Escribir la pregunta en `title`, seguida del rango de años de los trabajos, del más viejo al más nuevo, por ejemplo `(2012-2021)`. Completar su tipo en `enfoque` (`investigacion` o `iap`) y la respuesta breve en `respuesta`.
 5. Completar `autores` con quien escribe la reseña y `obras` con los datos de cada trabajo.
 6. Escribir el texto ordenado por prácticas o aspectos, no trabajo por trabajo. Cada afirmación lleva su cita con la clave de la obra: `([Apellido, 2000](#apellido-2000))`.
 7. Mientras se revisa, dejar `borrador: true`: la página se ve con un aviso y los buscadores no la indexan. Quitar esa línea al publicarla.

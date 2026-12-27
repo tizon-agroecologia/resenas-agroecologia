@@ -18,3 +18,7 @@ Reseñas de los trabajos de agroecología producidos por INTA, una por tema, jun
 - [Agregar una reseña](docs/agregar-una-resena.md)
 - [Agregar un documento o un apartado](docs/agregar-un-documento.md)
 - [Puesta en marcha y Zenodo](docs/puesta-en-marcha.md)
+
+## Licencia
+
+Las reseñas (`_resenas/`) tienen licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Los documentos de `originales/` conservan su autoría y sus propias condiciones, y esa licencia no los alcanza.

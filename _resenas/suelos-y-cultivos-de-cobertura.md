@@ -1,5 +1,5 @@
 ---
-title: "¿Cómo recuperar la fertilidad del suelo y qué lugar tienen los cultivos de cobertura?"
+title: "¿Cómo recuperar la fertilidad del suelo y qué lugar tienen los cultivos de cobertura? (2010-2022)"
 enfoque: investigacion
 respuesta: "El suelo mejora cuando está cubierto, tiene raíces vivas la mayor parte del año y recibe residuos variados. Los cultivos de cobertura ayudan a lograrlo: reducen las malezas, aportan materia orgánica y, si son leguminosas, nitrógeno. No rinden igual en todos lados. El agua que consumen puede faltarle al cultivo siguiente en años secos, y sus efectos sobre el suelo suelen aparecer despacio y en los primeros centímetros."
 autores:                       # quien escribe la RESEÑA
@@ -57,6 +57,8 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: 2017
     titulo: "Impacto de agroquímicos sobre la contaminación de suelos y aguas"
     publicacion: "Presentación. INTA, EEA Balcarce"
+licencia: "CC BY 4.0"
+licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true
 ---
 

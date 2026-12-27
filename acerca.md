@@ -19,6 +19,10 @@ Los documentos originales se pueden abrir desde el sitio y conservan su autoría
 
 Las reseñas no reemplazan a los trabajos originales. Cada afirmación cita el suyo, y al final figura la lista completa, con enlace cuando está disponible.
 
+## Licencia
+
+Las reseñas se pueden usar y compartir con la licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), citando a su autor. Esa licencia no alcanza a los documentos originales, que conservan las condiciones de cada uno.
+
 ## Dónde está cada cosa
 
 - **GitHub** guarda los originales y los textos de las reseñas, organizados por tema, y el historial de cambios.

@@ -1,5 +1,5 @@
 ---
-title: "¿Qué aportan los árboles, las abejas y la vegetación nativa a la producción?"
+title: "¿Qué aportan los árboles, las abejas y la vegetación nativa a la producción? (2013-2019)"
 enfoque: investigacion
 respuesta: "Aportan sombra, forraje, madera, miel, polinización y refugio para insectos benéficos. El mejor dato productivo viene de Tucumán, donde las vaquillonas produjeron más carne por hectárea con algarrobos que en pastura sola, incluso con sequía. El principal obstáculo es el comienzo: en el sudoeste bonaerense se perdió por sequía una parte importante de los árboles plantados. La biodiversidad tampoco resuelve todo por sí sola, y algunos trabajos muestran también sus costos."
 autores:                       # quien escribe la RESEÑA
@@ -59,6 +59,8 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: "2013, a confirmar"
     titulo: "Investigación, desarrollo tecnológico e innovación para la competitividad de la cadena apícola"
     publicacion: "Presentación. INTA, Programa Nacional Apícola"
+licencia: "CC BY 4.0"
+licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true
 ---
 

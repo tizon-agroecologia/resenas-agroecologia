@@ -1,5 +1,5 @@
 ---
-title: "¿Qué hace falta para producir alimentos sin agroquímicos alrededor de las ciudades?"
+title: "¿Qué hace falta para producir alimentos sin agroquímicos alrededor de las ciudades? (2013-2022)"
 enfoque: investigacion
 respuesta: "Hace falta más que técnica. Un lote de papa en Traslasierra mostró que se puede producir bien sin agroquímicos, pero hay pocos ensayos con rendimientos y costos. Los trabajos coinciden en que la continuidad de la producción depende también del acceso a la tierra, de mercados propios, de ordenar el territorio y de que vecinos, productores y municipio acuerden las reglas. Prohibir las aplicaciones cerca de los pueblos, sin ofrecer alternativas, no alcanza."
 autores:                       # quien escribe la RESEÑA
@@ -94,6 +94,8 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: 2017
     titulo: "Desarrollo web de un semáforo indicador de condiciones climáticas necesarias para una correcta aplicación de agroquímicos"
     publicacion: "Póster. INTA, región del Alto Valle de Río Negro y Neuquén"
+licencia: "CC BY 4.0"
+licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true
 ---
 

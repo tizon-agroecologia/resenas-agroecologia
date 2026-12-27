@@ -1,5 +1,5 @@
 ---
-title: "¿Pregunta que responde la reseña?"
+title: "¿Pregunta que responde la reseña? (2012-2021)"   # al final, años del trabajo más viejo y del más nuevo
 enfoque: investigacion         # investigacion, o iap (investigación-acción participativa)
 respuesta: "Respuesta breve, en dos o tres frases."
 autores:                       # quien escribe la RESEÑA
@@ -21,8 +21,8 @@ obras:                         # TODOS los trabajos del tema, tal como figuran e
     # doi: 10.0000/xxxx
     # licencia: "CC BY-NC-SA 4.0"   # la que indique la ficha de ese trabajo
 borrador: true                 # quitar esta línea al publicar: mientras esté, los buscadores no la indexan
-# licencia: "CC BY 4.0"           # licencia de la RESEÑA
-# licencia_url: "https://creativecommons.org/licenses/by/4.0/"
+licencia: "CC BY 4.0"             # licencia de la RESEÑA
+licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 # pdf: nombre-de-la-resena.pdf    # PDF de la reseña, en resenas/nombre-de-la-resena/
 # doi: 10.5281/zenodo.0000000     # DOI de la RESEÑA que reúne todas las versiones
 # versiones:

@@ -30,16 +30,16 @@ Dir["_resenas/*.md"].sort.each do |ruta|
   File.write("zenodo/#{nombre}.md", <<~FICHA)
     # #{datos['title']}
 
-    #{datos['borrador'] ? '**Todavía es un borrador: no cargar en Zenodo hasta que esté aprobado.**' : 'Aprobada para publicar.'}
+    #{datos['borrador'] ? '**Todavía es un borrador.** El DOI se puede reservar ahora; publicar, recién cuando esté aprobado.' : 'Aprobada para publicar.'}
 
     | Campo en Zenodo | Qué poner |
     |---|---|
-    | Archivo (Files) | PDF de la reseña, con su DOI reservado |
-    | DOI | Elegir **No** y pulsar **Get a DOI now!** |
+    | Archivo (Files) | El PDF de la reseña, ya con su DOI |
+    | DOI reservado | #{datos['doi'] || '`10.5281/zenodo.` ______ (elegir **No** y pulsar **Get a DOI now!**)'} |
     | Tipo (Resource type) | Publication / Other |
     | Título (Title) | #{datos['title']} |
     | Fecha (Publication date) | El día en que se publica |
-    | Licencia (License) | #{datos['licencia'] || 'PENDIENTE: falta elegirla'} |
+    | Licencia (License) | #{datos['licencia'] == 'CC BY 4.0' ? 'Creative Commons Attribution 4.0 International (CC BY 4.0)' : datos['licencia'] || 'PENDIENTE: falta elegirla'} |
     | Idioma (Languages) | Spanish |
     | Visibilidad (Visibility) | Public |
 

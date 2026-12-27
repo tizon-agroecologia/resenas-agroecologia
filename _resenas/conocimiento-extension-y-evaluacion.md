@@ -1,5 +1,5 @@
 ---
-title: "¿Cómo se construye y se comparte el conocimiento que necesita la transición agroecológica, y cómo se evalúan sus resultados?"
+title: "¿Cómo se construye y se comparte el conocimiento que necesita la transición agroecológica, y cómo se evalúan sus resultados? (2006-2022)"
 enfoque: investigacion
 respuesta: "Los trabajos coinciden en que ese conocimiento no se transfiere ya hecho: se construye entre productores, técnicos e investigadores, a partir de problemas concretos y en los propios campos. Avanza cuando hay ensayos que se pueden ver, grupos que se sostienen y asesores convencidos. Se frena cuando faltan insumos o control de las normas, y cuando se deja afuera a las mujeres. La evaluación es el punto débil: hay métodos con indicadores probados en varios sistemas, pero pocas experiencias midieron sus efectos en el tiempo."
 autores:                       # quien escribe la RESEÑA
@@ -148,6 +148,8 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: "2010, a confirmar"
     titulo: "El acceso de las mujeres rurales a las innovaciones tecnológicas"
     publicacion: "INTA"
+licencia: "CC BY 4.0"
+licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true
 ---
 

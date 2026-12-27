@@ -1,5 +1,5 @@
 ---
-title: "¿Se pueden manejar las plagas hortícolas sin agroquímicos?"
+title: "¿Se pueden manejar las plagas hortícolas sin agroquímicos? (2015-2020)"
 enfoque: investigacion
 respuesta: "En parte. Los trabajos muestran que se pueden reducir mucho las aplicaciones de insecticidas, pero ninguno demuestra, con datos de rendimiento, que se pueda prescindir de todos los agroquímicos. En un invernadero de tomate de Concordia, las aplicaciones de insecticidas bajaron de 20 a 6 en tres campañas, mientras que las de fungicidas casi no cambiaron. Las otras alternativas ensayadas son promisorias, pero se apoyan en ensayos chicos."
 autores:                       # quien escribe la RESEÑA
@@ -48,6 +48,8 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: "2017, a confirmar"
     titulo: "Capítulo VI: Aportes de la agroecología para evitar el uso de agroquímicos"
     publicacion: "INTA, EEA AMBA"
+licencia: "CC BY 4.0"
+licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true
 ---
 

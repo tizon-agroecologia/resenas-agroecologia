@@ -1,5 +1,5 @@
 ---
-title: "¿Puede la agricultura extensiva pasar a la agroecología sin perder rentabilidad?"
+title: "¿Puede la agricultura extensiva pasar a la agroecología sin perder rentabilidad? (2011-2022)"
 enfoque: investigacion
 respuesta: "En varios casos, sí, aunque no en todos. En Barrow, Bragado y Basavilbaso el margen bruto del planteo agroecológico igualó o superó al convencional, sobre todo porque bajaron los costos, no porque se cosechara más. En San Salvador (Entre Ríos) el margen fue menor por las malezas, y en Marcos Juárez el cálculo económico favoreció al planteo tradicional. Son pocos sitios, casi todos seguidos durante pocos años."
 autores:                       # quien escribe la RESEÑA
@@ -100,6 +100,8 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: "2015, a confirmar"
     titulo: "Relevamiento de prácticas productivas agrícolas en producción orgánica extensiva"
     publicacion: "Póster. INTA, AER Carhué, EEA Bordenave"
+licencia: "CC BY 4.0"
+licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true
 ---
 

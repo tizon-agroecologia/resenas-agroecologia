@@ -1,15 +1,15 @@
-# ¿Qué hace falta para producir alimentos sin agroquímicos alrededor de las ciudades?
+# ¿Qué hace falta para producir alimentos sin agroquímicos alrededor de las ciudades? (2013-2022)
 
-**Todavía es un borrador: no cargar en Zenodo hasta que esté aprobado.**
+**Todavía es un borrador.** El DOI se puede reservar ahora; publicar, recién cuando esté aprobado.
 
 | Campo en Zenodo | Qué poner |
 |---|---|
-| Archivo (Files) | PDF de la reseña, con su DOI reservado |
-| DOI | Elegir **No** y pulsar **Get a DOI now!** |
+| Archivo (Files) | El PDF de la reseña, ya con su DOI |
+| DOI reservado | `10.5281/zenodo.` ______ (elegir **No** y pulsar **Get a DOI now!**) |
 | Tipo (Resource type) | Publication / Other |
-| Título (Title) | ¿Qué hace falta para producir alimentos sin agroquímicos alrededor de las ciudades? |
+| Título (Title) | ¿Qué hace falta para producir alimentos sin agroquímicos alrededor de las ciudades? (2013-2022) |
 | Fecha (Publication date) | El día en que se publica |
-| Licencia (License) | PENDIENTE: falta elegirla |
+| Licencia (License) | Creative Commons Attribution 4.0 International (CC BY 4.0) |
 | Idioma (Languages) | Spanish |
 | Visibilidad (Visibility) | Public |
 
