@@ -6,7 +6,7 @@ El DOI es solo para las siete reseñas. Los documentos de INTA conservan su auto
 
 ## Antes de empezar
 
-- Los DOI ya están reservados y anotados en cada ficha. Empiezan a funcionar cuando se publica el registro. Para **publicar**, primero hay que aprobar la reseña y quitar `borrador: true`.
+- Los DOI ya están reservados y anotados en cada ficha. Empiezan a funcionar cuando se publica el registro. Para **publicar**, primero hay que aprobar la reseña. Después de publicarla, quitar `doi_reservado: true` de la reseña.
 - La licencia de las reseñas es CC BY 4.0. No alcanza a los documentos originales.
 - El título termina con el rango de años de los trabajos reseñados, del más viejo al más nuevo.
 - No activar la conexión automática entre GitHub y Zenodo: archivaría todo el repositorio, con los originales.

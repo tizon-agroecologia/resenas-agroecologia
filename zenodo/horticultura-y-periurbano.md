@@ -1,6 +1,6 @@
 # ¿Qué hace falta para producir alimentos sin agroquímicos alrededor de las ciudades? (2013-2022)
 
-**Todavía es un borrador.** Publicar en Zenodo recién cuando esté aprobada la reseña.
+**Sin publicar en Zenodo.** Publicar recién cuando esté aprobado el texto: después no se puede borrar.
 
 | Campo en Zenodo | Qué poner |
 |---|---|

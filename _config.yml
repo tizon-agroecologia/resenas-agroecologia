@@ -16,6 +16,8 @@ collections:
   apartados:
     output: true
     permalink: /apartados/:name/
+  documentos:               # las crea scripts/capa_ia.rb; no se editan
+    output: true
 
 defaults:
   - scope: { path: "", type: temas }
@@ -26,4 +28,4 @@ defaults:
     values: { layout: apartado }
 
 markdown: kramdown
-exclude: [README.md, originales/README.md, docs, plantillas, scripts, zenodo, Gemfile, Gemfile.lock, vendor, LICENSE]
+exclude: [README.md, textos, originales/README.md, docs, plantillas, scripts, zenodo, Gemfile, Gemfile.lock, vendor, LICENSE]

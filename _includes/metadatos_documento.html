@@ -1,0 +1,29 @@
+{%- assign d = site.data.trabajos | where: "ficha", page.ficha | first %}{% unless d %}{% assign d = site.data.materiales | where: "ficha", page.ficha | first %}{% endunless -%}
+{% unless page.parte %}{% if page.autores and page.anio_seguro %}<meta name="citation_title" content="{{ d.titulo | escape }}">
+{% for a in page.autores %}<meta name="citation_author" content="{{ a | escape }}">
+{% endfor %}<meta name="citation_publication_date" content="{{ page.anio_seguro }}">
+<meta name="citation_language" content="{{ site.lang }}">
+{% if page.doi_original %}<meta name="citation_doi" content="{{ page.doi_original }}">
+{% endif %}<meta name="citation_pdf_url" content="{{ d.original | absolute_url }}">
+{% endif %}{% endunless %}{% assign tipo = "CreativeWork" %}{% if page.clase == "Libro" %}{% assign tipo = "Book" %}{% elsif page.clase == "Artículo" %}{% assign tipo = "Article" %}{% elsif page.clase == "Capítulo" %}{% assign tipo = "Chapter" %}{% elsif page.clase == "Presentación" %}{% assign tipo = "PresentationDigitalDocument" %}{% endif %}{% assign ficha = page.ficha | prepend: "/documentos/" | append: "/" %}<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": {{ tipo | jsonify }},
+  "@id": {{ ficha | absolute_url | jsonify }},
+  "name": {{ d.titulo | jsonify }},
+  "url": {{ ficha | absolute_url | jsonify }},
+  {% if page.autores %}"author": [{% for a in page.autores %}{"@type": "Person", "name": {{ a | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  {% endif %}"creditText": {{ d.autoria | jsonify }},
+  {% if page.anio_seguro %}"datePublished": {{ page.anio_seguro | jsonify }},
+  {% endif %}{% if page.doi_original %}"sameAs": {{ page.doi_original | prepend: "https://doi.org/" | jsonify }},
+  {% endif %}{% if d.pregunta %}"abstract": {{ d.pregunta | jsonify }},
+  {% endif %}"genre": {{ page.clase | jsonify }},
+  "about": ["Agroecología", {{ page.titulo_seccion | jsonify }}],
+  "inLanguage": {{ site.lang | jsonify }},
+  "encoding": [
+    {"@type": "MediaObject", "contentUrl": {{ d.original | absolute_url | jsonify }}, "contentSize": {{ d.peso | jsonify }}},
+    {"@type": "MediaObject", "contentUrl": {{ ficha | append: "index.md" | absolute_url | jsonify }}, "encodingFormat": "text/markdown"}
+  ],
+  "isPartOf": {"@type": "Collection", "name": {{ site.title | jsonify }}, "url": {{ "/" | absolute_url | jsonify }}}
+}
+</script>

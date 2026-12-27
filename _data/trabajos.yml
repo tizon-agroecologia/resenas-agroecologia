@@ -8,6 +8,7 @@
   pregunta: ¿Puede un campo mixto de gran escala iniciar una transición agroecológica sin perder margen económico?
   archivo: inta_bragado_agroecologia_en_sistemas_de_gran_escala_la_experiencia_de_san_ignacio_bragado.pdf
   original: originales/transicion-en-sistemas-extensivos/inta_bragado_agroecologia_en_sistemas_de_gran_escala_la_experiencia_de_san_ignacio_bragado.pdf
+  ficha: inta-bragado-agroecologia-en-sistemas-de-gran-escala-la-experiencia-de-san-ignacio-bragado
   peso: 0,7 MB
 
 - titulo: Módulo agroecológico de rotación agrícola extensiva en un suelo vertisol de la provincia de Entre Ríos
@@ -19,6 +20,7 @@
   pregunta: ¿Es factible una rotación agrícola agroecológica en suelos vertisoles de Entre Ríos?
   archivo: 202210_modulo_agroecologico_san_salvador_inta_1.pdf
   original: originales/transicion-en-sistemas-extensivos/202210_modulo_agroecologico_san_salvador_inta_1.pdf
+  ficha: 202210-modulo-agroecologico-san-salvador-inta-1
   peso: 1,0 MB
 
 - titulo: Márgenes zonales en cultivo de trigo
@@ -31,6 +33,7 @@
   unidad: AER Concepción del Uruguay
   archivo: inta_-_trigos_20-21comparativo_-_agroecologia.pdf
   original: originales/transicion-en-sistemas-extensivos/inta_-_trigos_20-21comparativo_-_agroecologia.pdf
+  ficha: inta-trigos-20-21comparativo-agroecologia
   peso: 0,5 MB
 
 - titulo: 'Toma de decisiones según criterios: comparación entre agricultura tradicional y un módulo agroecológico'
@@ -43,6 +46,7 @@
   unidad: EEA Marcos Juárez
   archivo: inta_econ_agroecologico17.pdf
   original: originales/transicion-en-sistemas-extensivos/inta_econ_agroecologico17.pdf
+  ficha: inta-econ-agroecologico17
   peso: 0,9 MB
 
 - titulo: Agroecología extensiva. Experiencia adaptativa en el IPEA 293, Bell Ville, Córdoba
@@ -55,6 +59,7 @@
   unidad: AER Bell Ville, EEA Marcos Juárez
   archivo: inta_modulo_agroecologico_bellville16.pdf
   original: originales/transicion-en-sistemas-extensivos/inta_modulo_agroecologico_bellville16.pdf
+  ficha: inta-modulo-agroecologico-bellville16
   peso: 2,4 MB
 
 - titulo: Módulo experimental en transición agroecológica
@@ -67,6 +72,7 @@
   unidad: EEA Oliveros
   archivo: inta.modulo-experimental-transicion-agroecologica.pdf
   original: originales/transicion-en-sistemas-extensivos/inta.modulo-experimental-transicion-agroecologica.pdf
+  ficha: inta-modulo-experimental-transicion-agroecologica
   peso: 1,8 MB
 
 - titulo: Indicadores ambientales del módulo agroecológico de INTA EEA Oliveros
@@ -79,6 +85,7 @@
   unidad: EEA Oliveros
   archivo: inta.indicadores-ambientales-modulo-agroecologico-inta-oliveros.pdf
   original: originales/transicion-en-sistemas-extensivos/inta.indicadores-ambientales-modulo-agroecologico-inta-oliveros.pdf
+  ficha: inta-indicadores-ambientales-modulo-agroecologico-inta-oliveros
   peso: 0,7 MB
 
 - titulo: Producción ganadera sin utilización de agroquímicos
@@ -91,6 +98,7 @@
   unidad: AER Trenque Lauquen, EEA General Villegas
   archivo: inta_mt2018_demateis_produccion_ganadera_sin_agroquimicos.pdf
   original: originales/transicion-en-sistemas-extensivos/inta_mt2018_demateis_produccion_ganadera_sin_agroquimicos.pdf
+  ficha: inta-mt2018-demateis-produccion-ganadera-sin-agroquimicos
   peso: 0,1 MB
 
 - titulo: La importancia de la ganadería en los sistemas agroecológicos
@@ -104,6 +112,7 @@
   enlace: https://hdl.handle.net/20.500.12123/15792
   archivo: vye38_9_la_importancia_de_la_ganaderia_en_los_sistemas_agroecologicos.pdf
   original: originales/transicion-en-sistemas-extensivos/vye38_9_la_importancia_de_la_ganaderia_en_los_sistemas_agroecologicos.pdf
+  ficha: vye38-9-la-importancia-de-la-ganaderia-en-los-sistemas-agroecologicos
   peso: 0,2 MB
 
 - titulo: Vicia de cobertura - maíz no transgénico como opción en sistemas agroecológicos
@@ -116,6 +125,7 @@
   unidad: EEA Marcos Juárez y EEA Pergamino
   archivo: inta_mj_vicia_mz_agroecologicos_22.pdf
   original: originales/transicion-en-sistemas-extensivos/inta_mj_vicia_mz_agroecologicos_22.pdf
+  ficha: inta-mj-vicia-mz-agroecologicos-22
   peso: 3,3 MB
 
 - titulo: Bases tecnológicas de sistemas de producción agroecológicos. Informe técnico 2013
@@ -127,6 +137,7 @@
   pregunta: ¿Qué bases tecnológicas sostienen los sistemas de producción agroecológicos?
   archivo: script-tmp-intasp_it2013-bases_tecnologicas_smas_produccion_agro.pdf
   original: originales/transicion-en-sistemas-extensivos/script-tmp-intasp_it2013-bases_tecnologicas_smas_produccion_agro.pdf
+  ficha: intasp-it2013-bases-tecnologicas-smas-produccion-agro
   peso: 72,3 MB
 
 - titulo: Red para la generación y desarrollo de tecnologías con base agroecológica y de producción orgánica
@@ -138,6 +149,7 @@
   pregunta: ¿Qué tecnologías de base agroecológica generó la red del Área de Recursos Naturales de INTA?
   archivo: script-tmp-pub__agroec_1_.pdf
   original: originales/transicion-en-sistemas-extensivos/script-tmp-pub__agroec_1_.pdf
+  ficha: pub-agroec-1
   peso: 76,9 MB
 
 - titulo: Agroecología y rentabilidad
@@ -150,6 +162,7 @@
   unidad: Chacra Experimental Integrada Barrow
   archivo: inta_agroecologia_y_rentabilidad.pdf
   original: originales/transicion-en-sistemas-extensivos/inta_agroecologia_y_rentabilidad.pdf
+  ficha: inta-agroecologia-y-rentabilidad
   peso: 22,5 MB
 
 - titulo: Módulo Experimental. Sistema mixto en transición agroecológica
@@ -162,6 +175,7 @@
   unidad: EEA Oliveros
   archivo: inta-modulo-experimental-agroecologico.benedetto.pptx
   original: originales/transicion-en-sistemas-extensivos/inta-modulo-experimental-agroecologico.benedetto.pptx
+  ficha: inta-modulo-experimental-agroecologico-benedetto
   peso: 5,6 MB
 
 - titulo: Relevamiento de prácticas productivas agrícolas en producción orgánica extensiva
@@ -174,6 +188,7 @@
   unidad: AER Carhué, EEA Bordenave
   archivo: 23._poster-jornada_agroecologia-lageyre_carrizo_fontenla.pdf
   original: originales/transicion-en-sistemas-extensivos/23._poster-jornada_agroecologia-lageyre_carrizo_fontenla.pdf
+  ficha: 23-poster-jornada-agroecologia-lageyre-carrizo-fontenla
   peso: 1,2 MB
 
 - titulo: 'Módulo Productivo Periurbano: una experiencia en transición a la agroecología'
@@ -187,6 +202,7 @@
   enlace: https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/13669
   archivo: inta_mj_mpp_periurbano_22.pdf
   original: originales/horticultura-y-periurbano/inta_mj_mpp_periurbano_22.pdf
+  ficha: inta-mj-mpp-periurbano-22
   peso: 0,5 MB
 
 - titulo: Manejo agroecológico de un cultivo de papa en Traslasierra
@@ -199,6 +215,7 @@
   unidad: AER Villa Dolores
   archivo: inta_papa_agroecologica_en_traslasierra.pdf
   original: originales/horticultura-y-periurbano/inta_papa_agroecologica_en_traslasierra.pdf
+  ficha: inta-papa-agroecologica-en-traslasierra
   peso: 1,3 MB
 
 - titulo: Estudio de los efectos combinados de antecesores gramíneas, leguminosas, con microorganismos benéficos y biofertilizantes en una rotación del cultivo de batata
@@ -211,6 +228,7 @@
   unidad: EEA San Pedro, EEA Pergamino y EEA Marcos Juárez
   archivo: intasp_ulle_rotacion_batata.pdf
   original: originales/horticultura-y-periurbano/intasp_ulle_rotacion_batata.pdf
+  ficha: intasp-ulle-rotacion-batata
   peso: 0,6 MB
 
 - titulo: Contribución a la sustentabilidad de sistemas productivos hortícolas del periurbano de Bahía Blanca
@@ -222,6 +240,7 @@
   pregunta: ¿Qué condiciona la sustentabilidad de la horticultura en Bahía Blanca?
   archivo: trabajo_cientifico_diotto_lorda_sarandon.2017_brasilia_.pdf
   original: originales/horticultura-y-periurbano/trabajo_cientifico_diotto_lorda_sarandon.2017_brasilia_.pdf
+  ficha: trabajo-cientifico-diotto-lorda-sarandon-2017-brasilia
   peso: 0,5 MB
 
 - titulo: La parcela agroecológica del INTA Alto Valle
@@ -235,6 +254,7 @@
   identificador: ISSN 2683-9997
   archivo: INTA_CRPatagoniaNorte_EEAAltoValle_Vasquez_PA_La_parcela_agroecológica_del_INTA_Alto_Valle.pdf
   original: originales/horticultura-y-periurbano/inta_crpatagonianorte_eeaaltovalle_vasquez_pa_la_parcela_agroecologica_del_inta_alto_valle.pdf
+  ficha: inta-crpatagonianorte-eeaaltovalle-vasquez-pa-la-parcela-agroecologica-del-inta-alto-valle
   peso: 0,5 MB
 
 - titulo: Planificación de territorios agroecológicos
@@ -246,6 +266,7 @@
   pregunta: ¿Cómo ordenar un territorio periurbano de forma participativa y agroecológica?
   archivo: inta_planificacion_de_territorios_agroecologicos.pdf
   original: originales/horticultura-y-periurbano/inta_planificacion_de_territorios_agroecologicos.pdf
+  ficha: inta-planificacion-de-territorios-agroecologicos
   peso: 11,3 MB
 
 - titulo: El uso de agroquímicos y la percepción ambiental en localidades ribereñas del este de la provincia de Santa Fe
@@ -257,6 +278,7 @@
   pregunta: ¿Cómo perciben el uso de agroquímicos las localidades ribereñas del este de Santa Fe?
   archivo: 15-_el_uso_de_agroquimicos_y_la_percepcion_ambiental_en_localidades_riberenas_del_este_de_la_provincia_de_santa_fe.pdf
   original: originales/horticultura-y-periurbano/15-_el_uso_de_agroquimicos_y_la_percepcion_ambiental_en_localidades_riberenas_del_este_de_la_provincia_de_santa_fe.pdf
+  ficha: 15-el-uso-de-agroquimicos-y-la-percepcion-ambiental-en-localidades-riberenas-del-este-de-la-provincia-de-santa-fe
   peso: 0,5 MB
 
 - titulo: Protocolo recomendatorio. Desarrollo de producciones agroecológicas en zonas periurbanas de localidades pampeanas
@@ -268,6 +290,7 @@
   pregunta: ¿Qué producir agroecológicamente donde no se puede pulverizar?
   archivo: script-tmp-inta-_protocolo_recomendatorio-franjas_ipaf_pamp_.pdf
   original: originales/horticultura-y-periurbano/script-tmp-inta-_protocolo_recomendatorio-franjas_ipaf_pamp_.pdf
+  ficha: inta-protocolo-recomendatorio-franjas-ipaf-pamp
   peso: 3,0 MB
   fuente: 'Ediciones INTA, 2013. ISBN 978-987-679-275-2'
 
@@ -280,6 +303,7 @@
   pregunta: ¿Qué impacto tiene ProHuerta en la agricultura urbana y periurbana de Córdoba?
   archivo: script-tmp-inta_-_perspectivas_de_la_agricultura__urbana_y_periu.pdf
   original: originales/horticultura-y-periurbano/script-tmp-inta_-_perspectivas_de_la_agricultura__urbana_y_periu.pdf
+  ficha: inta-perspectivas-de-la-agricultura-urbana-y-periu
   peso: 4,9 MB
 
 - titulo: Aportes para el ordenamiento territorial de Argentina. Estudios de casos y experiencias en marcha
@@ -291,6 +315,7 @@
   pregunta: ¿Cómo se incorpora la producción de alimentos al ordenamiento territorial en Argentina?
   archivo: inta_aportes_para_el_ordenamientoterritorial_de_argentina._estudios_de_casos_y_experiencias_en_marcha.pdf
   original: originales/horticultura-y-periurbano/inta_aportes_para_el_ordenamientoterritorial_de_argentina._estudios_de_casos_y_experiencias_en_marcha.pdf
+  ficha: inta-aportes-para-el-ordenamientoterritorial-de-argentina-estudios-de-casos-y-experiencias-en-marcha
   peso: 14,0 MB
 
 - titulo: Espacios agrícolas periurbanos. Oportunidades y desafíos para la planificación y gestión territorial en Argentina
@@ -303,6 +328,7 @@
   unidad: Centro Regional Mendoza-San Juan
   archivo: inta._espacios_agricolas_periurbanos._oportunidades_y_desafios_para_la_planificacion_y_gestion_territorial_en_argentina.pdf
   original: originales/horticultura-y-periurbano/inta._espacios_agricolas_periurbanos._oportunidades_y_desafios_para_la_planificacion_y_gestion_territorial_en_argentina.pdf
+  ficha: inta-espacios-agricolas-periurbanos-oportunidades-y-desafios-para-la-planificacion-y-gestion-territorial-en-argentina
   peso: 5,2 MB
 
 - titulo: Periurbanos hacia el consenso. Libro 1, resúmenes ampliados
@@ -314,6 +340,7 @@
   pregunta: ¿Cómo reordenar el territorio entre ciudad, ambiente y producción de alimentos? (libro 1)
   archivo: inta_periurbanos_hacia_el_consenso_libro_1_resumenes_ampliados.pdf
   original: originales/horticultura-y-periurbano/inta_periurbanos_hacia_el_consenso_libro_1_resumenes_ampliados.pdf
+  ficha: inta-periurbanos-hacia-el-consenso-libro-1-resumenes-ampliados
   peso: 19,6 MB
 
 - titulo: Periurbanos hacia el consenso. Libro 2, resúmenes cortos
@@ -325,6 +352,7 @@
   pregunta: ¿Cómo reordenar el territorio entre ciudad, ambiente y producción de alimentos? (libro 2)
   archivo: inta_periurbanos_hacia_el_concenso_libro_2_resumenes_cortos.pdf
   original: originales/horticultura-y-periurbano/inta_periurbanos_hacia_el_concenso_libro_2_resumenes_cortos.pdf
+  ficha: inta-periurbanos-hacia-el-concenso-libro-2-resumenes-cortos
   peso: 7,3 MB
 
 - titulo: Desarrollo web de un semáforo indicador de condiciones climáticas necesarias para una correcta aplicación de agroquímicos
@@ -337,6 +365,7 @@
   unidad: INTA, región del Alto Valle de Río Negro y Neuquén
   archivo: postersemaforoagroquimicos.pdf
   original: originales/horticultura-y-periurbano/postersemaforoagroquimicos.pdf
+  ficha: postersemaforoagroquimicos
   peso: 1,4 MB
 
 - titulo: Evaluación de la biosolarización en cultivo de acelga bajo cubierta para el control de nematodos de suelo
@@ -348,6 +377,7 @@
   pregunta: ¿La biosolarización reduce el daño por nematodos en acelga bajo cubierta?
   archivo: inta_concordia_biosolarizacion_en_acelga_0.pdf
   original: originales/manejo-de-plagas/inta_concordia_biosolarizacion_en_acelga_0.pdf
+  ficha: inta-concordia-biosolarizacion-en-acelga-0
   peso: 0,3 MB
 
 - titulo: Investigación acción participativa. Productores del Parque Agroecológico de Estación Juárez Celman
@@ -359,6 +389,7 @@
   pregunta: ¿El purín de suico sirve para manejar el bicho moro en acelga?
   archivo: informe_parque_agroecologico_juarez_celman.pdf
   original: originales/manejo-de-plagas/informe_parque_agroecologico_juarez_celman.pdf
+  ficha: informe-parque-agroecologico-juarez-celman
   peso: 1,5 MB
 
 - titulo: Transición del manejo de plagas convencional hacia el agroecológico en tomate bajo cubierta en Concordia
@@ -370,6 +401,7 @@
   pregunta: ¿Se puede pasar del control químico al agroecológico de plagas en tomate bajo cubierta?
   archivo: transicion_manej_plagas_convencional_agroecologico_castresana_rosenbaum.pdf
   original: originales/manejo-de-plagas/transicion_manej_plagas_convencional_agroecologico_castresana_rosenbaum.pdf
+  ficha: transicion-manej-plagas-convencional-agroecologico-castresana-rosenbaum
   peso: 2,4 MB
   fuente: 'Publicado en IDESIA (Chile), 37(3), 17-27'
 
@@ -383,6 +415,7 @@
   unidad: EEA Concordia
   archivo: inta_concordia_manejo_agroecologico_del_pulgon_en_cultivo_de_pimiento.pdf
   original: originales/manejo-de-plagas/inta_concordia_manejo_agroecologico_del_pulgon_en_cultivo_de_pimiento.pdf
+  ficha: inta-concordia-manejo-agroecologico-del-pulgon-en-cultivo-de-pimiento
   peso: 1,7 MB
 
 - titulo: Agricultura sin plaguicidas sintéticos
@@ -394,6 +427,7 @@
   pregunta: ¿Qué alternativas hay a los plaguicidas sintéticos en los cultivos argentinos?
   archivo: inta_agriculura_sin_plaguicidas_sinteticos.pdf
   original: originales/manejo-de-plagas/inta_agriculura_sin_plaguicidas_sinteticos.pdf
+  ficha: inta-agriculura-sin-plaguicidas-sinteticos
   peso: 40,4 MB
 
 - titulo: Aportes de la agroecología para evitar el uso de agroquímicos (capítulo VI)
@@ -406,6 +440,7 @@
   unidad: EEA AMBA
   archivo: zumalave_rey_capitulo_vi_aportes_de_la_agroecologia_para_evitar_el_uso_de_agroquimicos.pdf
   original: originales/manejo-de-plagas/zumalave_rey_capitulo_vi_aportes_de_la_agroecologia_para_evitar_el_uso_de_agroquimicos.pdf
+  ficha: zumalave-rey-capitulo-vi-aportes-de-la-agroecologia-para-evitar-el-uso-de-agroquimicos
   peso: 0,5 MB
 
 - titulo: Resultados preliminares sobre el efecto de cultivos de cobertura y la fertilización en propiedades del suelo relacionadas al ciclo del nitrógeno
@@ -417,6 +452,7 @@
   pregunta: ¿Cómo afectan los cultivos de cobertura y la fertilización al nitrógeno del suelo?
   archivo: script-tmp-inta-resultados_preliminares.pdf
   original: originales/suelos-y-cultivos-de-cobertura/script-tmp-inta-resultados_preliminares.pdf
+  ficha: inta-resultados-preliminares
   peso: 0,2 MB
 
 - titulo: 'Manejo sostenible de los suelos: una herramienta fundamental para la soberanía alimentaria de la región'
@@ -429,6 +465,7 @@
   unidad: AER La Plata
   archivo: marisol_cuellas_manejo_sostenible_de_los_suelos_una_herramienta_fundamental_para_la_soberania_alimentaria_de_la_region.pdf
   original: originales/suelos-y-cultivos-de-cobertura/marisol_cuellas_manejo_sostenible_de_los_suelos_una_herramienta_fundamental_para_la_soberania_alimentaria_de_la_region.pdf
+  ficha: marisol-cuellas-manejo-sostenible-de-los-suelos-una-herramienta-fundamental-para-la-soberania-alimentaria-de-la-region
   peso: 0,6 MB
 
 - titulo: El desafío de la conservación del suelo en sistemas agroecológicos extensivos
@@ -441,6 +478,7 @@
   unidad: EEA Reconquista
   archivo: inta_vye_no_40_14_conservacion_del_suelo_en_sistemas_agroecologicos_extensivos.pdf
   original: originales/suelos-y-cultivos-de-cobertura/inta_vye_no_40_14_conservacion_del_suelo_en_sistemas_agroecologicos_extensivos.pdf
+  ficha: inta-vye-no-40-14-conservacion-del-suelo-en-sistemas-agroecologicos-extensivos
   peso: 0,1 MB
 
 - titulo: El suelo como reactor de los procesos de regulación funcional de los agroecosistemas
@@ -452,6 +490,7 @@
   pregunta: ¿Cómo regula el suelo el funcionamiento de los agroecosistemas?
   archivo: intasp_ulle_diaz_ed_el_suelo_como_reactor_socla_2018_v5.pdf
   original: originales/suelos-y-cultivos-de-cobertura/intasp_ulle_diaz_ed_el_suelo_como_reactor_socla_2018_v5.pdf
+  ficha: intasp-ulle-diaz-ed-el-suelo-como-reactor-socla-2018-v5
   peso: 14,2 MB
 
 - titulo: Contribuciones de los cultivos de cobertura a la sostenibilidad de los sistemas de producción
@@ -463,6 +502,7 @@
   pregunta: ¿Qué aportan los cultivos de cobertura a la sostenibilidad de los sistemas de producción?
   archivo: script-tmp-inta_cultivos_de_cobertura_.pdf
   original: originales/suelos-y-cultivos-de-cobertura/script-tmp-inta_cultivos_de_cobertura_.pdf
+  ficha: inta-cultivos-de-cobertura
   peso: 4,7 MB
 
 - titulo: Huerta agroecológica. Módulo suelo agrícola, teórico
@@ -474,6 +514,7 @@
   pregunta: ¿Qué hay que saber del suelo para manejar una huerta agroecológica?
   archivo: modulo_suelos_x_huerta_teorico_2_nov_2018.pdf
   original: originales/suelos-y-cultivos-de-cobertura/modulo_suelos_x_huerta_teorico_2_nov_2018.pdf
+  ficha: modulo-suelos-x-huerta-teorico-2-nov-2018
   peso: 3,3 MB
 
 - titulo: Control mecánico de cultivos de cobertura
@@ -486,6 +527,7 @@
   unidad: AER Carhué, EEA Bordenave
   archivo: 24._poster-jornada_agroecologia-lageyre_carrizo_venanzi.pdf
   original: originales/suelos-y-cultivos-de-cobertura/24._poster-jornada_agroecologia-lageyre_carrizo_venanzi.pdf
+  ficha: 24-poster-jornada-agroecologia-lageyre-carrizo-venanzi
   peso: 3,4 MB
 
 - titulo: Impacto de agroquímicos sobre la contaminación de suelos y aguas
@@ -497,6 +539,7 @@
   pregunta: ¿Cómo afectan los agroquímicos a los suelos y las aguas?
   archivo: inta_impacto_de_los_agroquimicos_en_la_contaminacion_de_suelos_y_aguas.pdf
   original: originales/suelos-y-cultivos-de-cobertura/inta_impacto_de_los_agroquimicos_en_la_contaminacion_de_suelos_y_aguas.pdf
+  ficha: inta-impacto-de-los-agroquimicos-en-la-contaminacion-de-suelos-y-aguas
   peso: 4,7 MB
 
 - titulo: Agroforestación en sistemas mixtos de producción
@@ -508,6 +551,7 @@
   pregunta: ¿Es factible incluir árboles en los sistemas mixtos del sudoeste bonaerense?
   archivo: agroforestacion_en_sistemas_mixtos_de_produccion._web.pdf
   original: originales/arboles-abejas-y-biodiversidad/agroforestacion_en_sistemas_mixtos_de_produccion._web.pdf
+  ficha: agroforestacion-en-sistemas-mixtos-de-produccion-web
   peso: 0,5 MB
 
 - titulo: La agroecología y la producción apícola en Santiago del Estero
@@ -520,6 +564,7 @@
   unidad: INTA, región de Santiago del Estero
   archivo: inta_-_la_agroecologia_y_la_produccion_apicola_en_santiago_del_estero.pdf
   original: originales/arboles-abejas-y-biodiversidad/inta_-_la_agroecologia_y_la_produccion_apicola_en_santiago_del_estero.pdf
+  ficha: inta-la-agroecologia-y-la-produccion-apicola-en-santiago-del-estero
   peso: 0,3 MB
 
 - titulo: 'Servicios de regulación y prácticas de manejo: aportes para una horticultura de base agroecológica'
@@ -531,6 +576,7 @@
   pregunta: ¿Qué servicios de regulación aporta la biodiversidad a la horticultura?
   archivo: script-tmp-ipafpamp_ecosistemas.pdf
   original: originales/arboles-abejas-y-biodiversidad/script-tmp-ipafpamp_ecosistemas.pdf
+  ficha: ipafpamp-ecosistemas
   peso: 0,3 MB
   fuente: 'Publicado en Ecosistemas (Asociación Española de Ecología Terrestre), 22(1), 36-43. DOI 10.7818/ECOS.2013.22-1.07. Licencia Creative Commons Atribución-NoComercial'
 
@@ -544,6 +590,7 @@
   unidad: AER Bahía Blanca, EEA Bordenave
   archivo: agroecologia._sudoeste_bonaerense_2019.pdf
   original: originales/arboles-abejas-y-biodiversidad/agroecologia._sudoeste_bonaerense_2019.pdf
+  ficha: agroecologia-sudoeste-bonaerense-2019
   peso: 2,7 MB
 
 - titulo: Aportes a la agroecología desde la biodiversidad, la gestión ambiental, el estudio del clima y el ordenamiento territorial. 1.ª Reunión Científica
@@ -555,6 +602,7 @@
   pregunta: ¿Qué aportan a la agroecología la biodiversidad, la gestión ambiental y el ordenamiento territorial?
   archivo: inta_libro_de_resumenes_final.pdf
   original: originales/arboles-abejas-y-biodiversidad/inta_libro_de_resumenes_final.pdf
+  ficha: inta-libro-de-resumenes-final
   peso: 5,5 MB
 
 - titulo: 3.er Congreso Nacional de Sistemas Silvopastoriles y VII Congreso Internacional de Sistemas Agroforestales
@@ -566,6 +614,7 @@
   pregunta: ¿Qué resultados muestran los sistemas silvopastoriles y agroforestales?
   archivo: script-tmp-libro_actas_silvopastoriles_-_agroforestales.pdf
   original: originales/arboles-abejas-y-biodiversidad/script-tmp-libro_actas_silvopastoriles_-_agroforestales.pdf
+  ficha: libro-actas-silvopastoriles-agroforestales
   peso: 23,1 MB
 
 - titulo: La agroecología en la producción apícola
@@ -578,6 +627,7 @@
   unidad: INTA, región de Santiago del Estero
   archivo: agroecologia_y_apicultura.pdf
   original: originales/arboles-abejas-y-biodiversidad/agroecologia_y_apicultura.pdf
+  ficha: agroecologia-y-apicultura
   peso: 1,2 MB
 
 - titulo: Investigación, desarrollo tecnológico e innovación para la competitividad de la cadena apícola
@@ -590,6 +640,7 @@
   unidad: Programa Nacional Apícola
   archivo: script-tmp-inta_pnapi_1112041-integrador-_palacio.pdf
   original: originales/arboles-abejas-y-biodiversidad/script-tmp-inta_pnapi_1112041-integrador-_palacio.pdf
+  ficha: inta-pnapi-1112041-integrador-palacio
   peso: 0,6 MB
 
 - titulo: Bolsones de verdura agroecológica. Estrategia comercial con sindicatos en Cruz del Eje, Córdoba
@@ -602,6 +653,7 @@
   unidad: AER Cruz del Eje
   archivo: inta_cruz_del_eje_bolsones_de_verdura_agroecologica.pdf
   original: originales/comercializacion-y-certificacion/inta_cruz_del_eje_bolsones_de_verdura_agroecologica.pdf
+  ficha: inta-cruz-del-eje-bolsones-de-verdura-agroecologica
   peso: 1,5 MB
 
 - titulo: Hacia una certificación agroecológica popular
@@ -615,6 +667,7 @@
   identificador: ISSN 2683-9997
   archivo: hacia-una-certificacion-agroecologica-popular.pdf
   original: originales/comercializacion-y-certificacion/hacia-una-certificacion-agroecologica-popular.pdf
+  ficha: hacia-una-certificacion-agroecologica-popular
   peso: 1,0 MB
 
 - titulo: Producción de harina de trigo sin uso de agroquímicos en el Módulo Agroecológico Extensivo de la EEA INTA Oliveros
@@ -627,6 +680,7 @@
   unidad: EEA Oliveros
   archivo: inta-oliveros.produccion-harina-trigo-sin-uso-agroquimicos.pdf
   original: originales/comercializacion-y-certificacion/inta-oliveros.produccion-harina-trigo-sin-uso-agroquimicos.pdf
+  ficha: inta-oliveros-produccion-harina-trigo-sin-uso-agroquimicos
   peso: 4,0 MB
 
 - titulo: 'Algodón agroecológico: valor agregado y comercialización'
@@ -638,6 +692,7 @@
   pregunta: ¿Cómo se produce y comercializa algodón agroecológico en Santiago del Estero?
   archivo: algodon_agroecologico.pdf
   original: originales/comercializacion-y-certificacion/algodon_agroecologico.pdf
+  ficha: algodon-agroecologico
   peso: 0,2 MB
 
 - titulo: Construcción participativa en redes de conocimiento
@@ -652,6 +707,7 @@
   enlace: https://doi.org/10.31285/AGRO.24.342
   archivo: 342-article_text-2353-1-10-20200717.pdf
   original: originales/conocimiento-extension-y-evaluacion/342-article_text-2353-1-10-20200717.pdf
+  ficha: 342-article-text-2353-1-10-20200717
   peso: 2,7 MB
   fuente: 'Publicado en Agrociencia Uruguay, 24'
 
@@ -666,6 +722,7 @@
   identificador: ISBN 978-987-679-104-5
   archivo: script-tmp-inta_-_el_camino_de_la_transicin_agroecolgica.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-inta_-_el_camino_de_la_transicin_agroecolgica.pdf
+  ficha: inta-el-camino-de-la-transicin-agroecolgica
   peso: 4,0 MB
 
 - titulo: La construcción de espacios de discusión, intercambio y referencia agroecológicos, desde la extensión rural
@@ -677,6 +734,7 @@
   pregunta: ¿Cómo se generan espacios de intercambio agroecológico desde la extensión?
   archivo: construccion_de_espacios_de_discusion_y_referencia_agroecologicos-web.pdf
   original: originales/conocimiento-extension-y-evaluacion/construccion_de_espacios_de_discusion_y_referencia_agroecologicos-web.pdf
+  ficha: construccion-de-espacios-de-discusion-y-referencia-agroecologicos-web
   peso: 0,3 MB
 
 - titulo: El trabajo grupal como forma de afrontar el desafío de producir sin agroquímicos
@@ -688,6 +746,7 @@
   pregunta: ¿Qué aporta el trabajo grupal a quienes producen sin agroquímicos?
   archivo: inta_mt2017_demateis_llera_prodicir_sin_agroquimicos_0.pdf
   original: originales/conocimiento-extension-y-evaluacion/inta_mt2017_demateis_llera_prodicir_sin_agroquimicos_0.pdf
+  ficha: inta-mt2017-demateis-llera-prodicir-sin-agroquimicos-0
   peso: 0,1 MB
 
 - titulo: Utilización del método MESMIS en la evaluación de la sustentabilidad
@@ -699,6 +758,7 @@
   pregunta: ¿Cómo se usa MESMIS para evaluar la sustentabilidad?
   archivo: inta_utilizacion_metodo_mesmis_evaluacion_sustentabilidad.pdf
   original: originales/conocimiento-extension-y-evaluacion/inta_utilizacion_metodo_mesmis_evaluacion_sustentabilidad.pdf
+  ficha: inta-utilizacion-metodo-mesmis-evaluacion-sustentabilidad
   peso: 0,6 MB
 
 - titulo: Uso de indicadores como herramienta para la planificación participativa de fincas
@@ -711,6 +771,7 @@
   unidad: IPAF Región Pampeana
   archivo: script-tmp-uso_de_indicadores_como_herramienta_para_la_planifica.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-uso_de_indicadores_como_herramienta_para_la_planifica.pdf
+  ficha: uso-de-indicadores-como-herramienta-para-la-planifica
   peso: 0,3 MB
   fuente: 'Publicado en Revista Brasileira de Agroecologia, 2(2), 2007'
 
@@ -723,6 +784,7 @@
   pregunta: ¿Cómo construir biodigestores familiares con escuelas agrarias?
   archivo: script-tmp-articulo_congreso_agroecologia_burkman_m__y_otros_fin.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-articulo_congreso_agroecologia_burkman_m__y_otros_fin.pdf
+  ficha: articulo-congreso-agroecologia-burkman-m-y-otros-fin
   peso: 0,3 MB
 
 - titulo: La tracción animal como fuente de energía en sistemas agroecológicos
@@ -734,6 +796,7 @@
   pregunta: ¿Cuánto se usa la tracción animal en las explotaciones argentinas?
   archivo: script-tmp-inta-traccin_animal.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-inta-traccin_animal.pdf
+  ficha: inta-traccin-animal
   peso: 0,1 MB
 
 - titulo: La agroecología en Argentina y en Francia. Miradas cruzadas
@@ -745,6 +808,7 @@
   pregunta: ¿Qué enseña la comparación entre la agroecología de Argentina y la de Francia?
   archivo: script-tmp-inta_-_agroecologia_en_argentina_y_en_francia_miradas.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-inta_-_agroecologia_en_argentina_y_en_francia_miradas.pdf
+  ficha: inta-agroecologia-en-argentina-y-en-francia-miradas
   peso: 26,6 MB
   fuente: 'INTA, 2014. ISBN 978-987-521-501-6. Edición original en francés: L’Harmattan, 2012'
 
@@ -757,6 +821,7 @@
   pregunta: ¿Qué implica una agricultura sustentable situada en el territorio?
   archivo: script-tmp-inta_hacia_una_agricultura_sustentable.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-inta_hacia_una_agricultura_sustentable.pdf
+  ficha: inta-hacia-una-agricultura-sustentable
   peso: 0,8 MB
 
 - titulo: Cien experiencias en cien relatos. Proyectos Especiales del ProHuerta
@@ -768,6 +833,7 @@
   pregunta: ¿Qué enseñan los proyectos especiales de ProHuerta?
   archivo: cien_experiencias_pe_ph_-_digital.pdf
   original: originales/conocimiento-extension-y-evaluacion/cien_experiencias_pe_ph_-_digital.pdf
+  ficha: cien-experiencias-pe-ph-digital
   peso: 19,0 MB
 
 - titulo: Cuarto Congreso del Foro de Universidades Nacionales para la Agricultura Familiar. Libro de resúmenes
@@ -779,6 +845,7 @@
   pregunta: ¿Cómo trabajan las universidades y la agricultura familiar?
   archivo: libro_iv_congreso_funaf_cuyo_2018_-_vf_isbn.pdf
   original: originales/conocimiento-extension-y-evaluacion/libro_iv_congreso_funaf_cuyo_2018_-_vf_isbn.pdf
+  ficha: libro-iv-congreso-funaf-cuyo-2018-vf-isbn
   peso: 3,9 MB
   fuente: 'Ediciones INTA, CIPAF-IPAF Región Cuyo, 2019. ISBN 978-987-521-979-3'
 
@@ -792,6 +859,7 @@
   unidad: EEA El Colorado
   archivo: inta_-_produccion_agroecologica.pdf
   original: originales/conocimiento-extension-y-evaluacion/inta_-_produccion_agroecologica.pdf
+  ficha: inta-produccion-agroecologica
   peso: 6,6 MB
 
 - titulo: Procesos, actores y conflictos durante la implementación de la Ley de Biocidas y Agroquímicos de Chubut
@@ -804,6 +872,7 @@
   unidad: EEA Chubut
   archivo: inta_ley_biocidas-agroquimicos_implementacion_chubut.pdf
   original: originales/conocimiento-extension-y-evaluacion/inta_ley_biocidas-agroquimicos_implementacion_chubut.pdf
+  ficha: inta-ley-biocidas-agroquimicos-implementacion-chubut
   peso: 0,2 MB
 
 - titulo: 'El proceso de implementación de la Ley de Agroquímicos de la Provincia del Chubut: avances y retrocesos'
@@ -816,6 +885,7 @@
   unidad: EEA Chubut
   archivo: script-tmp-inta_ley_agroquimicos_chubut_romano.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-inta_ley_agroquimicos_chubut_romano.pdf
+  ficha: inta-ley-agroquimicos-chubut-romano
   peso: 2,0 MB
 
 - titulo: Abordar la comunicación desde la complejidad
@@ -828,6 +898,7 @@
   unidad: EEA Oliveros
   archivo: inta.2.abordar-comunicacion-desde-complejidad.pdf
   original: originales/conocimiento-extension-y-evaluacion/inta.2.abordar-comunicacion-desde-complejidad.pdf
+  ficha: inta-2-abordar-comunicacion-desde-complejidad
   peso: 0,3 MB
 
 - titulo: Sembramos palabras, cosechamos derechos. Encuentro de Comunicación en los Territorios
@@ -839,6 +910,7 @@
   pregunta: ¿Qué papel tiene la comunicación en los territorios de Latinoamérica y el Caribe?
   archivo: script-tmp-inta-_libro_sembramos_palabras_cosechamos_derechos_we.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-inta-_libro_sembramos_palabras_cosechamos_derechos_we.pdf
+  ficha: inta-libro-sembramos-palabras-cosechamos-derechos-we
   peso: 3,7 MB
 
 - titulo: Educación a distancia, tecnología de la información y la comunicación y ruralidad
@@ -851,6 +923,7 @@
   unidad: PROCADIS, Educación a Distancia de INTA
   archivo: script-tmp-tics_y_ruralidad.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-tics_y_ruralidad.pdf
+  ficha: tics-y-ruralidad
   peso: 3,4 MB
 
 - titulo: La comunicación del Delta entrerriano
@@ -862,6 +935,7 @@
   pregunta: ¿Cómo es la comunicación en el Delta entrerriano?
   archivo: inta_-_la_comunicacion_del_delta_entrerriano_1.pdf
   original: originales/conocimiento-extension-y-evaluacion/inta_-_la_comunicacion_del_delta_entrerriano_1.pdf
+  ficha: inta-la-comunicacion-del-delta-entrerriano-1
   peso: 23,5 MB
 
 - titulo: Sistematización de experiencias de desarrollo territorial
@@ -873,6 +947,7 @@
   pregunta: ¿Qué se aprende al sistematizar experiencias de desarrollo territorial?
   archivo: inta_sistematizacion_experiencias_desarrollo_territorial-e-book.pdf
   original: originales/conocimiento-extension-y-evaluacion/inta_sistematizacion_experiencias_desarrollo_territorial-e-book.pdf
+  ficha: inta-sistematizacion-experiencias-desarrollo-territorial-e-book
   peso: 13,8 MB
 
 - titulo: Economía social y agricultura familiar. Hacia la construcción de nuevos paradigmas de intervención
@@ -884,6 +959,7 @@
   pregunta: ¿Qué nuevas formas de intervención proponen la economía social y la agricultura familiar?
   archivo: script-tmp-inta-economia_social_y_agricultura_familiar.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-inta-economia_social_y_agricultura_familiar.pdf
+  ficha: inta-economia-social-y-agricultura-familiar
   peso: 13,9 MB
 
 - titulo: El acceso de las mujeres rurales a las innovaciones tecnológicas
@@ -896,4 +972,5 @@
   unidad: INTA, región tabacalera del norte argentino
   archivo: script-tmp-inta-el-acceso-de-las-mujeres-rurales-a-las-innovacio.pdf
   original: originales/conocimiento-extension-y-evaluacion/script-tmp-inta-el-acceso-de-las-mujeres-rurales-a-las-innovacio.pdf
+  ficha: inta-el-acceso-de-las-mujeres-rurales-a-las-innovacio
   peso: 0,3 MB

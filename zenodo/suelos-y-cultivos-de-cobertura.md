@@ -1,6 +1,6 @@
 # ¿Cómo recuperar la fertilidad del suelo y qué lugar tienen los cultivos de cobertura? (2010-2022)
 
-**Todavía es un borrador.** Publicar en Zenodo recién cuando esté aprobada la reseña.
+**Sin publicar en Zenodo.** Publicar recién cuando esté aprobado el texto: después no se puede borrar.
 
 | Campo en Zenodo | Qué poner |
 |---|---|

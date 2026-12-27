@@ -1,6 +1,6 @@
 # ¿Se pueden manejar las plagas hortícolas sin agroquímicos? (2015-2020)
 
-**Todavía es un borrador.** Publicar en Zenodo recién cuando esté aprobada la reseña.
+**Sin publicar en Zenodo.** Publicar recién cuando esté aprobado el texto: después no se puede borrar.
 
 | Campo en Zenodo | Qué poner |
 |---|---|

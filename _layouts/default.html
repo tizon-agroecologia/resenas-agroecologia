@@ -11,10 +11,11 @@
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 <meta property="og:description" content="{{ desc | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
-<meta property="og:type" content="{% if page.layout == 'resena' %}article{% else %}website{% endif %}">
-<link rel="alternate" type="text/plain" title="Índice para sistemas de IA" href="{{ '/llms.txt' | relative_url }}">
+<meta property="og:type" content="{% if page.layout == 'resena' or page.layout == 'documento' %}article{% else %}website{% endif %}">
+<link rel="describedby" type="text/plain" title="Índice para sistemas de IA" href="{{ '/llms.txt' | relative_url }}">
+{% if page.layout == "documento" or page.layout == "resena" and page.borrador != true %}<link rel="alternate" type="text/markdown" title="Versión en texto" href="{{ page.url | append: 'index.md' | relative_url }}">{% endif %}
 <link rel="stylesheet" href="{{ '/assets/estilo.css' | relative_url }}">
-{% if page.layout == 'resena' %}{% include metadatos.html %}{% endif %}
+{% if page.layout == 'resena' %}{% include metadatos.html %}{% elsif page.layout == 'documento' %}{% include metadatos_documento.html %}{% endif %}
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -24,6 +25,7 @@
     <a href="{{ '/resenas/' | relative_url }}">Reseñas</a>
     <a href="{{ '/temas/' | relative_url }}">Temas</a>
     <a href="{{ '/apartados/' | relative_url }}">Apartados</a>
+    <a href="{{ '/documentos/' | relative_url }}">Documentos</a>
     <a href="{{ '/acerca/' | relative_url }}">Acerca</a>
   </nav>
 </header>

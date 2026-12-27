@@ -4,7 +4,7 @@
 {% endfor %}<meta name="citation_publication_date" content="{{ page.fecha | date: '%Y/%m/%d' }}">
 <meta name="citation_language" content="{{ page.lang | default: site.lang }}">
 <meta name="citation_abstract_html_url" content="{{ page.url | absolute_url }}">
-{% if page.doi %}<meta name="citation_doi" content="{{ page.doi }}">
+{% if page.doi and page.doi_reservado != true %}<meta name="citation_doi" content="{{ page.doi }}">
 {% endif %}{% if page.pdf %}<meta name="citation_pdf_url" content="{{ page.url | append: page.pdf | absolute_url }}">
 {% endif %}<script type="application/ld+json">
 {
@@ -12,18 +12,20 @@
   "@type": "Review",
   "name": {{ page.title | jsonify }},
   "abstract": {{ page.respuesta | jsonify }},
-  "itemReviewed": [{% for o in page.obras %}{
+  "itemReviewed": [{% for o in page.obras %}{% assign d = site.data.trabajos | where: "archivo", o.archivo | first %}{
     "@type": "CreativeWork",
     "name": {{ o.titulo | jsonify }},
     "author": [{% for a in o.autores %}{"@type": "Person", "name": {{ a | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
-    "datePublished": "{{ o.anio | slice: 0, 4 }}"{% if o.enlace %},
+    "datePublished": "{{ o.anio | slice: 0, 4 }}"{% if d.ficha %},
+    "url": {{ d.ficha | prepend: "/documentos/" | append: "/" | absolute_url | jsonify }}{% elsif o.enlace %},
     "url": {{ o.enlace | jsonify }}{% endif %}{% if o.doi %},
     "sameAs": {{ o.doi | prepend: "https://doi.org/" | jsonify }}{% endif %}
   }{% unless forloop.last %}, {% endunless %}{% endfor %}],
   "inLanguage": {{ page.lang | default: site.lang | jsonify }},
   "datePublished": "{{ page.fecha | date: '%Y-%m-%d' }}",
   "url": {{ page.url | absolute_url | jsonify }},
-  {% if page.doi %}"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.doi | jsonify }}},
+  "encoding": {"@type": "MediaObject", "contentUrl": {{ page.url | append: "index.md" | absolute_url | jsonify }}, "encodingFormat": "text/markdown"},
+  {% if page.doi and page.doi_reservado != true %}"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.doi | jsonify }}},
   "sameAs": {{ page.doi | prepend: "https://doi.org/" | jsonify }},
   {% endif %}{% if page.licencia_url %}"license": {{ page.licencia_url | jsonify }},
   {% endif %}{% if page.palabras_clave %}"keywords": {{ page.palabras_clave | jsonify }},

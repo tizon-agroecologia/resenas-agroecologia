@@ -22,7 +22,13 @@ Las reseñas se cargan de a una, con los datos preparados en la carpeta [`zenodo
 ## 3. Antes de anunciar el sitio
 
 - Completar título, descripción y responsable en `_config.yml`, y la presentación en `acerca.md`.
-- Revisar los borradores y quitar `borrador: true` de los que se publiquen.
+- Revisar los borradores y quitar `borrador: true` de los que se publiquen. Si el DOI está reservado y todavía no se publicó en Zenodo, dejar `doi_reservado: true`.
+
+## 4. Versiones para IA
+
+Al publicar, `scripts/capa_ia.rb` crea una página por documento, una versión en Markdown de cada reseña y documento, `llms.txt`, `llms-full.txt` y el catálogo en JSON y CSV. Esos archivos no se editan: salen de `_data/`, `_resenas/` y `textos/`.
+
+Para verlo en una computadora: `ruby scripts/capa_ia.rb antes`, `bundle exec jekyll build` y `ruby scripts/capa_ia.rb despues`.
 
 ## Documentación consultada (diciembre de 2026)
 

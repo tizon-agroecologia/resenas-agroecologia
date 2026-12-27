@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{% assign d = site.data.trabajos | where: "ficha", page.ficha | first %}{% unless d %}{% assign d = site.data.materiales | where: "ficha", page.ficha | first %}{% endunless -%}
+{% assign ficha = page.ficha | prepend: "/documentos/" | append: "/" -%}
+<article class="resena">
+  <header>
+    <p class="temas"><a href="{{ page.seccion | relative_url }}">{{ page.titulo_seccion | escape }}</a>{% if page.parte %}<a href="{{ ficha | relative_url }}">Ficha del documento</a>{% endif %}</p>
+    <h1 class="documento">{{ page.title | escape }}</h1>
+    {% include documento.html d=d %}
+    {% if page.publicacion and d.fuente == nil %}<p class="fuente">Publicado en: {{ page.publicacion | escape }}</p>{% endif %}
+    {% if page.doi_original %}<p class="fuente">DOI: <a href="https://doi.org/{{ page.doi_original }}">{{ page.doi_original }}</a></p>{% endif %}
+    {% if page.licencia_original %}<p class="fuente">Licencia: {{ page.licencia_original | escape }}</p>{% endif %}
+    {% if d.pregunta and page.parte == nil %}<p class="pregunta">{{ d.pregunta | escape }}</p>{% endif %}
+  </header>
+  <p><a href="{{ d.original | relative_url }}">Abrir el original</a></p>
+  {% if page.con_resena %}<p>Citado en la reseña <a href="{{ d.tema | prepend: '/resenas/' | append: '/' | relative_url }}">{{ page.con_resena | escape }}</a></p>{% endif %}
+  <section aria-labelledby="t-texto">
+    <h2 id="t-texto">Texto del documento</h2>
+    <p class="fuente">Texto extraído automáticamente del original. Puede tener errores, y faltan las imágenes y el formato de algunas tablas. Para citar, conviene revisar el original.</p>
+    {% if page.partes %}<ul>{% for p in page.partes %}<li><a href="{{ p.nombre | append: '/' | prepend: page.url | relative_url }}">{{ p.titulo }}</a></li>{% endfor %}</ul>{% endif %}
+    <div class="texto extraido">{{ content }}</div>
+  </section>
+</article>

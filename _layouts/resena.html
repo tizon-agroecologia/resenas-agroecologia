@@ -17,7 +17,7 @@ layout: default
   <section class="original" aria-labelledby="t-original">
     <h2 id="t-original">Trabajos reseñados</h2>
     <ul class="lista">
-    {% for o in page.obras %}{% assign d = site.data.trabajos | where: "archivo", o.archivo | first %}{% assign destino = o.enlace %}{% if d.original %}{% assign destino = d.original | relative_url %}{% endif %}
+    {% for o in page.obras %}{% assign d = site.data.trabajos | where: "archivo", o.archivo | first %}{% assign destino = o.enlace %}{% if d.ficha %}{% assign destino = d.ficha | prepend: '/documentos/' | append: '/' | relative_url %}{% endif %}
       <li id="{{ o.clave }}">
         {{ o.autores | join: "; " | escape }} ({{ o.anio }}). {% if destino %}<a href="{{ destino | escape }}">{{ o.titulo | escape }}</a>{% else %}<cite>{{ o.titulo | escape }}</cite>{% endif %}.{% if o.publicacion %} {{ o.publicacion | escape }}.{% endif %}{% if o.doi %} <a href="https://doi.org/{{ o.doi }}">https://doi.org/{{ o.doi }}</a>{% endif %}{% if o.licencia %} Licencia: {{ o.licencia | escape }}.{% endif %}
       </li>
@@ -30,11 +30,11 @@ layout: default
     <dl class="ficha">
       <div><dt>Reseña escrita por</dt><dd>{% if page.autores.size == 0 or page.autores == nil %}Pendiente{% endif %}{% for a in page.autores %}{% if a.orcid %}<a href="https://orcid.org/{{ a.orcid }}">{{ a.nombre }} {{ a.apellido }}</a>{% else %}{{ a.nombre }} {{ a.apellido }}{% endif %}{% if a.afiliacion %} ({{ a.afiliacion }}){% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>
       <div><dt>Publicación</dt><dd>{{ page.fecha | date: "%d/%m/%Y" }}</dd></div>
-      <div><dt>DOI de la reseña</dt><dd>{% if page.doi and page.borrador %}{{ page.doi }} (reservado; el enlace funcionará cuando se publique en Zenodo){% elsif page.doi %}<a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>{% else %}Sin asignar{% endif %}</dd></div>
+      <div><dt>DOI de la reseña</dt><dd>{% if page.doi and page.doi_reservado %}{{ page.doi }} (reservado; el enlace funcionará cuando se publique en Zenodo){% elsif page.doi %}<a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>{% else %}Sin asignar{% endif %}</dd></div>
       {% if page.licencia %}<div><dt>Licencia de la reseña</dt><dd>{% if page.licencia_url %}<a href="{{ page.licencia_url }}" rel="license">{{ page.licencia }}</a>{% else %}{{ page.licencia }}{% endif %}</dd></div>{% endif %}
       {% if page.pdf %}<div><dt>Descarga</dt><dd><a href="{{ page.url | append: page.pdf | relative_url }}">PDF de la reseña</a></dd></div>{% endif %}
     </dl>
-    {% unless page.borrador %}<p><strong>Cómo citarla:</strong> {% for a in page.autores %}{{ a.apellido }}, {{ a.nombre }}{% unless forloop.last %}; {% endunless %}{% endfor %} ({{ page.fecha | date: "%Y" }}). <cite>{{ page.title | escape }}</cite> [Reseña temática]. {{ site.title }}. {% if page.doi %}<a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a>{% else %}{{ page.url | absolute_url }}{% endif %}</p>{% endunless %}
+    {% unless page.borrador %}<p><strong>Cómo citarla:</strong> {% for a in page.autores %}{{ a.apellido }}, {{ a.nombre }}{% unless forloop.last %}; {% endunless %}{% endfor %} ({{ page.fecha | date: "%Y" }}). <cite>{{ page.title | escape }}</cite> [Reseña temática]. {{ site.title }}. {% if page.doi and page.doi_reservado != true %}<a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a>{% else %}{{ page.url | absolute_url }}{% endif %}</p>{% endunless %}
     <p>Para citar los resultados, conviene citar el trabajo original.</p>
   </section>
   {% if page.versiones %}

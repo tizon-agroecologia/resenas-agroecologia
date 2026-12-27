@@ -1,0 +1,48 @@
+---
+layout: default
+title: Documentos y datos
+permalink: /documentos/
+descripcion: "Todos los documentos originales, con su texto completo, y el catálogo para descargar o consultar con IA."
+---
+<h1>{{ page.title }}</h1>
+<p class="entrada">{{ page.descripcion }}</p>
+{% assign documentos = site.data.trabajos | concat: site.data.materiales | sort: "titulo" -%}
+<section class="bloque">
+  <h2>Para usar con IA</h2>
+  <div class="texto">
+    <p>Cada reseña y cada documento tiene una versión en texto simple (Markdown), que se abre agregando <code>index.md</code> a su dirección.</p>
+    <ul>
+      <li><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a>: índice de todo el sitio, con enlaces a los textos.</li>
+      <li><a href="{{ '/llms-full.txt' | relative_url }}">llms-full.txt</a>: las reseñas completas en un solo archivo.</li>
+      <li><a href="{{ '/catalogo.json' | relative_url }}">catalogo.json</a> y <a href="{{ '/catalogo.csv' | relative_url }}">catalogo.csv</a>: los datos de los {{ documentos.size }} documentos, con enlace al texto y al original.</li>
+    </ul>
+    <p>Las reseñas tienen licencia CC BY 4.0. Los documentos conservan su autoría y sus propias condiciones. El texto de los documentos se extrajo de forma automática; en las páginas escaneadas se usó reconocimiento óptico y puede tener errores.</p>
+  </div>
+</section>
+<section class="bloque">
+  <h2>{{ documentos.size }} documentos</h2>
+  <ul class="lista documentos">
+  {% for d in documentos %}
+    <li>
+      {% include titulo.html d=d %}
+      {% include documento.html d=d %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": {{ site.title | append: ": catálogo de documentos" | jsonify }},
+  "description": {{ "Catálogo de documentos de agroecología de INTA, con autoría, año, tema, enlace al original y texto completo extraído." | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "inLanguage": "es",
+  "keywords": ["agroecología", "INTA", "Argentina"],
+  "creator": {"@type": "Person", "name": "F. Rodrigo Tizón"},
+  "distribution": [
+    {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": {{ "/catalogo.json" | absolute_url | jsonify }}},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": {{ "/catalogo.csv" | absolute_url | jsonify }}}
+  ]
+}
+</script>

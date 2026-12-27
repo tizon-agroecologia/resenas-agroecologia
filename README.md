@@ -1,6 +1,6 @@
 # Reseñas en agroecología
 
-Reseñas de los trabajos de agroecología producidos por INTA, una por tema, junto con boletines, revistas, cartillas y otros materiales en apartados. Cada reseña responde una pregunta de investigación o de investigación-acción participativa (IAP). Se leen en el sitio público (GitHub Pages) y cada una se archiva con su propio DOI en Zenodo. Los documentos originales no llevan un DOI nuevo.
+Reseñas de los trabajos de agroecología producidos por INTA, una por tema, junto con boletines, revistas, cartillas y otros materiales en apartados. Cada reseña responde una pregunta de investigación o de investigación-acción participativa (IAP). Se leen en el [sitio público](https://tizon-agroecologia.github.io/resenas-agroecologia/) y cada una se archiva con su propio DOI en Zenodo. Los documentos originales no llevan un DOI nuevo.
 
 | Carpeta | Contenido |
 |---|---|
@@ -11,6 +11,7 @@ Reseñas de los trabajos de agroecología producidos por INTA, una por tema, jun
 | `_apartados/` | Una ficha por apartado |
 | `resenas/<nombre>/` | El PDF de cada reseña, si tiene |
 | `originales/` | Los documentos de INTA, con su autoría original, en la carpeta de su tema o apartado |
+| `textos/` | El texto extraído de cada original, para buscadores e IA |
 | `plantillas/` | Modelos para crear reseñas y temas |
 | `zenodo/` | Los datos para cargar cada reseña en Zenodo, listos para copiar |
 | `docs/` | Guías de uso |

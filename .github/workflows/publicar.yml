@@ -24,7 +24,13 @@ jobs:
         run: ruby scripts/validar.rb
       - uses: actions/configure-pages@v5
         if: github.event_name != 'pull_request' && !github.event.repository.private
+      - name: Crear las páginas de los documentos
+        run: ruby scripts/capa_ia.rb antes
       - uses: actions/jekyll-build-pages@v1
+      - name: Agregar las versiones para IA y el catálogo
+        run: |
+          sudo chown -R "$USER" _site
+          ruby scripts/capa_ia.rb despues
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name != 'pull_request' && !github.event.repository.private
 

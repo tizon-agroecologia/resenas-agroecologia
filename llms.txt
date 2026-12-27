@@ -4,26 +4,26 @@
 
 > {{ site.description }}
 
-La autoría de la reseña es distinta de la de los trabajos reseñados: para los resultados, citar el trabajo original.
+- Las reseñas son de F. Rodrigo Tizón, con licencia CC BY 4.0. Los documentos originales son de INTA y de los autores que figuran en cada uno, y conservan sus condiciones.
+- Para citar un resultado, citar el trabajo original. Para citar la síntesis de un tema, citar la reseña.
+- Los enlaces llevan a versiones en Markdown. La página web de cada una tiene la misma dirección, sin `index.md`.
+- El texto de los documentos se extrajo de forma automática y puede tener errores. Los datos marcados "a confirmar" no están verificados.
 
 ## Reseñas
 
-{% assign resenas = site.resenas | sort: "title" %}{% for t in resenas %}{% unless t.borrador %}- [{{ t.title }}]({{ t.url | absolute_url }}): {{ t.respuesta | strip_newlines }}{% if t.doi %} DOI de la reseña: {{ t.doi }}{% endif %}
-{% for o in t.obras %}  - {{ o.autores | join: "; " }} ({{ o.anio }}). {{ o.titulo }}. {% assign d = site.data.trabajos | where: "archivo", o.archivo | first %}{% if o.doi %}https://doi.org/{{ o.doi }}{% elsif d.original %}{{ d.original | absolute_url }}{% else %}{{ o.enlace }}{% endif %}
-{% endfor %}{% endunless %}{% endfor %}
-## Temas
-
-{% for t in site.temas %}{% unless t.borrador %}- [{{ t.title }}]({{ t.url | absolute_url }}): {{ t.descripcion }}
+{% assign resenas = site.resenas | sort: "title" %}{% for t in resenas %}{% unless t.borrador %}- [{{ t.title }}]({{ t.url | append: "index.md" | absolute_url }}): {{ t.respuesta | strip_newlines }}
 {% endunless %}{% endfor %}
-## Apartados
+## Archivos completos
 
-{% assign apartados = site.apartados | sort: "orden" %}{% for a in apartados %}- [{{ a.title }}]({{ a.url | absolute_url }}): {{ a.descripcion }}
-{% endfor %}
+- [Reseñas completas]({{ "/llms-full.txt" | absolute_url }}): las reseñas en un solo archivo.
+- [Catálogo en JSON]({{ "/catalogo.json" | absolute_url }}): datos de todas las reseñas y documentos, con enlace al texto y al original.
+- [Catálogo en CSV]({{ "/catalogo.csv" | absolute_url }}): datos de los documentos, para planilla.
+{% assign temas = site.temas | sort: "title" %}{% for t in temas %}{% assign nombre = t.url | remove: "/temas/" | remove: "/" %}
+## Tema: {{ t.title }}
 
-## Documentos originales
+{% for d in site.data.trabajos %}{% if d.tema == nombre and d.ficha %}- [{{ d.titulo }}]({{ d.ficha | prepend: "/documentos/" | append: "/index.md" | absolute_url }}): {{ d.autoria }}, {{ d.anio }}. {{ d.pregunta }}
+{% endif %}{% endfor %}{% endfor %}{% assign apartados = site.apartados | sort: "orden" %}{% for a in apartados %}{% assign nombre = a.url | remove: "/apartados/" | remove: "/" %}
+## Apartado: {{ a.title }}
 
-Cada documento conserva su autoría.
-
-{% for d in site.data.trabajos %}{% if d.original %}- [{{ d.titulo }}]({{ d.original | absolute_url }}): {{ d.autoria }}, {{ d.anio }}.
-{% endif %}{% endfor %}{% for d in site.data.materiales %}{% if d.original %}- [{{ d.titulo }}]({{ d.original | absolute_url }}): {{ d.autoria }}, {{ d.anio }}.
-{% endif %}{% endfor %}
+{% for d in site.data.materiales %}{% if d.apartado == nombre and d.ficha %}- [{{ d.titulo }}]({{ d.ficha | prepend: "/documentos/" | append: "/index.md" | absolute_url }}): {{ d.autoria }}, {{ d.anio }}. {{ d.grupo }}
+{% endif %}{% endfor %}{% endfor %}

@@ -22,6 +22,7 @@ Copiar un bloque existente del archivo que corresponda, pegarlo donde deba apare
 - `grupo`: el subtítulo dentro del apartado.
 - `archivo`: el nombre del PDF en la carpeta de origen. Sirve para no repetir documentos y para citarlo en la reseña.
 - `original` y `peso`: opcionales. La dirección del archivo dentro de `originales/` y su tamaño, por ejemplo `2,4 MB`. Con ese dato, el título abre el original.
+- `ficha`: el nombre de la página del documento, que es también el de su texto en `textos/`. Se obtiene del nombre del archivo, con guiones y sin la extensión.
 - `enlace`: opcional. La dirección del documento en el repositorio de INTA. Se usa cuando no hay `original`.
 - `unidad`: opcional. La unidad de INTA (EEA, AER, instituto) o la región.
 - `identificador`: opcional, para el ISBN, ISSN o DOI.
@@ -30,6 +31,14 @@ Copiar un bloque existente del archivo que corresponda, pegarlo donde deba apare
 Mientras falte un dato se escribe `A confirmar`, o el dato seguido de `(a confirmar)`.
 
 El archivo se sube a `originales/`, en la carpeta de su tema o apartado, con nombre en minúsculas y sin tildes ni espacios. GitHub acepta hasta 100 MB por archivo (25 MB desde el navegador) y el sitio completo no puede pasar de 1 GB. No se suben los documentos que editó un tercero ni los que prohíben su reproducción, salvo permiso expreso. Rodrigo Tizón confirmó el 27 de diciembre de 2026 que tiene permiso para los que estaban en esa situación.
+
+Después se extrae su texto, que es lo que leen los buscadores y los sistemas de IA:
+
+```
+python3 scripts/extraer_textos.py
+```
+
+El programa crea en `textos/` los que falten. Si la lectura salió mal, se puede corregir ese archivo a mano.
 
 ## Agregar un apartado
 

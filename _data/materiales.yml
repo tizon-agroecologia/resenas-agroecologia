@@ -6,6 +6,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_no_1_agroecologia_del_inta.pdf
   original: originales/boletines/boletin_no_1_agroecologia_del_inta.pdf
+  ficha: boletin-no-1-agroecologia-del-inta
   peso: 16,5 MB
 
 - titulo: Boletín Agroecología n.º 2. Aspectos de los sistemas de transición agroecológica
@@ -15,6 +16,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_agroecologia_2_1.pdf
   original: originales/boletines/boletin_agroecologia_2_1.pdf
+  ficha: boletin-agroecologia-2-1
   peso: 11,4 MB
 
 - titulo: Boletín Agroecología n.º 3. Aspectos de los sistemas de transición agroecológica
@@ -24,6 +26,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_ndeg_3_agroecologia.pdf
   original: originales/boletines/boletin_ndeg_3_agroecologia.pdf
+  ficha: boletin-ndeg-3-agroecologia
   peso: 2,6 MB
 
 - titulo: Boletín Agroecología n.º 4. Aspectos de los sistemas de transición agroecológica (continuación)
@@ -33,6 +36,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_4_agroecologia.pdf
   original: originales/boletines/boletin_4_agroecologia.pdf
+  ficha: boletin-4-agroecologia
   peso: 8,2 MB
 
 - titulo: Boletín Agroecología n.º 6. Resiliencia socio-ecológica
@@ -42,6 +46,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_6_agroecologia.pdf
   original: originales/boletines/boletin_6_agroecologia.pdf
+  ficha: boletin-6-agroecologia
   peso: 0,3 MB
 
 - titulo: Boletín Agroecología n.º 7. Resiliencia socio-ecológica, 2.ª parte
@@ -51,6 +56,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_ndeg7_agroecologia.pdf
   original: originales/boletines/boletin_ndeg7_agroecologia.pdf
+  ficha: boletin-ndeg7-agroecologia
   peso: 2,6 MB
 
 - titulo: Boletín Agroecología n.º 8. Resiliencia socio-ecológica, 3.ª parte
@@ -60,6 +66,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_ndeg_8_agroecologia.pdf
   original: originales/boletines/boletin_ndeg_8_agroecologia.pdf
+  ficha: boletin-ndeg-8-agroecologia
   peso: 10,5 MB
 
 - titulo: Boletín Agroecología n.º 9. Los 10 elementos de la agroecología (FAO), 1.ª parte
@@ -69,6 +76,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_ndeg_9_agroecologia.pdf
   original: originales/boletines/boletin_ndeg_9_agroecologia.pdf
+  ficha: boletin-ndeg-9-agroecologia
   peso: 3,6 MB
 
 - titulo: Boletín Agroecología n.º 10. Los 10 elementos de la agroecología (FAO), 2.ª parte
@@ -78,6 +86,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_10_agroecologia.pdf
   original: originales/boletines/boletin_10_agroecologia.pdf
+  ficha: boletin-10-agroecologia
   peso: 3,3 MB
 
 - titulo: Boletín Agroecología n.º 11. Los 10 elementos de la agroecología (FAO), 3.ª parte
@@ -87,6 +96,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_11_agroecologia.pdf
   original: originales/boletines/boletin_11_agroecologia.pdf
+  ficha: boletin-11-agroecologia
   peso: 2,5 MB
 
 - titulo: Boletín Agroecología n.º 15. Compostaje, 1.ª parte
@@ -96,6 +106,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_agroecologia_ndeg15.pdf
   original: originales/boletines/boletin_agroecologia_ndeg15.pdf
+  ficha: boletin-agroecologia-ndeg15
   peso: 2,7 MB
 
 - titulo: Boletín Agroecología n.º 16. Compostaje, 2.ª parte
@@ -105,6 +116,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_agroecologia_ndeg16.pdf
   original: originales/boletines/boletin_agroecologia_ndeg16.pdf
+  ficha: boletin-agroecologia-ndeg16
   peso: 4,0 MB
 
 - titulo: Boletín Agroecología n.º 17. Compostaje, 3.ª parte
@@ -114,6 +126,7 @@
   grupo: Boletín Agroecología (AER Corrientes)
   archivo: boletin_agroecologia_ndeg17.pdf
   original: originales/boletines/boletin_agroecologia_ndeg17.pdf
+  ficha: boletin-agroecologia-ndeg17
   peso: 5,5 MB
 
 - titulo: conCIENCIA ambiental n.º 18, septiembre-octubre 2016
@@ -123,6 +136,7 @@
   grupo: conCIENCIA ambiental (Programa Nacional Recursos Naturales)
   archivo: boletin_conciencia_ambiental_18_sept_oct_2016.pdf
   original: originales/boletines/boletin_conciencia_ambiental_18_sept_oct_2016.pdf
+  ficha: boletin-conciencia-ambiental-18-sept-oct-2016
   peso: 0,8 MB
 
 - titulo: conCIENCIA ambiental n.º 20, enero-febrero 2017
@@ -132,6 +146,7 @@
   grupo: conCIENCIA ambiental (Programa Nacional Recursos Naturales)
   archivo: bole_conciencia_ambiental_20_ene_feb_2017.pdf
   original: originales/boletines/bole_conciencia_ambiental_20_ene_feb_2017.pdf
+  ficha: bole-conciencia-ambiental-20-ene-feb-2017
   peso: 0,8 MB
 
 - titulo: conCIENCIA ambiental n.º 21, marzo-abril 2017
@@ -141,6 +156,7 @@
   grupo: conCIENCIA ambiental (Programa Nacional Recursos Naturales)
   archivo: boletin_conciencia_ambiental_nro._21_marzo_abril_2017.pdf
   original: originales/boletines/boletin_conciencia_ambiental_nro._21_marzo_abril_2017.pdf
+  ficha: boletin-conciencia-ambiental-nro-21-marzo-abril-2017
   peso: 0,7 MB
 
 - titulo: conCIENCIA ambiental n.º 22, mayo-junio 2017
@@ -150,6 +166,7 @@
   grupo: conCIENCIA ambiental (Programa Nacional Recursos Naturales)
   archivo: boletin_conciencia_ambiental_22_mayo_junio_2017.pdf
   original: originales/boletines/boletin_conciencia_ambiental_22_mayo_junio_2017.pdf
+  ficha: boletin-conciencia-ambiental-22-mayo-junio-2017
   peso: 0,7 MB
 
 - titulo: conCIENCIA ambiental n.º 25, noviembre-diciembre 2017
@@ -159,6 +176,7 @@
   grupo: conCIENCIA ambiental (Programa Nacional Recursos Naturales)
   archivo: bole_conciencia_ambiental_25_nov_dic_2017.pdf
   original: originales/boletines/bole_conciencia_ambiental_25_nov_dic_2017.pdf
+  ficha: bole-conciencia-ambiental-25-nov-dic-2017
   peso: 0,8 MB
 
 - titulo: conCIENCIA ambiental n.º 27, marzo-abril 2018
@@ -168,6 +186,7 @@
   grupo: conCIENCIA ambiental (Programa Nacional Recursos Naturales)
   archivo: inta_bole_con_ciencia_ambiental_27_mzo_abril_2018.pdf
   original: originales/boletines/inta_bole_con_ciencia_ambiental_27_mzo_abril_2018.pdf
+  ficha: inta-bole-con-ciencia-ambiental-27-mzo-abril-2018
   peso: 0,8 MB
 
 - titulo: conCIENCIA ambiental n.º 30, septiembre-octubre 2018
@@ -177,6 +196,7 @@
   grupo: conCIENCIA ambiental (Programa Nacional Recursos Naturales)
   archivo: boletin_conciencia_ambiental_nro._30_septiembre_octubre_2018.pdf
   original: originales/boletines/boletin_conciencia_ambiental_nro._30_septiembre_octubre_2018.pdf
+  ficha: boletin-conciencia-ambiental-nro-30-septiembre-octubre-2018
   peso: 0,8 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 24, octubre 2015
@@ -186,6 +206,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: boletin_semanal_eea-numero_24.pdf
   original: originales/boletines/boletin_semanal_eea-numero_24.pdf
+  ficha: boletin-semanal-eea-numero-24
   peso: 0,6 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 30, noviembre 2015
@@ -195,6 +216,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: boletin_semanal_eea-numero_30.pdf
   original: originales/boletines/boletin_semanal_eea-numero_30.pdf
+  ficha: boletin-semanal-eea-numero-30
   peso: 0,6 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 32, noviembre 2015
@@ -204,6 +226,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: boletin_semanal_eea-numero_32.pdf
   original: originales/boletines/boletin_semanal_eea-numero_32.pdf
+  ficha: boletin-semanal-eea-numero-32
   peso: 0,5 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 33, diciembre 2015
@@ -213,6 +236,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: boletin_semanal_eea-numero_33.pdf
   original: originales/boletines/boletin_semanal_eea-numero_33.pdf
+  ficha: boletin-semanal-eea-numero-33
   peso: 0,6 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 101, junio 2017
@@ -222,6 +246,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_101.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_101.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-101
   peso: 0,8 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 102, junio 2017
@@ -231,6 +256,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_102.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_102.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-102
   peso: 0,8 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 103, junio 2017
@@ -240,6 +266,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_103.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_103.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-103
   peso: 0,8 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 143, mayo 2018
@@ -249,6 +276,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_143.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_143.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-143
   peso: 1,0 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 159, septiembre 2018
@@ -258,6 +286,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_159.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_159.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-159
   peso: 0,9 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 166, noviembre 2018
@@ -267,6 +296,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_166.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_166.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-166
   peso: 0,9 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 176, marzo 2019
@@ -276,6 +306,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_176.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_176.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-176
   peso: 0,6 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 192, julio 2019
@@ -285,6 +316,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_192.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_192.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-192
   peso: 0,5 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 193, agosto 2019
@@ -294,6 +326,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_193.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_193.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-193
   peso: 0,5 MB
 
 - titulo: Boletín semanal EEA Paraná n.º 203, octubre 2019
@@ -303,6 +336,7 @@
   grupo: Boletín semanal EEA Paraná
   archivo: inta_boletin_semanal_eea_parana_numero_203.pdf
   original: originales/boletines/inta_boletin_semanal_eea_parana_numero_203.pdf
+  ficha: inta-boletin-semanal-eea-parana-numero-203
   peso: 0,6 MB
 
 - titulo: Boletín EEA Concepción del Uruguay n.º 198, diciembre 2019
@@ -312,6 +346,7 @@
   grupo: Boletín EEA Concepción del Uruguay
   archivo: 201912_boletin_inta_concepcion_del_uruguay-_ano_v_n_198.pdf
   original: originales/boletines/201912_boletin_inta_concepcion_del_uruguay-_ano_v_n_198.pdf
+  ficha: 201912-boletin-inta-concepcion-del-uruguay-ano-v-n-198
   peso: 0,5 MB
 
 - titulo: Boletín EEA Concepción del Uruguay n.º 199, diciembre 2019
@@ -321,6 +356,7 @@
   grupo: Boletín EEA Concepción del Uruguay
   archivo: 201912_boletin_inta_concepcion_del_uruguay-_ano_v_n_199.pdf
   original: originales/boletines/201912_boletin_inta_concepcion_del_uruguay-_ano_v_n_199.pdf
+  ficha: 201912-boletin-inta-concepcion-del-uruguay-ano-v-n-199
   peso: 0,5 MB
 
 - titulo: Boletín EEA Concepción del Uruguay n.º 221, septiembre 2020
@@ -330,6 +366,7 @@
   grupo: Boletín EEA Concepción del Uruguay
   archivo: 221_-_2020_09_04_boletin_inta_concepcion_del_uruguay_ano_vi.pdf
   original: originales/boletines/221_-_2020_09_04_boletin_inta_concepcion_del_uruguay_ano_vi.pdf
+  ficha: 221-2020-09-04-boletin-inta-concepcion-del-uruguay-ano-vi
   peso: 0,4 MB
 
 - titulo: Boletín EEA Concepción del Uruguay n.º 250, diciembre 2022
@@ -340,6 +377,7 @@
   identificador: ISSN 1853-1121
   archivo: inta_-_boletin_eea_concepcion_del_uruguay_250_20221219.pdf
   original: originales/boletines/inta_-_boletin_eea_concepcion_del_uruguay_250_20221219.pdf
+  ficha: inta-boletin-eea-concepcion-del-uruguay-250-20221219
   peso: 0,5 MB
 
 - titulo: Boletín del Grupo de Socioeconomía n.º 1, enero-marzo 2020. Agroecología, un sistema de producción posible y rentable
@@ -349,6 +387,7 @@
   grupo: Boletín EEA Concepción del Uruguay
   archivo: boletin_socieconomia_1_1_2020.pdf
   original: originales/boletines/boletin_socieconomia_1_1_2020.pdf
+  ficha: boletin-socieconomia-1-1-2020
   peso: 2,8 MB
 
 - titulo: El Camino n.º 1, julio 2015
@@ -358,6 +397,7 @@
   grupo: El Camino (Centro Regional Buenos Aires Norte)
   archivo: script-tmp-inta_-_01-el-camino.pdf
   original: originales/boletines/script-tmp-inta_-_01-el-camino.pdf
+  ficha: inta-01-el-camino
   peso: 3,5 MB
 
 - titulo: El Camino n.º 2, agosto 2015
@@ -367,6 +407,7 @@
   grupo: El Camino (Centro Regional Buenos Aires Norte)
   archivo: inta_-_02_-_el_camino.pdf
   original: originales/boletines/inta_-_02_-_el_camino.pdf
+  ficha: inta-02-el-camino
   peso: 6,9 MB
 
 - titulo: El Camino n.º 3, octubre 2015
@@ -376,6 +417,7 @@
   grupo: El Camino (Centro Regional Buenos Aires Norte)
   archivo: inta_-_03_-_el_camino.pdf
   original: originales/boletines/inta_-_03_-_el_camino.pdf
+  ficha: inta-03-el-camino
   peso: 4,7 MB
 
 - titulo: Boletín CIPAF n.º 1, agosto 2009
@@ -385,6 +427,7 @@
   grupo: Boletín CIPAF
   archivo: script-tmp-inta_boletn_cipaf_n_1__-_agosto_2009_-_actualidad_del.pdf
   original: originales/boletines/script-tmp-inta_boletn_cipaf_n_1__-_agosto_2009_-_actualidad_del.pdf
+  ficha: inta-boletn-cipaf-n-1-agosto-2009-actualidad-del
   peso: 1,0 MB
 
 - titulo: CIPAF Informa n.º 3, octubre 2009
@@ -394,6 +437,7 @@
   grupo: Boletín CIPAF
   archivo: script-tmp-inta_boletn_cipaf_n_3_-_octubre_de_2009.pdf
   original: originales/boletines/script-tmp-inta_boletn_cipaf_n_3_-_octubre_de_2009.pdf
+  ficha: inta-boletn-cipaf-n-3-octubre-de-2009
   peso: 0,8 MB
 
 - titulo: Boletín ProHuerta La Pampa, abril 2019
@@ -403,6 +447,7 @@
   grupo: ProHuerta La Pampa
   archivo: boletin-prohuerta-lapampa-abril-2019.pdf
   original: originales/boletines/boletin-prohuerta-lapampa-abril-2019.pdf
+  ficha: boletin-prohuerta-lapampa-abril-2019
   peso: 0,5 MB
 
 - titulo: Boletín ProHuerta La Pampa, mayo 2019
@@ -412,6 +457,7 @@
   grupo: ProHuerta La Pampa
   archivo: boletin-prohuerta-lapampa-mayo-2019.pdf
   original: originales/boletines/boletin-prohuerta-lapampa-mayo-2019.pdf
+  ficha: boletin-prohuerta-lapampa-mayo-2019
   peso: 0,6 MB
 
 - titulo: Voces del Territorio n.º 30, octubre 2016
@@ -421,6 +467,7 @@
   grupo: Otros boletines
   archivo: inta_voces_del_territorio._boletin_no_30.pdf
   original: originales/boletines/inta_voces_del_territorio._boletin_no_30.pdf
+  ficha: inta-voces-del-territorio-boletin-no-30
   peso: 0,4 MB
 
 - titulo: Por el Territorio Este n.º 17, octubre 2014
@@ -431,6 +478,7 @@
   identificador: ISSN 1851-9245
   archivo: script-tmp-inta_-_por_el_territorio_este_no17-_octubre_de_2014.pdf
   original: originales/boletines/script-tmp-inta_-_por_el_territorio_este_no17-_octubre_de_2014.pdf
+  ficha: inta-por-el-territorio-este-no17-octubre-de-2014
   peso: 0,2 MB
 
 - titulo: INTA Informa n.º 141, marzo 2014. El año de los agricultores familiares
@@ -440,6 +488,7 @@
   grupo: Otros boletines
   archivo: script-tmp-inta_-_141_marzo_2014_el_ao_de_los_agricultores_famil.pdf
   original: originales/boletines/script-tmp-inta_-_141_marzo_2014_el_ao_de_los_agricultores_famil.pdf
+  ficha: inta-141-marzo-2014-el-ao-de-los-agricultores-famil
   peso: 1,1 MB
 
 - titulo: Visión Rural n.º 135, noviembre-diciembre 2020
@@ -450,6 +499,7 @@
   identificador: ISSN 0328-7009
   archivo: inta_vr_135_nov_dic2020.pdf
   original: originales/revistas/inta_vr_135_nov_dic2020.pdf
+  ficha: inta-vr-135-nov-dic2020
   peso: 9,2 MB
 
 - titulo: Visión Rural n.º 138, julio-agosto 2021
@@ -460,6 +510,7 @@
   identificador: ISSN 0328-7009
   archivo: inta_visionrural_138.pdf
   original: originales/revistas/inta_visionrural_138.pdf
+  ficha: inta-visionrural-138
   peso: 12,7 MB
 
 - titulo: Visión Rural n.º 141, marzo-abril 2022
@@ -470,6 +521,7 @@
   identificador: ISSN 0328-7009
   archivo: inta_vision_rural_141-mar-abr2022_sp.pdf
   original: originales/revistas/inta_vision_rural_141-mar-abr2022_sp.pdf
+  ficha: inta-vision-rural-141-mar-abr2022-sp
   peso: 15,7 MB
 
 - titulo: Cultivos intensivos bajo cubierta, año 1 n.º 1
@@ -480,6 +532,7 @@
   identificador: ISSN 2718-6458
   archivo: intasp_cultivos-intensivos_di_proyecto_a1n1_2020_1.pdf
   original: originales/revistas/intasp_cultivos-intensivos_di_proyecto_a1n1_2020_1.pdf
+  ficha: intasp-cultivos-intensivos-di-proyecto-a1n1-2020-1
   peso: 3,6 MB
 
 - titulo: Cultivos intensivos bajo cubierta, año 3 n.º 3
@@ -490,6 +543,7 @@
   identificador: ISSN 2718-6458
   archivo: intasp_cultivos_intensivos_bajo_cubierta_idei_en_el_marco_del_pei009_a3_nro3_2022_vf.pdf
   original: originales/revistas/intasp_cultivos_intensivos_bajo_cubierta_idei_en_el_marco_del_pei009_a3_nro3_2022_vf.pdf
+  ficha: intasp-cultivos-intensivos-bajo-cubierta-idei-en-el-marco-del-pei009-a3-nro3-2022-vf
   peso: 4,7 MB
 
 - titulo: Para Mejorar la Producción (PMP) n.º 58
@@ -499,6 +553,7 @@
   grupo: Otras revistas
   archivo: inta-oliveros.revista-pmp-58.2019.pdf
   original: originales/revistas/inta-oliveros.revista-pmp-58.2019.pdf
+  ficha: inta-oliveros-revista-pmp-58-2019
   peso: 20,9 MB
 
 - titulo: Construyendo Vínculos
@@ -510,6 +565,7 @@
   identificador: ISSN 2250-5539
   archivo: inta.revista-construyendo-vinculos.pdf
   original: originales/revistas/inta.revista-construyendo-vinculos.pdf
+  ficha: inta-revista-construyendo-vinculos
   peso: 32,9 MB
 
 - titulo: Fruticultura & Diversificación n.º 87, primer cuatrimestre 2021
@@ -519,6 +575,7 @@
   grupo: Otras revistas
   archivo: revista_87_fyd.pdf
   original: originales/revistas/revista_87_fyd.pdf
+  ficha: revista-87-fyd
   peso: 8,2 MB
 
 - titulo: Ida & Vuelta Rural n.º 33, junio 2012
@@ -528,6 +585,7 @@
   grupo: Otras revistas
   archivo: script-tmp-ida-y-vuelta_33_color.pdf
   original: originales/revistas/script-tmp-ida-y-vuelta_33_color.pdf
+  ficha: ida-y-vuelta-33-color
   peso: 4,0 MB
 
 - titulo: Ciencia y Tecnología de los Cultivos Industriales, año I n.º 1. Caña de azúcar
@@ -538,6 +596,7 @@
   identificador: ISSN 1853-7677
   archivo: script-tmp-inta-revista-ciencia-y-tecnologa-de-los-cultivos-indu.pdf
   original: originales/revistas/script-tmp-inta-revista-ciencia-y-tecnologa-de-los-cultivos-indu.pdf
+  ficha: inta-revista-ciencia-y-tecnologa-de-los-cultivos-indu
   peso: 11,4 MB
 
 - titulo: Manual de cultivos para la huerta orgánica familiar
@@ -548,6 +607,7 @@
   identificador: ISBN 978-987-521-324-1
   archivo: script-tmp-manual_cultivos_pro_huerta_-_cerbas.pdf
   original: originales/cartillas-e-informes/script-tmp-manual_cultivos_pro_huerta_-_cerbas.pdf
+  ficha: manual-cultivos-pro-huerta-cerbas
   peso: 8,2 MB
 
 - titulo: Manual de horticultura periurbana
@@ -558,6 +618,7 @@
   identificador: ISBN 978-987-679-151-9
   archivo: script-tmp-manual_de_horticultura_urbana_y_periurbana.pdf
   original: originales/cartillas-e-informes/script-tmp-manual_de_horticultura_urbana_y_periurbana.pdf
+  ficha: manual-de-horticultura-urbana-y-periurbana
   peso: 5,3 MB
 
 - titulo: 'Seguridad y soberanía alimentaria: necesidades y derechos. De la proyección a la acción'
@@ -569,6 +630,7 @@
   enlace: https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/17750
   archivo: 20220117_-_autoproduccion_de_alimentos_cvc.pdf
   original: originales/cartillas-e-informes/20220117_-_autoproduccion_de_alimentos_cvc.pdf
+  ficha: 20220117-autoproduccion-de-alimentos-cvc
   peso: 1,4 MB
 
 - titulo: Jóvenes promotores sembrando futuro
@@ -578,6 +640,7 @@
   grupo: Huerta y ProHuerta
   archivo: inta_las_brenas_jovenes_promotores_sembrando_futuro_2022.pdf
   original: originales/cartillas-e-informes/inta_las_brenas_jovenes_promotores_sembrando_futuro_2022.pdf
+  ficha: inta-las-brenas-jovenes-promotores-sembrando-futuro-2022
   peso: 7,5 MB
 
 - titulo: 'Huerta agroecológica. Módulo suelo agrícola: prácticas con el suelo de mi huerta'
@@ -587,6 +650,7 @@
   grupo: Huerta y ProHuerta
   archivo: huerta_suelos_2_nov_2018_practica.pdf
   original: originales/cartillas-e-informes/huerta_suelos_2_nov_2018_practica.pdf
+  ficha: huerta-suelos-2-nov-2018-practica
   peso: 0,5 MB
 
 - titulo: 'ProHuerta: desde una mirada de los derechos humanos y las políticas de género'
@@ -597,6 +661,7 @@
   identificador: ISBN 978-987-521-639-6
   archivo: inta_-_cartilla_prohuerta_ddhh_y_genero_web.pdf
   original: originales/cartillas-e-informes/inta_-_cartilla_prohuerta_ddhh_y_genero_web.pdf
+  ficha: inta-cartilla-prohuerta-ddhh-y-genero-web
   peso: 1,6 MB
 
 - titulo: Guía para la comunicación de ProHuerta
@@ -607,6 +672,7 @@
   unidad: Programa ProHuerta (nacional)
   archivo: guia_de_comunicacion_porhuerta_c_compressed_1.pdf
   original: originales/cartillas-e-informes/guia_de_comunicacion_porhuerta_c_compressed_1.pdf
+  ficha: guia-de-comunicacion-porhuerta-c-compressed-1
   peso: 0,8 MB
 
 - titulo: Uso de plaguicidas agroecológicos en hortalizas, frutales y jardines
@@ -617,6 +683,7 @@
   unidad: AER Crespo
   archivo: cap_1446_hoja_informativa_cuidados_productos_agroecologicos_para_publicar_26_05.pdf
   original: originales/cartillas-e-informes/cap_1446_hoja_informativa_cuidados_productos_agroecologicos_para_publicar_26_05.pdf
+  ficha: cap-1446-hoja-informativa-cuidados-productos-agroecologicos-para-publicar-26-05
   peso: 0,5 MB
 
 - titulo: Insecticidas y acaricidas comerciales registrados para el control agroecológico de plagas en hortalizas, frutales y jardines
@@ -627,6 +694,7 @@
   unidad: AER Crespo
   archivo: cap_1447_hoja_informativa_insecticidas_agroecologicos_sugerencias_con_enlace_al_cap_1446.doc.pdf
   original: originales/cartillas-e-informes/cap_1447_hoja_informativa_insecticidas_agroecologicos_sugerencias_con_enlace_al_cap_1446.doc.pdf
+  ficha: cap-1447-hoja-informativa-insecticidas-agroecologicos-sugerencias-con-enlace-al-cap-1446-doc
   peso: 0,5 MB
 
 - titulo: Consideraciones para la producción de huevos agroecológicos
@@ -637,6 +705,7 @@
   unidad: AER Chascomús, EEA Cuenca del Salado
   archivo: huevos_agroecologicos_aer_chascomus_.pdf
   original: originales/cartillas-e-informes/huevos_agroecologicos_aer_chascomus_.pdf
+  ficha: huevos-agroecologicos-aer-chascomus
   peso: 1,4 MB
 
 - titulo: Prácticas recomendadas para el manejo de algodón en sistemas agroecológicos en el norte argentino
@@ -647,6 +716,7 @@
   unidad: EEA Sáenz Peña y EEA Santiago del Estero
   archivo: infografia_algodon_agroecologico_final.pdf
   original: originales/cartillas-e-informes/infografia_algodon_agroecologico_final.pdf
+  ficha: infografia-algodon-agroecologico-final
   peso: 0,9 MB
 
 - titulo: Alimentos producidos con enfoque agroecológico
@@ -657,6 +727,7 @@
   unidad: INTA Necochea
   archivo: cartilla_alimentos_agroecologicos_-_frescura_natural_impresion.pdf
   original: originales/cartillas-e-informes/cartilla_alimentos_agroecologicos_-_frescura_natural_impresion.pdf
+  ficha: cartilla-alimentos-agroecologicos-frescura-natural-impresion
   peso: 16,6 MB
 
 - titulo: Agroecología y desarrollo
@@ -667,6 +738,7 @@
   unidad: EEA Oliveros
   archivo: inta-agroecologia-y-desarrollo-eea-oliveros-santa-fe.pdf
   original: originales/cartillas-e-informes/inta-agroecologia-y-desarrollo-eea-oliveros-santa-fe.pdf
+  ficha: inta-agroecologia-y-desarrollo-eea-oliveros-santa-fe
   peso: 1,2 MB
 
 - titulo: Manual de uso seguro y responsable de agroquímicos en cultivos frutihortícolas
@@ -677,6 +749,7 @@
   identificador: ISBN 978-987-521-780-5
   archivo: inta-manual-uso-agroquimicos-frutihorticola.pdf
   original: originales/cartillas-e-informes/inta-manual-uso-agroquimicos-frutihorticola.pdf
+  ficha: inta-manual-uso-agroquimicos-frutihorticola
   peso: 34,6 MB
 
 - titulo: Tecnología de aplicación de agroquímicos
@@ -687,6 +760,7 @@
   identificador: ISBN 978-84-96023-88-8
   archivo: inta_tecnologia-de-aplicacion-de-agroquimicos.pdf
   original: originales/cartillas-e-informes/inta_tecnologia-de-aplicacion-de-agroquimicos.pdf
+  ficha: inta-tecnologia-de-aplicacion-de-agroquimicos
   peso: 12,5 MB
   fuente: INTA Alto Valle
 
@@ -698,6 +772,7 @@
   unidad: AER Villa Regina, EEA Alto Valle
   archivo: script-tmp-inta_equipo-para-la-aplicacion-de-agroquimicos.pdf
   original: originales/cartillas-e-informes/script-tmp-inta_equipo-para-la-aplicacion-de-agroquimicos.pdf
+  ficha: inta-equipo-para-la-aplicacion-de-agroquimicos
   peso: 1,5 MB
 
 - titulo: 'Abejas y agroquímicos: cuidarlas es cuidarnos'
@@ -708,6 +783,7 @@
   unidad: Programa Nacional Apícola
   archivo: abejas_y_agroquimicos_cuidarlas_es_cuidarnos.pdf
   original: originales/cartillas-e-informes/abejas_y_agroquimicos_cuidarlas_es_cuidarnos.pdf
+  ficha: abejas-y-agroquimicos-cuidarlas-es-cuidarnos
   peso: 2,7 MB
 
 - titulo: 10 preguntas frecuentes sobre el uso responsable de agroquímicos. Hoja informativa n.º 20
@@ -717,6 +793,7 @@
   grupo: Uso de agroquímicos
   archivo: intasp_paunero_hoja_informativa_10_pf_agroquimicos.pdf
   original: originales/cartillas-e-informes/intasp_paunero_hoja_informativa_10_pf_agroquimicos.pdf
+  ficha: intasp-paunero-hoja-informativa-10-pf-agroquimicos
   peso: 1,0 MB
 
 - titulo: Uso seguro de agroquímicos. Hoja informativa n.º 5
@@ -726,6 +803,7 @@
   grupo: Uso de agroquímicos
   archivo: script-tmp-uso_agroquimicos.pdf
   original: originales/cartillas-e-informes/script-tmp-uso_agroquimicos.pdf
+  ficha: uso-agroquimicos
   peso: 1,1 MB
 
 - titulo: Uso de agroquímicos. Recomendaciones básicas
@@ -736,6 +814,7 @@
   unidad: EEA Mendoza
   archivo: inta_uso_de_agroquimicos.pdf
   original: originales/cartillas-e-informes/inta_uso_de_agroquimicos.pdf
+  ficha: inta-uso-de-agroquimicos
   peso: 0,5 MB
 
 - titulo: Agroquímicos. Tiempos de carencia para cultivos hortícolas de fruto
@@ -746,6 +825,7 @@
   unidad: EEA AMBA, territorio sur del AMBA
   archivo: diptico-agroquimicos_fruta_senasa_inta_curvas.pdf
   original: originales/cartillas-e-informes/diptico-agroquimicos_fruta_senasa_inta_curvas.pdf
+  ficha: diptico-agroquimicos-fruta-senasa-inta-curvas
   peso: 4,5 MB
 
 - titulo: Agroquímicos. Tiempos de carencia para cultivos hortícolas de hoja
@@ -756,6 +836,7 @@
   unidad: EEA AMBA, territorio sur del AMBA
   archivo: diptico-agroquimicos_senasa_inta_curvas_0.pdf
   original: originales/cartillas-e-informes/diptico-agroquimicos_senasa_inta_curvas_0.pdf
+  ficha: diptico-agroquimicos-senasa-inta-curvas-0
   peso: 4,7 MB
 
 - titulo: Registro de aplicaciones de agroquímicos (actualización 2022)
@@ -765,6 +846,7 @@
   grupo: Uso de agroquímicos
   archivo: inta.ascasubi-act-2022-registro_aplicaciones_de_agroquimicos.pdf
   original: originales/cartillas-e-informes/inta.ascasubi-act-2022-registro_aplicaciones_de_agroquimicos.pdf
+  ficha: inta-ascasubi-act-2022-registro-aplicaciones-de-agroquimicos
   peso: 7,5 MB
 
 - titulo: Cuadernillo de campo. Planillas de registro de aplicaciones
@@ -775,6 +857,7 @@
   unidad: A confirmar
   archivo: planillas.registro_aplicaciones.agroquimicos.pdf
   original: originales/cartillas-e-informes/planillas.registro_aplicaciones.agroquimicos.pdf
+  ficha: planillas-registro-aplicaciones-agroquimicos
   peso: 0,3 MB
 
 - titulo: Portada del Registro de aplicaciones de agroquímicos
@@ -785,6 +868,7 @@
   unidad: A confirmar
   archivo: portada.registro.aplicacion.agroquimicos.pdf
   original: originales/cartillas-e-informes/portada.registro.aplicacion.agroquimicos.pdf
+  ficha: portada-registro-aplicacion-agroquimicos
   peso: 1,4 MB
 
 - titulo: Módulo agroecológico de rotación agrícola extensiva. Resultados del cultivo de soja
@@ -795,6 +879,7 @@
   identificador: ISSN 0325-8874
   archivo: 7_modulo_agroecologico_de_rotacion_agricola_extensiva.pdf
   original: originales/cartillas-e-informes/7_modulo_agroecologico_de_rotacion_agricola_extensiva.pdf
+  ficha: 7-modulo-agroecologico-de-rotacion-agricola-extensiva
   peso: 0,7 MB
 
 - titulo: Aportes agroecológicos para la producción de maíz en el área de riego del noroeste de Córdoba
@@ -805,6 +890,7 @@
   unidad: AER Cruz del Eje
   archivo: inta_-_aportes_agroecologicos_para_la_produccion_de_maiz_en_el_area_de_riego_del.pdf
   original: originales/cartillas-e-informes/inta_-_aportes_agroecologicos_para_la_produccion_de_maiz_en_el_area_de_riego_del.pdf
+  ficha: inta-aportes-agroecologicos-para-la-produccion-de-maiz-en-el-area-de-riego-del
   peso: 0,1 MB
 
 - titulo: Estudio comparativo de trampas de luz (LED) con energía solar para la captura masiva de polilla del tomate en invernaderos de Entre Ríos
@@ -814,6 +900,7 @@
   grupo: Módulos y ensayos agroecológicos
   archivo: inta_concordia_trampas_leds_1.pdf
   original: originales/cartillas-e-informes/inta_concordia_trampas_leds_1.pdf
+  ficha: inta-concordia-trampas-leds-1
   peso: 0,9 MB
 
 - titulo: Los residuos de la industria sucro-alcoholera argentina
@@ -823,6 +910,7 @@
   grupo: Módulos y ensayos agroecológicos
   archivo: inta_residuos_sucro_alcoholera_argentina.pdf
   original: originales/cartillas-e-informes/inta_residuos_sucro_alcoholera_argentina.pdf
+  ficha: inta-residuos-sucro-alcoholera-argentina
   peso: 0,6 MB
 
 - titulo: Factibilidad técnica y económica del cultivo de frutilla en sustrato. Informe de avance
@@ -832,6 +920,7 @@
   grupo: Módulos y ensayos agroecológicos
   archivo: frutilla_en_sustrato._informe_de_avance._mayo_2020_al_2_julio.pdf
   original: originales/cartillas-e-informes/frutilla_en_sustrato._informe_de_avance._mayo_2020_al_2_julio.pdf
+  ficha: frutilla-en-sustrato-informe-de-avance-mayo-2020-al-2-julio
   peso: 11,4 MB
 
 - titulo: Caracterización de zonas y subzonas RIAN Entre Ríos
@@ -842,6 +931,7 @@
   unidad: EEA Paraná
   archivo: inta_2014_caracterizacion_subzonas_agroecologias_entre_rios.pdf
   original: originales/cartillas-e-informes/inta_2014_caracterizacion_subzonas_agroecologias_entre_rios.pdf
+  ficha: inta-2014-caracterizacion-subzonas-agroecologias-entre-rios
   peso: 0,8 MB
 
 - titulo: Rendimiento de híbridos de sorgo granífero en diferentes ambientes agroecológicos
@@ -852,6 +942,7 @@
   identificador: ISSN 0325-8874
   archivo: rendimiento_hibridos_sorgo_granifero_diferentes_ambientes_agroecologicos.pdf
   original: originales/cartillas-e-informes/rendimiento_hibridos_sorgo_granifero_diferentes_ambientes_agroecologicos.pdf
+  ficha: rendimiento-hibridos-sorgo-granifero-diferentes-ambientes-agroecologicos
   peso: 0,7 MB
 
 - titulo: Información técnica. Producción vegetal 2022
@@ -861,6 +952,7 @@
   grupo: Información técnica regional
   archivo: inta_crsantafe_eearafaela_informacion_tecnica_produccion_vegetal_2022.pdf
   original: originales/cartillas-e-informes/inta_crsantafe_eearafaela_informacion_tecnica_produccion_vegetal_2022.pdf
+  ficha: inta-crsantafe-eearafaela-informacion-tecnica-produccion-vegetal-2022
   peso: 5,7 MB
 
 - titulo: Actualización técnica en cultivos de cosecha fina 2013/14
@@ -871,6 +963,7 @@
   identificador: ISSN 2346-9498
   archivo: script-tmp-inta_barrow_-_actualizacin_tcnica_en_cultivos_de_cose.pdf
   original: originales/cartillas-e-informes/script-tmp-inta_barrow_-_actualizacin_tcnica_en_cultivos_de_cose.pdf
+  ficha: inta-barrow-actualizacin-tcnica-en-cultivos-de-cose
   peso: 4,1 MB
   fuente: 'Ediciones INTA, Chacra Experimental Integrada Barrow, 2014. ISBN 978-987-521-513-9'
 
@@ -883,6 +976,7 @@
   identificador: ISSN 2250-8511
   archivo: script-tmp-inta_marcosjuarez_compendio2013_14.pdf
   original: originales/cartillas-e-informes/script-tmp-inta_marcosjuarez_compendio2013_14.pdf
+  ficha: inta-marcosjuarez-compendio2013-14
   peso: 2,4 MB
 
 - titulo: Aspectos ambientales del uso de glifosato
@@ -893,6 +987,7 @@
   unidad: EEA Balcarce
   archivo: script-tmp-aspectos_ambientales_del_uso_de_glifosato__version_pa.pdf
   original: originales/cartillas-e-informes/script-tmp-aspectos_ambientales_del_uso_de_glifosato__version_pa.pdf
+  ficha: aspectos-ambientales-del-uso-de-glifosato-version-pa
   peso: 1,5 MB
 
 - titulo: Dosificación variable de agroquímicos. Sistema basado en la modulación del ancho de pulsos
@@ -902,6 +997,7 @@
   grupo: Informes sobre agroquímicos
   archivo: script-tmp-inta-dosificacion_variable_de_agroquimicos.pdf
   original: originales/cartillas-e-informes/script-tmp-inta-dosificacion_variable_de_agroquimicos.pdf
+  ficha: inta-dosificacion-variable-de-agroquimicos
   peso: 0,1 MB
 
 - titulo: Empleo de agroquímicos en uva de mesa de exportación
@@ -912,6 +1008,7 @@
   unidad: AER Caucete, INTA San Juan
   archivo: script-tmp-agroquimicos_uva_de_mesa.pdf
   original: originales/cartillas-e-informes/script-tmp-agroquimicos_uva_de_mesa.pdf
+  ficha: agroquimicos-uva-de-mesa
   peso: 0,1 MB
 
 - titulo: 'Formador de Formadores en Agroecología: una estrategia de intervención hacia la transición agroecológica'
@@ -922,6 +1019,7 @@
   unidad: EEA AMBA e IPAF Región Pampeana
   archivo: formador_formadores_agroecologa-inta-ipafpampeana.pdf
   original: originales/experiencias-y-notas/formador_formadores_agroecologa-inta-ipafpampeana.pdf
+  ficha: formador-formadores-agroecologa-inta-ipafpampeana
   peso: 0,6 MB
 
 - titulo: Encuentro agroecológico
@@ -932,6 +1030,7 @@
   unidad: AER Zárate, EEA San Pedro
   archivo: intasp_gutierrez_encuentro_agroecologico.pdf
   original: originales/experiencias-y-notas/intasp_gutierrez_encuentro_agroecologico.pdf
+  ficha: intasp-gutierrez-encuentro-agroecologico
   peso: 0,1 MB
 
 - titulo: Mercado Agroecológico La Histórica en la AER Uruguay
@@ -941,6 +1040,7 @@
   grupo: Experiencias
   archivo: informe_funcionamiento_del_mercado_agroecologico_la_historica_-_marzo_2022.pdf
   original: originales/experiencias-y-notas/informe_funcionamiento_del_mercado_agroecologico_la_historica_-_marzo_2022.pdf
+  ficha: informe-funcionamiento-del-mercado-agroecologico-la-historica-marzo-2022
   peso: 0,3 MB
 
 - titulo: La agroecología en tiempos de Covid 19
@@ -951,6 +1051,7 @@
   unidad: AER Villa Dolores
   archivo: inta_la_agroecologia_en_tiempos_de_covid_19.pdf
   original: originales/experiencias-y-notas/inta_la_agroecologia_en_tiempos_de_covid_19.pdf
+  ficha: inta-la-agroecologia-en-tiempos-de-covid-19
   peso: 0,2 MB
 
 - titulo: Taller sobre el proceso de transición agroecológica. Valle Inferior Informa n.º 72
@@ -960,6 +1061,7 @@
   grupo: Experiencias
   archivo: inta_hd_72_agroecologia.pdf
   original: originales/experiencias-y-notas/inta_hd_72_agroecologia.pdf
+  ficha: inta-hd-72-agroecologia
   peso: 0,6 MB
 
 - titulo: La agroecología como alternativa en la propuesta institucional, frente a los desafíos de la agricultura tradicional
@@ -970,6 +1072,7 @@
   unidad: EEA Corrientes
   archivo: jornada_de_agroecologia_redae.docx
   original: originales/experiencias-y-notas/jornada_de_agroecologia_redae.docx
+  ficha: jornada-de-agroecologia-redae
   peso: 0,1 MB
 
 - titulo: Producción agroecológica. ¿Por qué agroecología? Voces y Ecos n.º 42
@@ -980,6 +1083,7 @@
   unidad: EEA Reconquista
   archivo: inta_revista_voces_y_ecos_nro_42_nota_12_agroecologia.pdf
   original: originales/experiencias-y-notas/inta_revista_voces_y_ecos_nro_42_nota_12_agroecologia.pdf
+  ficha: inta-revista-voces-y-ecos-nro-42-nota-12-agroecologia
   peso: 1,1 MB
 
 - titulo: Transitando hacia la agroecología
@@ -989,6 +1093,7 @@
   grupo: Notas de divulgación
   archivo: transitando-hacia-la-agroecologia.pdf
   original: originales/experiencias-y-notas/transitando-hacia-la-agroecologia.pdf
+  ficha: transitando-hacia-la-agroecologia
   peso: 0,6 MB
 
 - titulo: 'Sustentabilidad: hacia la recuperación de un perfil operativo'
@@ -999,6 +1104,7 @@
   unidad: EEA Bordenave
   archivo: script-tmp-1__sustentabilidad.pdf
   original: originales/experiencias-y-notas/script-tmp-1__sustentabilidad.pdf
+  ficha: 1-sustentabilidad
   peso: 0,1 MB
 
 - titulo: Nuevos paradigmas. Visión andina del agua
@@ -1008,6 +1114,7 @@
   grupo: Notas de divulgación
   archivo: script-tmp-inta-ipafcuyo_nuevos_paradigmas-principios_andinos_de.pdf
   original: originales/experiencias-y-notas/script-tmp-inta-ipafcuyo_nuevos_paradigmas-principios_andinos_de.pdf
+  ficha: inta-ipafcuyo-nuevos-paradigmas-principios-andinos-de
   peso: 0,5 MB
 
 - titulo: Los agroquímicos en la producción y el ambiente. Voces y Ecos n.º 36
@@ -1018,6 +1125,7 @@
   unidad: EEA Reconquista
   archivo: inta_vye_no_36_18_los_agroquimicos_en_la_produccion_y_el_ambiente.pdf
   original: originales/experiencias-y-notas/inta_vye_no_36_18_los_agroquimicos_en_la_produccion_y_el_ambiente.pdf
+  ficha: inta-vye-no-36-18-los-agroquimicos-en-la-produccion-y-el-ambiente
   peso: 1,5 MB
 
 - titulo: Las aplicaciones de agroquímicos en zonas periurbanas
@@ -1028,6 +1136,7 @@
   unidad: Instituto de Ingeniería Rural, INTA Castelar
   archivo: script-tmp-inta_las-aplicaciones-de-agroquimicos-en-zonas-periur.pdf
   original: originales/experiencias-y-notas/script-tmp-inta_las-aplicaciones-de-agroquimicos-en-zonas-periur.pdf
+  ficha: inta-las-aplicaciones-de-agroquimicos-en-zonas-periur
   peso: 0,1 MB
 
 - titulo: Las aplicaciones de agroquímicos en un contexto actual y futuro
@@ -1038,6 +1147,7 @@
   unidad: Instituto de Ingeniería Rural, INTA Castelar
   archivo: script-tmp-40-_las_aplicaciones_de_agroquimicos_en_un_contexto_a.pdf
   original: originales/experiencias-y-notas/script-tmp-40-_las_aplicaciones_de_agroquimicos_en_un_contexto_a.pdf
+  ficha: 40-las-aplicaciones-de-agroquimicos-en-un-contexto-a
   peso: 0,2 MB
 
 - titulo: Primer registro de agroquímicos para el cultivo de nuez pecán
@@ -1048,6 +1158,7 @@
   unidad: EEA Concordia
   archivo: inta_concordia_primer_registro_de_agroquimicos_para_el_cultivo_de_nuez_pecan.pdf
   original: originales/experiencias-y-notas/inta_concordia_primer_registro_de_agroquimicos_para_el_cultivo_de_nuez_pecan.pdf
+  ficha: inta-concordia-primer-registro-de-agroquimicos-para-el-cultivo-de-nuez-pecan
   peso: 0,4 MB
 
 - titulo: Innovar en tiempos de pandemia. Agricultura familiar en la Argentina
@@ -1057,6 +1168,7 @@
   grupo: Notas de divulgación
   archivo: inta_innovar_en_tiempos_de_pandemia.pdf
   original: originales/experiencias-y-notas/inta_innovar_en_tiempos_de_pandemia.pdf
+  ficha: inta-innovar-en-tiempos-de-pandemia
   peso: 2,6 MB
 
 - titulo: Agroecología. Transición en sistemas extensivos (11 de diciembre de 2019)
@@ -1066,6 +1178,7 @@
   grupo: Jornadas y charlas
   archivo: agroecologia_banner2019_1.pdf
   original: originales/jornadas-y-cursos/agroecologia_banner2019_1.pdf
+  ficha: agroecologia-banner2019-1
   peso: 0,4 MB
 
 - titulo: Agroecología en sistemas extensivos e intensivos para una producción sustentable (27 de julio de 2020)
@@ -1075,6 +1188,7 @@
   grupo: Jornadas y charlas
   archivo: agroecologia_en_sistemas_ext._e_int._para_una_produccion_sustentable.pdf
   original: originales/jornadas-y-cursos/agroecologia_en_sistemas_ext._e_int._para_una_produccion_sustentable.pdf
+  ficha: agroecologia-en-sistemas-ext-e-int-para-una-produccion-sustentable
   peso: 0,3 MB
 
 - titulo: 4.ª Jornada Educación Ambiental y Agroecología (8 de agosto de 2019)
@@ -1084,6 +1198,7 @@
   grupo: Jornadas y charlas
   archivo: inta_4_jornada_educacion_ambiental_agroecologia.pdf
   original: originales/jornadas-y-cursos/inta_4_jornada_educacion_ambiental_agroecologia.pdf
+  ficha: inta-4-jornada-educacion-ambiental-agroecologia
   peso: 0,3 MB
 
 - titulo: Jornada de horticultura agroecológica familiar. Dossier
@@ -1093,6 +1208,7 @@
   grupo: Jornadas y charlas
   archivo: inta_jornada_de_horticultura_agroecologica_familiar_dossier.pdf
   original: originales/jornadas-y-cursos/inta_jornada_de_horticultura_agroecologica_familiar_dossier.pdf
+  ficha: inta-jornada-de-horticultura-agroecologica-familiar-dossier
   peso: 2,6 MB
 
 - titulo: Estrategias agroecológicas de labranza para el manejo del suelo
@@ -1103,6 +1219,7 @@
   unidad: EEA San Pedro
   archivo: script-tmp-inta_estrategias_agroecolgicas_de_labranza_para_el_ma.pdf
   original: originales/jornadas-y-cursos/script-tmp-inta_estrategias_agroecolgicas_de_labranza_para_el_ma.pdf
+  ficha: inta-estrategias-agroecolgicas-de-labranza-para-el-ma
   peso: 0,6 MB
 
 - titulo: Seminario Iniciativas y movimientos agroecológicos en Alemania (13 de noviembre de 2019)
@@ -1112,6 +1229,7 @@
   grupo: Jornadas y charlas
   archivo: inta_seminario_movimientos_agroecologicos_alemania.pdf
   original: originales/jornadas-y-cursos/inta_seminario_movimientos_agroecologicos_alemania.pdf
+  ficha: inta-seminario-movimientos-agroecologicos-alemania
   peso: 0,3 MB
 
 - titulo: 'Charla técnica: BPA en horticultura, producción agroecológica y biodinámica (19 de junio de 2018)'
@@ -1121,6 +1239,7 @@
   grupo: Jornadas y charlas
   archivo: programa_charla_bpa_biodinamica_agroecologia.pdf
   original: originales/jornadas-y-cursos/programa_charla_bpa_biodinamica_agroecologia.pdf
+  ficha: programa-charla-bpa-biodinamica-agroecologia
   peso: 0,7 MB
 
 - titulo: Charla taller sobre comportamiento de los agroquímicos en el suelo (24 de julio de 2019)
@@ -1130,6 +1249,7 @@
   grupo: Jornadas y charlas
   archivo: charla_taller_sobre_comportamiento_de_los_agroquimicos.pdf
   original: originales/jornadas-y-cursos/charla_taller_sobre_comportamiento_de_los_agroquimicos.pdf
+  ficha: charla-taller-sobre-comportamiento-de-los-agroquimicos
   peso: 0,4 MB
 
 - titulo: Curso de posgrado La agroecología desde un enfoque sistémico
@@ -1140,6 +1260,7 @@
   unidad: Programa Nacional Recursos Naturales; dictado en la FCA-UNER, Entre Ríos
   archivo: inta_curso_agroecologia.pdf
   original: originales/jornadas-y-cursos/inta_curso_agroecologia.pdf
+  ficha: inta-curso-agroecologia
   peso: 0,2 MB
 
 - titulo: Seminarios de agroecología IPAF Región Cuyo. Primer módulo
@@ -1149,6 +1270,7 @@
   grupo: Cursos y seminarios
   archivo: primer_modulo_seminarios_de_formacion_y_experimentacion_en_agroecologia_ipaf_cuyo_2017_0.pdf
   original: originales/jornadas-y-cursos/primer_modulo_seminarios_de_formacion_y_experimentacion_en_agroecologia_ipaf_cuyo_2017_0.pdf
+  ficha: primer-modulo-seminarios-de-formacion-y-experimentacion-en-agroecologia-ipaf-cuyo-2017-0
   peso: 0,4 MB
 
 - titulo: Seminarios de agroecología IPAF Región Cuyo. Segundo módulo (mayo 2017)
@@ -1158,6 +1280,7 @@
   grupo: Cursos y seminarios
   archivo: segundo_modulo_seminarios_de_formacion_y_experimentacion_en_agroecologia_ipaf_cuyo_2017_0.pdf
   original: originales/jornadas-y-cursos/segundo_modulo_seminarios_de_formacion_y_experimentacion_en_agroecologia_ipaf_cuyo_2017_0.pdf
+  ficha: segundo-modulo-seminarios-de-formacion-y-experimentacion-en-agroecologia-ipaf-cuyo-2017-0
   peso: 0,4 MB
 
 - titulo: Seminarios de agroecología IPAF Región Cuyo. Tercer módulo (agosto 2017)
@@ -1167,6 +1290,7 @@
   grupo: Cursos y seminarios
   archivo: programa_3deg_seminario_de_formacion_en_agroecologia_ipaf_cuyo-agosto2017.pdf
   original: originales/jornadas-y-cursos/programa_3deg_seminario_de_formacion_en_agroecologia_ipaf_cuyo-agosto2017.pdf
+  ficha: programa-3deg-seminario-de-formacion-en-agroecologia-ipaf-cuyo-agosto2017
   peso: 0,4 MB
 
 - titulo: Seminarios de agroecología IPAF Región Cuyo. Cuarto módulo (noviembre 2017)
@@ -1176,6 +1300,7 @@
   grupo: Cursos y seminarios
   archivo: programa_seminario_de_formacion_en_agroecologia_ipaf_cuyo_2017.pdf
   original: originales/jornadas-y-cursos/programa_seminario_de_formacion_en_agroecologia_ipaf_cuyo_2017.pdf
+  ficha: programa-seminario-de-formacion-en-agroecologia-ipaf-cuyo-2017
   peso: 0,4 MB
 
 - titulo: Concurso Vamos a Sembrar 2013. Bases
@@ -1185,4 +1310,5 @@
   grupo: Concursos
   archivo: script-tmp-bases_concurso_vamos_a_sembrar_2013.pdf
   original: originales/jornadas-y-cursos/script-tmp-bases_concurso_vamos_a_sembrar_2013.pdf
+  ficha: bases-concurso-vamos-a-sembrar-2013
   peso: 0,7 MB

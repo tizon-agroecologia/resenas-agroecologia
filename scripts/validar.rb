@@ -99,6 +99,7 @@ apartados = Dir["_apartados/*.md"].map { |r| File.basename(r, ".md") }
 archivos = {}
 por_confirmar = 0
 originales = []
+fichas = []
 cantidad = {}
 { "trabajos" => ["tema", temas, %w[titulo autoria anio tipo pregunta archivo]],
   "materiales" => ["apartado", apartados, %w[titulo autoria anio grupo archivo]] }.each do |lista, (lugar, validos, campos)|
@@ -123,6 +124,11 @@ cantidad = {}
       error.("no se encuentra #{d['original']}") unless d["original"].to_s.start_with?("originales/") && File.file?(d["original"].to_s)
       error.("falta 'peso'") if d["peso"].to_s.empty?
       originales << d["original"]
+      if d["ficha"].to_s !~ /\A[a-z0-9]+(-[a-z0-9]+)*\z/ then error.("falta 'ficha' o tiene caracteres no válidos")
+      elsif fichas.include?(d["ficha"]) then error.("la ficha '#{d['ficha']}' está repetida")
+      elsif !File.file?("textos/#{d['ficha']}.md") then error.("falta textos/#{d['ficha']}.md (crearlo con scripts/extraer_textos.py)")
+      end
+      fichas << d["ficha"]
     end
     por_confirmar += 1 if %w[titulo autoria anio unidad].any? { |c| d[c].to_s =~ /a confirmar/i }
   end
@@ -131,7 +137,7 @@ end
 subidos = Dir["originales/*/*"]
 (subidos - originales).each { |f| errores << "#{f}: no figura en _data/, así que se publicaría sin su autoría" }
 peso = subidos.sum { |f| File.size(f) }
-errores << "los originales pesan más de 950 MB y el sitio no puede pasar de 1 GB" if peso > 950_000_000
+errores << "los originales pesan más de 930 MB; con los textos, el sitio pasaría de 1 GB" if peso > 930_000_000
 
 if errores.empty?
   puts "Originales: #{subidos.size} (#{peso / 1_000_000} MB)"

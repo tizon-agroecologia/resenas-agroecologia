@@ -4,3 +4,5 @@ _site/
 vendor/
 .bundle/
 Gemfile.lock
+_documentos/
+__pycache__/
