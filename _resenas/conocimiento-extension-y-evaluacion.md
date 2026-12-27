@@ -146,6 +146,7 @@ doi: 10.5281/zenodo.25690620
 licencia: "CC BY 4.0"
 licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 doi_reservado: true
+pdf: conocimiento-extension-y-evaluacion.pdf
 ---
 
 ## Qué trabajos reúne el tema

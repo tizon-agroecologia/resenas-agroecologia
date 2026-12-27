@@ -37,6 +37,7 @@ doi: 10.5281/zenodo.25690461
 licencia: "CC BY 4.0"
 licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 doi_reservado: true
+pdf: comercializacion-y-certificacion.pdf
 ---
 
 ## Qué trabajos reúne el tema
