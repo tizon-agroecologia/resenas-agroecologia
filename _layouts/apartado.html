@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1>
+<p class="entrada">{{ page.descripcion | escape }}</p>
+{{ content }}
+{% assign nombre = page.url | remove: "/apartados/" | remove: "/" -%}
+{% assign documentos = site.data.materiales | where: "apartado", nombre -%}
+{% assign grupos = documentos | group_by: "grupo" -%}
+{% for g in grupos %}
+<section class="bloque">
+  <h2>{{ g.name | escape }}</h2>
+  <ul class="lista documentos">
+  {% for d in g.items %}
+    <li>
+      {% if d.enlace %}<a class="titulo" href="{{ d.enlace }}">{{ d.titulo | escape }}</a>{% else %}<span class="titulo">{{ d.titulo | escape }}</span>{% endif %}
+      {% include documento.html d=d %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endfor %}

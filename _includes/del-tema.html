@@ -1,0 +1,4 @@
+{%- comment %} Deja en "lista" las reseñas del tema cuya dirección es include.tema, del artículo más reciente al más antiguo. {% endcomment -%}
+{%- assign lista = "" | split: "" -%}
+{%- assign todas = site.resenas | sort: "original.anio" | reverse -%}
+{%- for t in todas %}{% for s in t.temas %}{% assign ruta = "/temas/" | append: s | append: "/" %}{% if ruta == include.tema %}{% assign lista = lista | push: t %}{% endif %}{% endfor %}{% endfor -%}

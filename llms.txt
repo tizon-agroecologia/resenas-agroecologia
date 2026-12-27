@@ -1,0 +1,20 @@
+---
+---
+# {{ site.title }}
+
+> {{ site.description }}
+
+La autoría de la reseña es distinta de la del artículo reseñado: para los resultados, citar el artículo original.
+
+## Reseñas
+
+{% assign resenas = site.resenas | sort: "original.anio" | reverse %}{% for t in resenas %}{% unless t.borrador %}- [{{ t.title }}]({{ t.url | absolute_url }}): {{ t.respuesta | strip_newlines }} Artículo original: {{ t.original.autores | join: "; " }} ({{ t.original.anio }}). {{ t.original.titulo }}. {% if t.original.doi %}https://doi.org/{{ t.original.doi }}{% elsif t.original.enlace %}{{ t.original.enlace }}{% endif %}{% if t.doi %} DOI de la reseña: {{ t.doi }}{% endif %}
+{% endunless %}{% endfor %}
+## Temas
+
+{% for t in site.temas %}{% unless t.borrador %}- [{{ t.title }}]({{ t.url | absolute_url }}): {{ t.descripcion }}
+{% endunless %}{% endfor %}
+## Apartados
+
+{% assign apartados = site.apartados | sort: "orden" %}{% for a in apartados %}- [{{ a.title }}]({{ a.url | absolute_url }}): {{ a.descripcion }}
+{% endfor %}

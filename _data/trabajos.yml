@@ -1,0 +1,751 @@
+# Trabajos de los siete temas. Los que tienen reseña llevan su nombre en 'resena'. Guía: docs/agregar-un-documento.md
+- titulo: 'Agroecología en sistemas de gran escala: la experiencia de “San Ignacio” en Bragado'
+  autoria: Barbera, Melión, Vaccaro y Zamora
+  anio: '2019'
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Puede un campo mixto de gran escala iniciar una transición agroecológica sin perder margen económico?
+  resena: san-ignacio-bragado
+  archivo: inta_bragado_agroecologia_en_sistemas_de_gran_escala_la_experiencia_de_san_ignacio_bragado.pdf
+
+- titulo: Módulo agroecológico de rotación agrícola extensiva en un suelo vertisol de la provincia de Entre Ríos
+  autoria: Rodriguez, Enrique, Rampoldi y Oronel
+  anio: '2022'
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Es factible una rotación agrícola agroecológica en suelos vertisoles de Entre Ríos?
+  archivo: 202210_modulo_agroecologico_san_salvador_inta_1.pdf
+
+- titulo: Márgenes zonales en cultivo de trigo
+  autoria: Leticia Pérez, Fabián Pérez, Martina Boxler y Norberto Daniel Pérez
+  anio: '2021'
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Cómo se comparan los costos y el margen del trigo agroecológico con trébol rojo y los del trigo convencional?
+  unidad: AER Concepción del Uruguay
+  archivo: inta_-_trigos_20-21comparativo_-_agroecologia.pdf
+
+- titulo: 'Toma de decisiones según criterios: comparación entre agricultura tradicional y un módulo agroecológico'
+  autoria: Ghida Daza
+  anio: 2017 (a confirmar)
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Cómo se compara económicamente un módulo agroecológico con la agricultura tradicional en Marcos Juárez?
+  unidad: EEA Marcos Juárez
+  archivo: inta_econ_agroecologico17.pdf
+
+- titulo: Agroecología extensiva. Experiencia adaptativa en el IPEA 293, Bell Ville, Córdoba
+  autoria: Néstor Claudio Videla
+  anio: 2016 (a confirmar)
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Qué enseña una experiencia agroecológica extensiva a escala productiva en Bell Ville?
+  unidad: AER Bell Ville, EEA Marcos Juárez
+  archivo: inta_modulo_agroecologico_bellville16.pdf
+
+- titulo: Módulo experimental en transición agroecológica
+  autoria: Benedetto, Gamundi, Timoni, Cardozo, Longo, Guglielmone y Aradas Díaz
+  anio: 2018 (a confirmar)
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Cómo se diseña un módulo experimental en transición agroecológica en Oliveros?
+  unidad: EEA Oliveros
+  archivo: inta.modulo-experimental-transicion-agroecologica.pdf
+
+- titulo: Indicadores ambientales del módulo agroecológico de INTA EEA Oliveros
+  autoria: Rótolo y Milo Vaccaro
+  anio: 2018 (a confirmar)
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Cuáles son las huellas de carbono y agua y la demanda de energía de un módulo agroecológico?
+  unidad: EEA Oliveros
+  archivo: inta.indicadores-ambientales-modulo-agroecologico-inta-oliveros.pdf
+
+- titulo: Producción ganadera sin utilización de agroquímicos
+  autoria: Federico Demateis Llera
+  anio: '2018'
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Qué margen deja la producción ganadera sin agroquímicos si se descuenta la extracción de nutrientes?
+  unidad: AER Trenque Lauquen, EEA General Villegas
+  archivo: inta_mt2018_demateis_produccion_ganadera_sin_agroquimicos.pdf
+
+- titulo: La importancia de la ganadería en los sistemas agroecológicos
+  autoria: Roulet
+  anio: 2017 (a confirmar)
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Qué lugar ocupa la ganadería en los sistemas agroecológicos?
+  unidad: EEA Reconquista
+  enlace: https://hdl.handle.net/20.500.12123/15792
+  archivo: vye38_9_la_importancia_de_la_ganaderia_en_los_sistemas_agroecologicos.pdf
+
+- titulo: Vicia de cobertura - maíz no transgénico como opción en sistemas agroecológicos
+  autoria: Balbi, Defagot, Galarza, Presello, Flores, Maury y Baigorria
+  anio: 2022 (a confirmar)
+  tipo: Artículo
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Cuánto rinde el maíz no transgénico sobre vicia, sin productos de síntesis?
+  unidad: EEA Marcos Juárez y EEA Pergamino
+  archivo: inta_mj_vicia_mz_agroecologicos_22.pdf
+
+- titulo: Bases tecnológicas de sistemas de producción agroecológicos. Informe técnico 2013
+  autoria: Jorge A. Ullé (editor)
+  anio: '2013'
+  tipo: Libro
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Qué bases tecnológicas sostienen los sistemas de producción agroecológicos?
+  archivo: script-tmp-intasp_it2013-bases_tecnologicas_smas_produccion_agro.pdf
+
+- titulo: Red para la generación y desarrollo de tecnologías con base agroecológica y de producción orgánica
+  autoria: Proyecto AERN 296002
+  anio: '2011'
+  tipo: Libro
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Qué tecnologías de base agroecológica generó la red del Área de Recursos Naturales de INTA?
+  archivo: script-tmp-pub__agroec_1_.pdf
+
+- titulo: Agroecología y rentabilidad
+  autoria: Martín Zamora, Chacra Barrow
+  anio: 2018 (a confirmar)
+  tipo: Presentación
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Puede ser rentable la agroecología en sistemas extensivos?
+  unidad: Chacra Experimental Integrada Barrow
+  archivo: inta_agroecologia_y_rentabilidad.pdf
+
+- titulo: Módulo Experimental. Sistema mixto en transición agroecológica
+  autoria: María Victoria Benedetto
+  anio: 2018 (a confirmar)
+  tipo: Presentación
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Cómo funciona un sistema mixto en transición agroecológica en Oliveros?
+  unidad: EEA Oliveros
+  archivo: inta-modulo-experimental-agroecologico.benedetto.pptx
+
+- titulo: Relevamiento de prácticas productivas agrícolas en producción orgánica extensiva
+  autoria: Lageyre, Carrizo y Fontenla
+  anio: 2015 (a confirmar)
+  tipo: Póster
+  tema: transicion-en-sistemas-extensivos
+  enfoque: investigacion
+  pregunta: ¿Qué prácticas usan los productores orgánicos extensivos?
+  unidad: AER Carhué, EEA Bordenave
+  archivo: 23._poster-jornada_agroecologia-lageyre_carrizo_fontenla.pdf
+
+- titulo: 'Módulo Productivo Periurbano: una experiencia en transición a la agroecología'
+  autoria: Girardo, Bodrero, Defagot y Gadbán
+  anio: '2022'
+  tipo: Artículo
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Cómo evolucionó una experiencia productiva periurbana en transición y qué estrategias usó?
+  unidad: EEA Marcos Juárez
+  enlace: https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/13669
+  archivo: inta_mj_mpp_periurbano_22.pdf
+
+- titulo: Manejo agroecológico de un cultivo de papa en Traslasierra
+  autoria: Gramaglia
+  anio: 2019 (a confirmar)
+  tipo: Artículo
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Cómo responde la papa a la fertilización orgánica en Traslasierra?
+  unidad: AER Villa Dolores
+  archivo: inta_papa_agroecologica_en_traslasierra.pdf
+
+- titulo: Estudio de los efectos combinados de antecesores gramíneas, leguminosas, con microorganismos benéficos y biofertilizantes en una rotación del cultivo de batata
+  autoria: Ullé, Milesi Delaye, Andriulo y Faggioli
+  anio: 2021 (a confirmar)
+  tipo: Artículo
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Cómo influyen los antecesores y los bioinsumos en la batata agroecológica?
+  unidad: EEA San Pedro, EEA Pergamino y EEA Marcos Juárez
+  archivo: intasp_ulle_rotacion_batata.pdf
+
+- titulo: Contribución a la sustentabilidad de sistemas productivos hortícolas del periurbano de Bahía Blanca
+  autoria: Diotto, Lorda y Sarandón
+  anio: '2017'
+  tipo: Artículo
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Qué condiciona la sustentabilidad de la horticultura en Bahía Blanca?
+  archivo: trabajo_cientifico_diotto_lorda_sarandon.2017_brasilia_.pdf
+
+- titulo: La parcela agroecológica del INTA Alto Valle
+  autoria: Sheridan y Vasquez
+  anio: '2021'
+  tipo: Artículo
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Qué aportan los cultivos hortícolas a los agroecosistemas del Alto Valle?
+  unidad: IPAF Patagonia y EEA Alto Valle
+  identificador: ISSN 2683-9997
+  archivo: INTA_CRPatagoniaNorte_EEAAltoValle_Vasquez_PA_La_parcela_agroecológica_del_INTA_Alto_Valle.pdf
+
+- titulo: Planificación de territorios agroecológicos
+  autoria: Suez
+  anio: '2020'
+  tipo: Libro
+  tema: horticultura-y-periurbano
+  enfoque: iap
+  pregunta: ¿Cómo ordenar un territorio periurbano de forma participativa y agroecológica?
+  archivo: inta_planificacion_de_territorios_agroecologicos.pdf
+
+- titulo: El uso de agroquímicos y la percepción ambiental en localidades ribereñas del este de la provincia de Santa Fe
+  autoria: Milo Vaccaro
+  anio: '2022'
+  tipo: Artículo
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Cómo perciben el uso de agroquímicos las localidades ribereñas del este de Santa Fe?
+  archivo: 15-_el_uso_de_agroquimicos_y_la_percepcion_ambiental_en_localidades_riberenas_del_este_de_la_provincia_de_santa_fe.pdf
+
+- titulo: Protocolo recomendatorio. Desarrollo de producciones agroecológicas en zonas periurbanas de localidades pampeanas
+  autoria: Pérez, González, Pérez, De Luca, Tito, Propersi y Albanesi
+  anio: '2013'
+  tipo: Artículo
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Qué producir agroecológicamente donde no se puede pulverizar?
+  archivo: script-tmp-inta-_protocolo_recomendatorio-franjas_ipaf_pamp_.pdf
+
+- titulo: Perspectivas de la agricultura urbana y periurbana en Córdoba
+  autoria: Giobellina y Quinteros
+  anio: '2015'
+  tipo: Libro
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Qué impacto tiene ProHuerta en la agricultura urbana y periurbana de Córdoba?
+  archivo: script-tmp-inta_-_perspectivas_de_la_agricultura__urbana_y_periu.pdf
+
+- titulo: Aportes para el ordenamiento territorial de Argentina. Estudios de casos y experiencias en marcha
+  autoria: Giobellina, Murillo y Céliz (compiladoras)
+  anio: '2020'
+  tipo: Libro
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Cómo se incorpora la producción de alimentos al ordenamiento territorial en Argentina?
+  archivo: inta_aportes_para_el_ordenamientoterritorial_de_argentina._estudios_de_casos_y_experiencias_en_marcha.pdf
+
+- titulo: Espacios agrícolas periurbanos. Oportunidades y desafíos para la planificación y gestión territorial en Argentina
+  autoria: Goites, Tito, Nugent, Patrouilleau, Vitale Gutiérrez, Pérez, Giobellina, Escolá, Cardozo, Hernández Toso y Dalmasso
+  anio: '2020'
+  tipo: Libro
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Qué oportunidades y desafíos plantea la planificación de los espacios agrícolas periurbanos?
+  unidad: Centro Regional Mendoza-San Juan
+  archivo: inta._espacios_agricolas_periurbanos._oportunidades_y_desafios_para_la_planificacion_y_gestion_territorial_en_argentina.pdf
+
+- titulo: Periurbanos hacia el consenso. Libro 1, resúmenes ampliados
+  autoria: Tittonell y Giobellina
+  anio: '2018'
+  tipo: Actas
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Cómo reordenar el territorio entre ciudad, ambiente y producción de alimentos? (libro 1)
+  archivo: inta_periurbanos_hacia_el_consenso_libro_1_resumenes_ampliados.pdf
+
+- titulo: Periurbanos hacia el consenso. Libro 2, resúmenes cortos
+  autoria: Tittonell y Giobellina
+  anio: '2018'
+  tipo: Actas
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Cómo reordenar el territorio entre ciudad, ambiente y producción de alimentos? (libro 2)
+  archivo: inta_periurbanos_hacia_el_concenso_libro_2_resumenes_cortos.pdf
+
+- titulo: Desarrollo web de un semáforo indicador de condiciones climáticas necesarias para una correcta aplicación de agroquímicos
+  autoria: Kogan, Grosso, Magdalena, Fernández, Muñoz, Rodríguez y Giorgetti
+  anio: '2017'
+  tipo: Póster
+  tema: horticultura-y-periurbano
+  enfoque: investigacion
+  pregunta: ¿Cómo saber si las condiciones climáticas permiten aplicar agroquímicos?
+  unidad: INTA, región del Alto Valle de Río Negro y Neuquén
+  archivo: postersemaforoagroquimicos.pdf
+
+- titulo: Evaluación de la biosolarización en cultivo de acelga bajo cubierta para el control de nematodos de suelo
+  autoria: Rosenbaum y Castresana
+  anio: '2015'
+  tipo: Artículo
+  tema: manejo-de-plagas
+  enfoque: investigacion
+  pregunta: ¿La biosolarización reduce el daño por nematodos en acelga bajo cubierta?
+  resena: biosolarizacion-nematodos-acelga
+  archivo: inta_concordia_biosolarizacion_en_acelga_0.pdf
+
+- titulo: Investigación acción participativa. Productores del Parque Agroecológico de Estación Juárez Celman
+  autoria: Ruiz Díaz, Cortez, García, Pietrarelli, Argüello Caro, Aguirre y Narmona
+  anio: '2019'
+  tipo: Artículo
+  tema: manejo-de-plagas
+  enfoque: iap
+  pregunta: ¿El purín de suico sirve para manejar el bicho moro en acelga?
+  resena: suico-bicho-moro-acelga
+  archivo: informe_parque_agroecologico_juarez_celman.pdf
+
+- titulo: Transición del manejo de plagas convencional hacia el agroecológico en tomate bajo cubierta en Concordia
+  autoria: Castresana y Rosenbaum
+  anio: '2019'
+  tipo: Artículo
+  tema: manejo-de-plagas
+  enfoque: investigacion
+  pregunta: ¿Se puede pasar del control químico al agroecológico de plagas en tomate bajo cubierta?
+  archivo: transicion_manej_plagas_convencional_agroecologico_castresana_rosenbaum.pdf
+
+- titulo: Manejo agroecológico del pulgón en cultivo de pimiento
+  autoria: Castresana y Paz
+  anio: 2019 (a confirmar)
+  tipo: Artículo
+  tema: manejo-de-plagas
+  enfoque: investigacion
+  pregunta: ¿Cómo manejar el pulgón del pimiento sin insecticidas?
+  unidad: EEA Concordia
+  archivo: inta_concordia_manejo_agroecologico_del_pulgon_en_cultivo_de_pimiento.pdf
+
+- titulo: Agricultura sin plaguicidas sintéticos
+  autoria: Cucchi (compilador)
+  anio: '2020'
+  tipo: Libro
+  tema: manejo-de-plagas
+  enfoque: investigacion
+  pregunta: ¿Qué alternativas hay a los plaguicidas sintéticos en los cultivos argentinos?
+  archivo: inta_agriculura_sin_plaguicidas_sinteticos.pdf
+
+- titulo: Aportes de la agroecología para evitar el uso de agroquímicos (capítulo VI)
+  autoria: Zumalave Rey
+  anio: 2017 (a confirmar)
+  tipo: Artículo
+  tema: manejo-de-plagas
+  enfoque: investigacion
+  pregunta: ¿Qué aporta la agroecología para evitar el uso de agroquímicos?
+  unidad: EEA AMBA
+  archivo: zumalave_rey_capitulo_vi_aportes_de_la_agroecologia_para_evitar_el_uso_de_agroquimicos.pdf
+
+- titulo: Resultados preliminares sobre el efecto de cultivos de cobertura y la fertilización en propiedades del suelo relacionadas al ciclo del nitrógeno
+  autoria: Boccolini, Aimetta, Lorenzon, Cazorla, Baigorria, Conde y Faggioli
+  anio: '2010'
+  tipo: Artículo
+  tema: suelos-y-cultivos-de-cobertura
+  enfoque: investigacion
+  pregunta: ¿Cómo afectan los cultivos de cobertura y la fertilización al nitrógeno del suelo?
+  archivo: script-tmp-inta-resultados_preliminares.pdf
+
+- titulo: 'Manejo sostenible de los suelos: una herramienta fundamental para la soberanía alimentaria de la región'
+  autoria: Cuellas
+  anio: 2022 (a confirmar)
+  tipo: Artículo
+  tema: suelos-y-cultivos-de-cobertura
+  enfoque: investigacion
+  pregunta: ¿Los abonos verdes mejoran los suelos hortícolas del periurbano de La Plata?
+  unidad: AER La Plata
+  archivo: marisol_cuellas_manejo_sostenible_de_los_suelos_una_herramienta_fundamental_para_la_soberania_alimentaria_de_la_region.pdf
+
+- titulo: El desafío de la conservación del suelo en sistemas agroecológicos extensivos
+  autoria: Roulet
+  anio: 2019 (a confirmar)
+  tipo: Artículo
+  tema: suelos-y-cultivos-de-cobertura
+  enfoque: investigacion
+  pregunta: ¿Cómo conservar el suelo en sistemas agroecológicos extensivos del norte de Santa Fe?
+  unidad: EEA Reconquista
+  archivo: inta_vye_no_40_14_conservacion_del_suelo_en_sistemas_agroecologicos_extensivos.pdf
+
+- titulo: El suelo como reactor de los procesos de regulación funcional de los agroecosistemas
+  autoria: Ullé y Díaz (editores)
+  anio: '2018'
+  tipo: Libro
+  tema: suelos-y-cultivos-de-cobertura
+  enfoque: investigacion
+  pregunta: ¿Cómo regula el suelo el funcionamiento de los agroecosistemas?
+  archivo: intasp_ulle_diaz_ed_el_suelo_como_reactor_socla_2018_v5.pdf
+
+- titulo: Contribuciones de los cultivos de cobertura a la sostenibilidad de los sistemas de producción
+  autoria: Álvarez, Quiroga, Santos y Bodrero
+  anio: '2012'
+  tipo: Libro
+  tema: suelos-y-cultivos-de-cobertura
+  enfoque: investigacion
+  pregunta: ¿Qué aportan los cultivos de cobertura a la sostenibilidad de los sistemas de producción?
+  archivo: script-tmp-inta_cultivos_de_cobertura_.pdf
+
+- titulo: Huerta agroecológica. Módulo suelo agrícola, teórico
+  autoria: Celina I. Borrajo
+  anio: '2018'
+  tipo: Presentación
+  tema: suelos-y-cultivos-de-cobertura
+  enfoque: investigacion
+  pregunta: ¿Qué hay que saber del suelo para manejar una huerta agroecológica?
+  archivo: modulo_suelos_x_huerta_teorico_2_nov_2018.pdf
+
+- titulo: Control mecánico de cultivos de cobertura
+  autoria: Lageyre, Carrizo y Venanzi
+  anio: 2015 (a confirmar)
+  tipo: Póster
+  tema: suelos-y-cultivos-de-cobertura
+  enfoque: investigacion
+  pregunta: ¿Se pueden controlar los cultivos de cobertura de forma mecánica?
+  unidad: AER Carhué, EEA Bordenave
+  archivo: 24._poster-jornada_agroecologia-lageyre_carrizo_venanzi.pdf
+
+- titulo: Impacto de agroquímicos sobre la contaminación de suelos y aguas
+  autoria: José Luis Costa
+  anio: '2017'
+  tipo: Presentación
+  tema: suelos-y-cultivos-de-cobertura
+  enfoque: investigacion
+  pregunta: ¿Cómo afectan los agroquímicos a los suelos y las aguas?
+  archivo: inta_impacto_de_los_agroquimicos_en_la_contaminacion_de_suelos_y_aguas.pdf
+
+- titulo: Agroforestación en sistemas mixtos de producción
+  autoria: Lageyre, Carrizo, Lopez Castro, Tizon, Fontenla y Real Ortellado
+  anio: '2017'
+  tipo: Artículo
+  tema: arboles-abejas-y-biodiversidad
+  enfoque: investigacion
+  pregunta: ¿Es factible incluir árboles en los sistemas mixtos del sudoeste bonaerense?
+  archivo: agroforestacion_en_sistemas_mixtos_de_produccion._web.pdf
+
+- titulo: La agroecología y la producción apícola en Santiago del Estero
+  autoria: Alvarez
+  anio: 2019 (a confirmar)
+  tipo: Artículo
+  tema: arboles-abejas-y-biodiversidad
+  enfoque: investigacion
+  pregunta: ¿Cuándo florece el monte nativo y qué prácticas agroecológicas usan los apicultores?
+  unidad: INTA, región de Santiago del Estero
+  archivo: inta_-_la_agroecologia_y_la_produccion_apicola_en_santiago_del_estero.pdf
+
+- titulo: 'Servicios de regulación y prácticas de manejo: aportes para una horticultura de base agroecológica'
+  autoria: Pérez y Marasas
+  anio: '2013'
+  tipo: Artículo
+  tema: arboles-abejas-y-biodiversidad
+  enfoque: investigacion
+  pregunta: ¿Qué servicios de regulación aporta la biodiversidad a la horticultura?
+  archivo: script-tmp-ipafpamp_ecosistemas.pdf
+
+- titulo: Agroecología. Estudios para la adaptación al cambio climático en el sudoeste bonaerense
+  autoria: Tizón, Bonvissuto, Sierra, Milano, Peláez y Rodríguez
+  anio: '2019'
+  tipo: Artículo
+  tema: arboles-abejas-y-biodiversidad
+  enfoque: investigacion
+  pregunta: ¿Cómo puede la agroecología ayudar a la adaptación climática en el sudoeste bonaerense?
+  unidad: AER Bahía Blanca, EEA Bordenave
+  archivo: agroecologia._sudoeste_bonaerense_2019.pdf
+
+- titulo: Aportes a la agroecología desde la biodiversidad, la gestión ambiental, el estudio del clima y el ordenamiento territorial. 1.ª Reunión Científica
+  autoria: Pablo Tittonell
+  anio: '2016'
+  tipo: Actas
+  tema: arboles-abejas-y-biodiversidad
+  enfoque: investigacion
+  pregunta: ¿Qué aportan a la agroecología la biodiversidad, la gestión ambiental y el ordenamiento territorial?
+  archivo: inta_libro_de_resumenes_final.pdf
+
+- titulo: 3.er Congreso Nacional de Sistemas Silvopastoriles y VII Congreso Internacional de Sistemas Agroforestales
+  autoria: Pablo L. Peri (compilador)
+  anio: '2015'
+  tipo: Actas
+  tema: arboles-abejas-y-biodiversidad
+  enfoque: investigacion
+  pregunta: ¿Qué resultados muestran los sistemas silvopastoriles y agroforestales?
+  archivo: script-tmp-libro_actas_silvopastoriles_-_agroforestales.pdf
+
+- titulo: La agroecología en la producción apícola
+  autoria: Cecilia Mariel Alvarez
+  anio: 2018 (a confirmar)
+  tipo: Presentación
+  tema: arboles-abejas-y-biodiversidad
+  enfoque: investigacion
+  pregunta: ¿Cómo se aplica la agroecología a la producción apícola?
+  unidad: INTA, región de Santiago del Estero
+  archivo: agroecologia_y_apicultura.pdf
+
+- titulo: Investigación, desarrollo tecnológico e innovación para la competitividad de la cadena apícola
+  autoria: María Alejandra Palacio
+  anio: 2013 (a confirmar)
+  tipo: Presentación
+  tema: arboles-abejas-y-biodiversidad
+  enfoque: investigacion
+  pregunta: ¿Cómo mejorar la competitividad de la cadena apícola y los servicios ambientales de las abejas?
+  unidad: Programa Nacional Apícola
+  archivo: script-tmp-inta_pnapi_1112041-integrador-_palacio.pdf
+
+- titulo: Bolsones de verdura agroecológica. Estrategia comercial con sindicatos en Cruz del Eje, Córdoba
+  autoria: Allende, Arias, Lescano, Ramos, Rueda y Sojo
+  anio: 2018 (a confirmar)
+  tipo: Artículo
+  tema: comercializacion-y-certificacion
+  enfoque: investigacion
+  pregunta: ¿Cómo funciona la venta de bolsones agroecológicos a través de sindicatos?
+  unidad: AER Cruz del Eje
+  archivo: inta_cruz_del_eje_bolsones_de_verdura_agroecologica.pdf
+
+- titulo: Hacia una certificación agroecológica popular
+  autoria: Zon y De Plácido
+  anio: '2021'
+  tipo: Artículo
+  tema: comercializacion-y-certificacion
+  enfoque: investigacion
+  pregunta: ¿Cómo se construye una certificación participativa para la producción familiar?
+  unidad: INTA Río Colorado e INTA Valle Medio
+  identificador: ISSN 2683-9997
+  archivo: hacia-una-certificacion-agroecologica-popular.pdf
+
+- titulo: Producción de harina de trigo sin uso de agroquímicos en el Módulo Agroecológico Extensivo de la EEA INTA Oliveros
+  autoria: Benedetto, Aradas Díaz, Cardozo, Guglielmone, Longo y Timoni
+  anio: 2019 (a confirmar)
+  tipo: Artículo
+  tema: comercializacion-y-certificacion
+  enfoque: investigacion
+  pregunta: ¿Cómo se agrega valor al trigo producido sin agroquímicos?
+  unidad: EEA Oliveros
+  archivo: inta-oliveros.produccion-harina-trigo-sin-uso-agroquimicos.pdf
+
+- titulo: 'Algodón agroecológico: valor agregado y comercialización'
+  autoria: Gomez, Paz y Cespedes
+  anio: '2020'
+  tipo: Artículo
+  tema: comercializacion-y-certificacion
+  enfoque: investigacion
+  pregunta: ¿Cómo se produce y comercializa algodón agroecológico en Santiago del Estero?
+  archivo: algodon_agroecologico.pdf
+
+- titulo: Construcción participativa en redes de conocimiento
+  autoria: Catullo, Argüello Caro, Narmona, Muñoz, Silbert, Yosviak, Scifo, Prado, Pietrarelli, Videla, Serra, Gaona Flores y Viale
+  anio: '2020'
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: iap
+  pregunta: ¿Cómo se construye en red la transición agroecológica del cinturón verde de Córdoba?
+  unidad: CIAP, IPAVE, IFRGV y AER Córdoba
+  identificador: DOI 10.31285/AGRO.24.342
+  enlace: https://doi.org/10.31285/AGRO.24.342
+  archivo: 342-article_text-2353-1-10-20200717.pdf
+
+- titulo: El camino de la transición agroecológica
+  autoria: Marasas y otros
+  anio: '2012'
+  tipo: Libro
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: iap
+  pregunta: ¿Cómo transitan los productores hortícolas hacia la agroecología?
+  unidad: IPAF Región Pampeana
+  identificador: ISBN 978-987-679-104-5
+  archivo: script-tmp-inta_-_el_camino_de_la_transicin_agroecolgica.pdf
+
+- titulo: La construcción de espacios de discusión, intercambio y referencia agroecológicos, desde la extensión rural
+  autoria: Lageyre, Ullé y Carrizo
+  anio: '2017'
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Cómo se generan espacios de intercambio agroecológico desde la extensión?
+  archivo: construccion_de_espacios_de_discusion_y_referencia_agroecologicos-web.pdf
+
+- titulo: El trabajo grupal como forma de afrontar el desafío de producir sin agroquímicos
+  autoria: Demateis Llera y Crespo
+  anio: '2017'
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué aporta el trabajo grupal a quienes producen sin agroquímicos?
+  archivo: inta_mt2017_demateis_llera_prodicir_sin_agroquimicos_0.pdf
+
+- titulo: Utilización del método MESMIS en la evaluación de la sustentabilidad
+  autoria: Issaly, Van den Bosch, Wilson y Calvi (recopiladores)
+  anio: '2022'
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Cómo se usa MESMIS para evaluar la sustentabilidad?
+  archivo: inta_utilizacion_metodo_mesmis_evaluacion_sustentabilidad.pdf
+
+- titulo: Uso de indicadores como herramienta para la planificación participativa de fincas
+  autoria: Iermanó y Marasas
+  anio: '2007'
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: iap
+  pregunta: ¿Sirven los indicadores para planificar fincas de forma participativa?
+  unidad: IPAF Región Pampeana
+  archivo: script-tmp-uso_de_indicadores_como_herramienta_para_la_planifica.pdf
+
+- titulo: Construcción participativa de biodigestores familiares en escuelas agrarias
+  autoria: Burkman, Butti, Cardozo, Huerga y Venturelli
+  anio: '2012'
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: iap
+  pregunta: ¿Cómo construir biodigestores familiares con escuelas agrarias?
+  archivo: script-tmp-articulo_congreso_agroecologia_burkman_m__y_otros_fin.pdf
+
+- titulo: La tracción animal como fuente de energía en sistemas agroecológicos
+  autoria: Moltoni y Venturelli
+  anio: '2012'
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Cuánto se usa la tracción animal en las explotaciones argentinas?
+  archivo: script-tmp-inta-traccin_animal.pdf
+
+- titulo: La agroecología en Argentina y en Francia. Miradas cruzadas
+  autoria: Hernández, Goulet, Magda y Girard (compiladores)
+  anio: '2014'
+  tipo: Libro
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué enseña la comparación entre la agroecología de Argentina y la de Francia?
+  archivo: script-tmp-inta_-_agroecologia_en_argentina_y_en_francia_miradas.pdf
+
+- titulo: Hacia una agricultura sustentable situada en el territorio. Coloquio sobre Sustentabilidad
+  autoria: Participantes del coloquio de Mar del Plata
+  anio: '2013'
+  tipo: Libro
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué implica una agricultura sustentable situada en el territorio?
+  archivo: script-tmp-inta_hacia_una_agricultura_sustentable.pdf
+
+- titulo: Cien experiencias en cien relatos. Proyectos Especiales del ProHuerta
+  autoria: INTA, ProHuerta
+  anio: '2019'
+  tipo: Libro
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué enseñan los proyectos especiales de ProHuerta?
+  archivo: cien_experiencias_pe_ph_-_digital.pdf
+
+- titulo: Cuarto Congreso del Foro de Universidades Nacionales para la Agricultura Familiar. Libro de resúmenes
+  autoria: Mario Cañadas (compilador)
+  anio: '2019'
+  tipo: Actas
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Cómo trabajan las universidades y la agricultura familiar?
+  archivo: libro_iv_congreso_funaf_cuyo_2018_-_vf_isbn.pdf
+
+- titulo: Producción agroecológica
+  autoria: Ana María Forlín
+  anio: 2015 (a confirmar)
+  tipo: Presentación
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué principios orientan la producción agroecológica?
+  unidad: EEA El Colorado
+  archivo: inta_-_produccion_agroecologica.pdf
+
+- titulo: Procesos, actores y conflictos durante la implementación de la Ley de Biocidas y Agroquímicos de Chubut
+  autoria: Romano y Cittadini
+  anio: 2017 (a confirmar)
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué procesos y conflictos marcaron la implementación de la ley de agroquímicos de Chubut?
+  unidad: EEA Chubut
+  archivo: inta_ley_biocidas-agroquimicos_implementacion_chubut.pdf
+
+- titulo: 'El proceso de implementación de la Ley de Agroquímicos de la Provincia del Chubut: avances y retrocesos'
+  autoria: Gabriela Romano
+  anio: 2015 (a confirmar)
+  tipo: Presentación
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué avances y retrocesos tuvo la ley de agroquímicos de Chubut?
+  unidad: EEA Chubut
+  archivo: script-tmp-inta_ley_agroquimicos_chubut_romano.pdf
+
+- titulo: Abordar la comunicación desde la complejidad
+  autoria: Fior y Guglielmone
+  anio: 2017 (a confirmar)
+  tipo: Capítulo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Cómo abordar la comunicación de los conflictos socioambientales?
+  unidad: EEA Oliveros
+  archivo: inta.2.abordar-comunicacion-desde-complejidad.pdf
+
+- titulo: ¿Vuelve la extensión rural? Reflexiones y propuestas agroecológicas
+  autoria: Alemany y Sevilla Guzmán
+  anio: 2006 (a confirmar)
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué aporta la agroecología a la vuelta de la extensión rural en Latinoamérica?
+  unidad: INTA Alto Valle
+  archivo: script-tmp-realidad_ec_2006.pdf
+
+- titulo: Sembramos palabras, cosechamos derechos. Encuentro de Comunicación en los Territorios
+  autoria: INTA
+  anio: '2014'
+  tipo: Libro
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué papel tiene la comunicación en los territorios de Latinoamérica y el Caribe?
+  archivo: script-tmp-inta-_libro_sembramos_palabras_cosechamos_derechos_we.pdf
+
+- titulo: Educación a distancia, tecnología de la información y la comunicación y ruralidad
+  autoria: Norma Carosio (compiladora)
+  anio: 2008 (a confirmar)
+  tipo: Libro
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué aportan la educación a distancia y las tecnologías de la comunicación a la ruralidad?
+  unidad: PROCADIS, Educación a Distancia de INTA
+  archivo: script-tmp-tics_y_ruralidad.pdf
+
+- titulo: La comunicación del Delta entrerriano
+  autoria: Marta Iselli
+  anio: '2018'
+  tipo: Libro
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Cómo es la comunicación en el Delta entrerriano?
+  archivo: inta_-_la_comunicacion_del_delta_entrerriano_1.pdf
+
+- titulo: Sistematización de experiencias de desarrollo territorial
+  autoria: García, Guastavino, Agüero y Alcoba (compiladoras)
+  anio: '2017'
+  tipo: Libro
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué se aprende al sistematizar experiencias de desarrollo territorial?
+  archivo: inta_sistematizacion_experiencias_desarrollo_territorial-e-book.pdf
+
+- titulo: Economía social y agricultura familiar. Hacia la construcción de nuevos paradigmas de intervención
+  autoria: Cittadini, Caballero, Moricz y Mainella (compiladores)
+  anio: '2010'
+  tipo: Libro
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Qué nuevas formas de intervención proponen la economía social y la agricultura familiar?
+  archivo: script-tmp-inta-economia_social_y_agricultura_familiar.pdf
+
+- titulo: El acceso de las mujeres rurales a las innovaciones tecnológicas
+  autoria: Cristina Biaggi
+  anio: 2010 (a confirmar)
+  tipo: Artículo
+  tema: conocimiento-extension-y-evaluacion
+  enfoque: investigacion
+  pregunta: ¿Cómo acceden las mujeres rurales a las innovaciones tecnológicas?
+  unidad: INTA, región tabacalera del norte argentino
+  archivo: script-tmp-inta-el-acceso-de-las-mujeres-rurales-a-las-innovacio.pdf

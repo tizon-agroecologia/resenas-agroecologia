@@ -1,0 +1,30 @@
+# Datos generales del sitio. Lo que está vacío no se muestra.
+title: "Reseñas en agroecología"      # PROVISORIO: título del sitio
+description: "Reseñas y materiales de agroecología de INTA. Cada reseña responde una pregunta de investigación o de acción participativa."
+lang: es
+timezone: America/Argentina/Buenos_Aires
+
+responsable: ""        # PENDIENTE: nombre de quien edita el repositorio
+doi_coleccion: ""      # DOI de la colección completa en Zenodo (10.5281/zenodo.XXXX)
+
+collections:
+  temas:
+    output: true
+    permalink: /temas/:name/
+  resenas:
+    output: true
+    permalink: /resenas/:name/
+  apartados:
+    output: true
+    permalink: /apartados/:name/
+
+defaults:
+  - scope: { path: "", type: temas }
+    values: { layout: tema }
+  - scope: { path: "", type: resenas }
+    values: { layout: resena }
+  - scope: { path: "", type: apartados }
+    values: { layout: apartado }
+
+markdown: kramdown
+exclude: [README.md, docs, plantillas, scripts, Gemfile, Gemfile.lock, vendor, CITATION.cff, LICENSE]

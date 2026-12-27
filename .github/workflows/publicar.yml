@@ -1,0 +1,40 @@
+name: Publicar el sitio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Revisar reseñas y documentos
+        run: ruby scripts/validar.rb
+      - uses: actions/configure-pages@v5
+        if: github.event_name != 'pull_request' && !github.event.repository.private
+      - uses: actions/jekyll-build-pages@v1
+      - uses: actions/upload-pages-artifact@v4
+
+  # Mientras el repositorio sea privado, solo se revisa y se construye.
+  publicar:
+    if: github.event_name != 'pull_request' && !github.event.repository.private
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

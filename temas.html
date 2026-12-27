@@ -1,0 +1,10 @@
+---
+layout: default
+title: Temas
+permalink: /temas/
+descripcion: "Reseñas, artículos, libros y presentaciones, organizados por tema."
+---
+<h1>Temas</h1>
+<p class="entrada">{{ page.descripcion }}</p>
+{% assign temas = site.temas | sort: "title" %}
+<dl class="temario">{% for t in temas %}{% assign nombre = t.url | remove: "/temas/" | remove: "/" %}{% assign trabajos = site.data.trabajos | where: "tema", nombre %}<dt><a href="{{ t.url | relative_url }}">{{ t.title | escape }}</a></dt><dd>{{ t.descripcion }} {{ trabajos.size }} trabajos.</dd>{% endfor %}</dl>

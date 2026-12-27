@@ -1,0 +1,2 @@
+{% assign apartados = site.apartados | sort: "orden" -%}
+<dl class="temario">{% for a in apartados %}{% assign nombre = a.url | remove: "/apartados/" | remove: "/" %}{% assign documentos = site.data.materiales | where: "apartado", nombre %}<dt><a href="{{ a.url | relative_url }}">{{ a.title | escape }}</a></dt><dd>{{ a.descripcion | escape }} {{ documentos.size }} documentos.</dd>{% endfor %}</dl>

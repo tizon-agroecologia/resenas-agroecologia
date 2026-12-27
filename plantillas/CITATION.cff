@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Si usa esta colección, cítela con estos datos."
+title: "TÍTULO DE LA COLECCIÓN"
+authors:
+  - family-names: "APELLIDO"
+    given-names: "NOMBRE"

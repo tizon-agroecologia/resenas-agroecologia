@@ -1,0 +1,20 @@
+---
+layout: default
+title: Inicio
+---
+<h1 class="portada">{{ site.title | escape }}</h1>
+<p class="entrada">{{ site.description | escape }}</p>
+{% assign temas = site.temas | sort: "title" %}
+{% for tema in temas %}{% include del-tema.html tema=tema.url %}{% if lista.size > 0 %}
+<section class="bloque">
+  <h2><a href="{{ tema.url | relative_url }}">{{ tema.title | escape }}</a></h2>
+  <div>
+  {% assign primeras = lista | slice: 0, 5 %}{% include lista.html resenas=primeras %}
+  {% if lista.size > 5 %}<p><a href="{{ tema.url | relative_url }}">Ver las {{ lista.size }} reseñas del tema</a></p>{% endif %}
+  </div>
+</section>
+{% endif %}{% endfor %}
+<section class="bloque">
+  <h2><a href="{{ '/apartados/' | relative_url }}">Apartados</a></h2>
+  <div>{% include apartados.html %}</div>
+</section>

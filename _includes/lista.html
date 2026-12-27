@@ -1,0 +1,8 @@
+<ul class="lista">
+{% for t in include.resenas %}
+  <li>
+    <a class="titulo" href="{{ t.url | relative_url }}">{{ t.title | escape }}</a>
+    <p class="fuente">{{ t.original.titulo | escape }} ({{ t.original.anio }}){% if t.borrador %} <span class="muestra">Borrador</span>{% endif %}</p>
+  </li>
+{% endfor %}
+</ul>

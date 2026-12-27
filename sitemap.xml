@@ -1,0 +1,9 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign fijas = "/,/resenas/,/temas/,/apartados/,/acerca/" | split: "," %}{% for u in fijas %}<url><loc>{{ u | absolute_url }}</loc></url>
+{% endfor %}{% for t in site.temas %}{% unless t.borrador %}<url><loc>{{ t.url | absolute_url }}</loc></url>
+{% endunless %}{% endfor %}{% for t in site.apartados %}<url><loc>{{ t.url | absolute_url }}</loc></url>
+{% endfor %}{% for t in site.resenas %}{% unless t.borrador %}<url><loc>{{ t.url | absolute_url }}</loc></url>
+{% endunless %}{% endfor %}</urlset>

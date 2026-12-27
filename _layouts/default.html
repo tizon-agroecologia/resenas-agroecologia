@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign desc = page.respuesta | default: page.descripcion | default: site.description | strip_html | strip_newlines -%}
+<title>{% if page.url == "/" %}{{ site.title | escape }}{% else %}{{ page.title | escape }} · {{ site.title | escape }}{% endif %}</title>
+<meta name="description" content="{{ desc | escape }}">
+{% if page.borrador or page.noindex %}<meta name="robots" content="noindex">{% endif %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:type" content="{% if page.layout == 'resena' %}article{% else %}website{% endif %}">
+<link rel="alternate" type="text/plain" title="Índice para sistemas de IA" href="{{ '/llms.txt' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/estilo.css' | relative_url }}">
+{% if page.layout == 'resena' %}{% include metadatos.html %}{% endif %}
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cabecera">
+  <a class="marca" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav aria-label="Principal">
+    <a href="{{ '/resenas/' | relative_url }}">Reseñas</a>
+    <a href="{{ '/temas/' | relative_url }}">Temas</a>
+    <a href="{{ '/apartados/' | relative_url }}">Apartados</a>
+    <a href="{{ '/acerca/' | relative_url }}">Acerca</a>
+  </nav>
+</header>
+<main id="contenido">
+{{ content }}
+</main>
+<footer class="pie">
+  <p>{{ site.title }}{% if site.responsable != "" %}. Edición: {{ site.responsable }}{% endif %}</p>
+  {% if site.doi_coleccion != "" %}<p>Colección completa: <a href="https://doi.org/{{ site.doi_coleccion }}">doi.org/{{ site.doi_coleccion }}</a></p>{% endif %}
+</footer>
+</body>
+</html>
