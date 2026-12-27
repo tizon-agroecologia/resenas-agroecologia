@@ -1,6 +1,6 @@
 # ¿Puede la agricultura extensiva pasar a la agroecología sin perder rentabilidad? (2011-2022)
 
-**Sin publicar en Zenodo.** Publicar recién cuando esté aprobado el texto: después no se puede borrar.
+Publicada en Zenodo.
 
 | Campo en Zenodo | Qué poner |
 |---|---|

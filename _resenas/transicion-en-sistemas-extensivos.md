@@ -103,7 +103,6 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
 doi: 10.5281/zenodo.25690221
 licencia: "CC BY 4.0"
 licencia_url: "https://creativecommons.org/licenses/by/4.0/"
-doi_reservado: true
 pdf: transicion-en-sistemas-extensivos.pdf
 ---
 

@@ -30,7 +30,7 @@ Buscadores y sistemas de IA pueden leer todo el sitio. Cada reseña y cada docum
 
 - **GitHub** guarda los originales y los textos de las reseñas, organizados por tema, y el historial de cambios.
 - **Este sitio** permite leerlos y encontrarlos.
-- **Zenodo** archivará cada reseña con un DOI permanente, ya reservado. Los documentos originales no reciben un DOI nuevo: conservan el suyo, si lo tienen.
+- **Zenodo** archiva cada reseña con un DOI permanente. Los documentos originales no reciben un DOI nuevo: conservan el suyo, si lo tienen.
 
 ## Cómo citar
 

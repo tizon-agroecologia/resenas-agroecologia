@@ -1,6 +1,6 @@
 # ¿Qué aportan los árboles, las abejas y la vegetación nativa a la producción? (2013-2019)
 
-**Sin publicar en Zenodo.** Publicar recién cuando esté aprobado el texto: después no se puede borrar.
+Publicada en Zenodo.
 
 | Campo en Zenodo | Qué poner |
 |---|---|

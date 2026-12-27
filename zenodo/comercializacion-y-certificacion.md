@@ -1,6 +1,6 @@
 # ¿Cómo vender alimentos agroecológicos a un precio justo y con garantías para quien compra? (2018-2021)
 
-**Sin publicar en Zenodo.** Publicar recién cuando esté aprobado el texto: después no se puede borrar.
+Publicada en Zenodo.
 
 | Campo en Zenodo | Qué poner |
 |---|---|

@@ -1,6 +1,6 @@
 # ¿Cómo se construye y se comparte el conocimiento que necesita la transición agroecológica, y cómo se evalúan sus resultados? (2007-2022)
 
-**Sin publicar en Zenodo.** Publicar recién cuando esté aprobado el texto: después no se puede borrar.
+Publicada en Zenodo.
 
 | Campo en Zenodo | Qué poner |
 |---|---|
