@@ -1,0 +1,1 @@
+{% if include.d.original %}<a class="titulo" href="{{ include.d.original | relative_url }}">{{ include.d.titulo | escape }}</a>{% elsif include.d.enlace %}<a class="titulo" href="{{ include.d.enlace | escape }}">{{ include.d.titulo | escape }}</a>{% else %}<span class="titulo">{{ include.d.titulo | escape }}</span>{% endif %}

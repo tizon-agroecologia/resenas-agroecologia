@@ -27,4 +27,4 @@ defaults:
     values: { layout: apartado }
 
 markdown: kramdown
-exclude: [README.md, docs, plantillas, scripts, Gemfile, Gemfile.lock, vendor, CITATION.cff, LICENSE]
+exclude: [README.md, originales/README.md, docs, plantillas, scripts, Gemfile, Gemfile.lock, vendor, CITATION.cff, LICENSE]

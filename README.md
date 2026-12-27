@@ -10,6 +10,7 @@ Reseñas de los trabajos de agroecología producidos por INTA, una por tema, jun
 | `_data/materiales.yml` | Los documentos de los apartados |
 | `_apartados/` | Una ficha por apartado |
 | `resenas/<nombre>/` | El PDF de cada reseña, si tiene |
+| `originales/` | Los documentos de INTA, con su autoría original, en la carpeta de su tema o apartado |
 | `plantillas/` | Modelos para crear reseñas, temas y los datos de Zenodo |
 | `docs/` | Guías de uso |
 

@@ -20,14 +20,15 @@ Copiar un bloque existente del archivo que corresponda, pegarlo donde deba apare
 
 - `apartado` o `tema`: el nombre del archivo de `_apartados/` o `_temas/`, sin `.md`.
 - `grupo`: el subtítulo dentro del apartado.
-- `archivo`: el nombre del PDF en la carpeta de origen. Sirve para no repetir documentos y no se muestra en el sitio.
-- `enlace`: opcional. La dirección del documento en el repositorio de INTA. Con ese dato, el título pasa a ser un enlace.
+- `archivo`: el nombre del PDF en la carpeta de origen. Sirve para no repetir documentos y para citarlo en la reseña.
+- `original` y `peso`: opcionales. La dirección del archivo dentro de `originales/` y su tamaño, por ejemplo `2,4 MB`. Con ese dato, el título abre el original.
+- `enlace`: opcional. La dirección del documento en el repositorio de INTA. Se usa cuando no hay `original`.
 - `unidad`: opcional. La unidad de INTA (EEA, AER, instituto) o la región.
 - `identificador`: opcional, para el ISBN, ISSN o DOI.
 
 Mientras falte un dato se escribe `A confirmar`, o el dato seguido de `(a confirmar)`.
 
-Los PDF no se suben al repositorio: la licencia cambia de un documento a otro.
+El archivo se sube a `originales/`, en la carpeta de su tema o apartado, con nombre en minúsculas y sin tildes ni espacios. GitHub acepta hasta 100 MB por archivo (25 MB desde el navegador) y el sitio completo no puede pasar de 1 GB. No se suben los documentos que editó un tercero ni los que prohíben su reproducción, salvo permiso expreso.
 
 ## Agregar un apartado
 

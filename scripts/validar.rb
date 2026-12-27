@@ -93,6 +93,7 @@ end
 apartados = Dir["_apartados/*.md"].map { |r| File.basename(r, ".md") }
 archivos = {}
 por_confirmar = 0
+originales = []
 cantidad = {}
 { "trabajos" => ["tema", temas, %w[titulo autoria anio tipo pregunta archivo]],
   "materiales" => ["apartado", apartados, %w[titulo autoria anio grupo archivo]] }.each do |lista, (lugar, validos, campos)|
@@ -113,11 +114,22 @@ cantidad = {}
     error.("'enlace' debe empezar con http") unless d["enlace"].nil? || d["enlace"].to_s.start_with?("http")
     error.("el archivo ya está en #{archivos[d['archivo']]}") if d["archivo"] && archivos[d["archivo"]]
     archivos[d["archivo"]] = ruta
+    if d["original"]
+      error.("no se encuentra #{d['original']}") unless d["original"].to_s.start_with?("originales/") && File.file?(d["original"].to_s)
+      error.("falta 'peso'") if d["peso"].to_s.empty?
+      originales << d["original"]
+    end
     por_confirmar += 1 if %w[titulo autoria anio unidad].any? { |c| d[c].to_s =~ /a confirmar/i }
   end
 end
 
+subidos = Dir["originales/*/*"]
+(subidos - originales).each { |f| errores << "#{f}: no figura en _data/, así que se publicaría sin su autoría" }
+peso = subidos.sum { |f| File.size(f) }
+errores << "los originales pesan más de 950 MB y el sitio no puede pasar de 1 GB" if peso > 950_000_000
+
 if errores.empty?
+  puts "Originales: #{subidos.size} (#{peso / 1_000_000} MB)"
   puts "Reseñas correctas: #{vistos.size}"
   puts "Documentos correctos: #{cantidad['trabajos']} en temas y #{cantidad['materiales']} en apartados"
   puts "Con algún dato a confirmar: #{por_confirmar}"

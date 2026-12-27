@@ -17,7 +17,7 @@ layout: default
   <ul class="lista documentos">
   {% for d in trabajos %}
     <li>
-      {% if d.enlace %}<a class="titulo" href="{{ d.enlace }}">{{ d.titulo | escape }}</a>{% else %}<span class="titulo">{{ d.titulo | escape }}</span>{% endif %}
+      {% include titulo.html d=d %}
       {% include documento.html d=d %}
       <p class="pregunta">{{ d.pregunta | escape }}</p>
     </li>

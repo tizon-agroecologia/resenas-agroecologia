@@ -26,6 +26,7 @@ jobs:
         if: github.event_name != 'pull_request' && !github.event.repository.private
       - uses: actions/jekyll-build-pages@v1
       - uses: actions/upload-pages-artifact@v4
+        if: github.event_name != 'pull_request' && !github.event.repository.private
 
   # Mientras el repositorio sea privado, solo se revisa y se construye.
   publicar:

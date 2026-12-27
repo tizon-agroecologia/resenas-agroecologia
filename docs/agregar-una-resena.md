@@ -13,7 +13,7 @@ Hay una reseña por tema. Reúne todos los trabajos del tema y responde una sola
 
 ## Trabajos originales y licencias
 
-El sitio enlaza a los trabajos y no aloja su PDF. La licencia cambia de un trabajo a otro, así que hay que mirarla en la ficha de cada uno en el repositorio de INTA. Dos casos consultados en diciembre de 2026:
+Los originales de INTA están en `originales/`, con su autoría. La licencia cambia de un trabajo a otro, así que hay que mirarla en la ficha de cada uno en el repositorio de INTA. Dos casos consultados en diciembre de 2026:
 
 - [Experiencias agroecológicas del territorio](https://repositorio.inta.gob.ar/xmlui/handle/20.500.12123/15256): CC BY-NC-SA 2.5, salvo que el ítem indique otra cosa.
 - [Biological corridors...](https://repositoriosdigitales.mincyt.gob.ar/vufind/Record/INTADig_f4a4f3260af48a3999415ae5d9f7f5d8), publicado por Wiley: CC BY-NC-SA 4.0.

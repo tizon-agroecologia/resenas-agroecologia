@@ -15,11 +15,13 @@ Reseñas de los trabajos de agroecología producidos por INTA, de cualquier fech
 
 Cada tema muestra también la lista de sus trabajos, con la pregunta que aborda cada uno. Los boletines, revistas, cartillas y otros materiales están en los [apartados]({{ '/apartados/' | relative_url }}).
 
-Las reseñas no reemplazan a los trabajos originales. Cada afirmación cita el suyo, y al final figura la lista completa, con enlace cuando está en línea.
+Los documentos originales se pueden abrir desde el sitio y conservan su autoría, que figura al lado de cada uno. Las reseñas de los temas son de F. Rodrigo Tizón.
+
+Las reseñas no reemplazan a los trabajos originales. Cada afirmación cita el suyo, y al final figura la lista completa, con enlace cuando está disponible.
 
 ## Dónde está cada cosa
 
-- **GitHub** guarda los textos, organizados por tema, y el historial de cambios.
+- **GitHub** guarda los originales y los textos de las reseñas, organizados por tema, y el historial de cambios.
 - **Este sitio** permite leerlos y encontrarlos.
 - **Zenodo** archiva las versiones publicadas y les asigna un DOI permanente.
 

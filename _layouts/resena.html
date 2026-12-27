@@ -17,9 +17,9 @@ layout: default
   <section class="original" aria-labelledby="t-original">
     <h2 id="t-original">Trabajos reseñados</h2>
     <ul class="lista">
-    {% for o in page.obras %}
+    {% for o in page.obras %}{% assign d = site.data.trabajos | where: "archivo", o.archivo | first %}{% assign destino = o.enlace %}{% if d.original %}{% assign destino = d.original | relative_url %}{% endif %}
       <li id="{{ o.clave }}">
-        {{ o.autores | join: "; " | escape }} ({{ o.anio }}). {% if o.enlace %}<a href="{{ o.enlace | escape }}">{{ o.titulo | escape }}</a>{% else %}<cite>{{ o.titulo | escape }}</cite>{% endif %}.{% if o.publicacion %} {{ o.publicacion | escape }}.{% endif %}{% if o.doi %} <a href="https://doi.org/{{ o.doi }}">https://doi.org/{{ o.doi }}</a>{% endif %}{% if o.licencia %} Licencia: {{ o.licencia | escape }}.{% endif %}
+        {{ o.autores | join: "; " | escape }} ({{ o.anio }}). {% if destino %}<a href="{{ destino | escape }}">{{ o.titulo | escape }}</a>{% else %}<cite>{{ o.titulo | escape }}</cite>{% endif %}.{% if o.publicacion %} {{ o.publicacion | escape }}.{% endif %}{% if o.doi %} <a href="https://doi.org/{{ o.doi }}">https://doi.org/{{ o.doi }}</a>{% endif %}{% if o.licencia %} Licencia: {{ o.licencia | escape }}.{% endif %}
       </li>
     {% endfor %}
     </ul>
