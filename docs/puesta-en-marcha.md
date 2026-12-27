@@ -33,7 +33,7 @@ Para verlo en una computadora: `ruby scripts/capa_ia.rb antes`, `bundle exec jek
 ## 5. Buscadores
 
 - **Bing y otros buscadores.** Después de cada publicación, `scripts/avisar_buscadores.rb` les envía las direcciones con [IndexNow](https://www.indexnow.org/documentation). Usa la clave del archivo `.txt` de la raíz, que no hay que borrar.
-- **Google.** No usa IndexNow. Lee `sitemap.xml`, que se carga una sola vez en Search Console.
+- **Google.** No usa IndexNow. Lee `sitemap.xml`, que se carga una sola vez en Search Console. El archivo `google….html` de la raíz demuestra que el sitio es propio: no hay que borrarlo.
 
 ## Documentación consultada (diciembre de 2026)
 
