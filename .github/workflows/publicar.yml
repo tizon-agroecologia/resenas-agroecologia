@@ -18,6 +18,7 @@ concurrency:
 jobs:
   construir:
     runs-on: ubuntu-latest
+    timeout-minutes: 15 # si la descarga se traba, no frena las publicaciones siguientes
     steps:
       - uses: actions/checkout@v6
       - name: Revisar reseñas y documentos
