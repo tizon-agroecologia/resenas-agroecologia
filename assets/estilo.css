@@ -36,14 +36,15 @@ h2{font-size:1.4rem;margin:2.5rem 0 .75rem}
 .original{padding:.25rem 0 1rem;border-block:1px solid var(--linea)}
 .original h2,.respuesta h2{margin-top:1rem}
 .original p{margin:.3rem 0}
-.original a{overflow-wrap:anywhere}
+.original .lista{font-size:1rem}.original .lista li{padding-bottom:.9rem}
+.original li:target{background:var(--aviso);color:var(--aviso-tinta)}.original li:target a{color:inherit}
 .ficha{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin:1rem 0 1.5rem;font:1rem/1.5 var(--sans)}
 dt{color:var(--suave)}dd{margin:0}
 .temario dt{font-size:1.25rem;margin-top:1.25rem}
 .bloque .temario{margin:0}.bloque .temario dt:first-child{margin-top:0}
 .texto img{max-width:100%;height:auto}
-.texto table{display:block;overflow-x:auto;border-collapse:collapse}
-th,td{text-align:left;padding:.45rem .9rem .45rem 0;border-bottom:1px solid var(--linea)}
+.texto table{font-size:1rem;display:block;overflow-x:auto;border-collapse:collapse}
+th,td{vertical-align:top;text-align:left;padding:.45rem .9rem .45rem 0;border-bottom:1px solid var(--linea)}
 .texto pre{overflow-x:auto}
 .citar{margin-top:3rem;border-top:1px solid var(--linea)}
 .citar h2{margin-top:1.5rem}

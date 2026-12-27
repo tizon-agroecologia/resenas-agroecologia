@@ -2,7 +2,7 @@
 
 Los documentos que se listan sin una página propia están en dos archivos:
 
-- `_data/trabajos.yml`: artículos, libros, actas, presentaciones y pósters de los siete temas. Cada uno lleva la pregunta que respondería su reseña.
+- `_data/trabajos.yml`: artículos, libros, actas, presentaciones y pósters de los siete temas. Cada uno lleva la pregunta que aborda, y se cita en la reseña de su tema.
 - `_data/materiales.yml`: boletines, revistas, cartillas y demás materiales de los apartados.
 
 ## Agregar un documento

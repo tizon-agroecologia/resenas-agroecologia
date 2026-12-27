@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Reseñas
-descripcion: "Todas las reseñas, del artículo más reciente al más antiguo."
+descripcion: "Una reseña por tema. Cada una reúne los trabajos del tema y responde una pregunta."
 ---
 <h1>Reseñas</h1>
 <p class="entrada">{{ page.descripcion }}</p>
-{% assign resenas = site.resenas | sort: "original.anio" | reverse %}
+{% assign resenas = site.resenas | sort: "title" %}
 {% include lista.html resenas=resenas %}

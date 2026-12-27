@@ -8,16 +8,18 @@ autores:                       # quien escribe la RESEÑA
     # orcid: 0000-0000-0000-0000
     # afiliacion: "Institución"
 fecha: 2026-01-01              # publicación de la reseña, AAAA-MM-DD
-temas: [carpeta-del-tema]      # el primero es la carpeta donde está el archivo
+tema: nombre-del-tema          # igual al nombre del archivo, sin .md
 palabras_clave: [una, otra]
-original:                      # el ARTÍCULO de INTA, tal como figura en la fuente
-  titulo: "Título del artículo"
-  autores: ["Apellido, Nombre", "Apellido, Nombre"]
-  anio: 2000
-  publicacion: "Revista, serie o editorial"
-  enlace: "https://repositorio.inta.gob.ar/..."   # borrar la línea si no se encuentra en línea
-  # doi: 10.0000/xxxx
-  # licencia: "CC BY-NC-SA 4.0"   # la que indique la ficha de ese artículo
+obras:                         # TODOS los trabajos del tema, tal como figuran en la fuente
+  - clave: apellido-2000       # nombre corto para citarlo en el texto
+    archivo: nombre-del-pdf.pdf   # el mismo de _data/trabajos.yml
+    autores: ["Apellido, Nombre", "Apellido, Nombre"]
+    anio: 2000
+    titulo: "Título del trabajo"
+    publicacion: "Revista, serie o editorial"
+    enlace: "https://repositorio.inta.gob.ar/..."   # borrar la línea si no se encuentra en línea
+    # doi: 10.0000/xxxx
+    # licencia: "CC BY-NC-SA 4.0"   # la que indique la ficha de ese trabajo
 borrador: true                 # quitar esta línea al publicar: mientras esté, los buscadores no la indexan
 # licencia: "CC BY 4.0"           # licencia de la RESEÑA
 # licencia_url: "https://creativecommons.org/licenses/by/4.0/"
@@ -29,10 +31,16 @@ borrador: true                 # quitar esta línea al publicar: mientras esté,
 #     doi: 10.5281/zenodo.0000001
 ---
 
-## Qué se estudió
+## Qué trabajos reúne el tema
 
-## Cómo se estudió
+Cada afirmación lleva su cita: ([Apellido, 2000](#apellido-2000)).
 
-## Qué se encontró
+## Qué muestran
+
+Un subtítulo por práctica o por aspecto de la pregunta, no por trabajo.
+
+## Qué aporta la investigación-acción participativa
 
 ## Alcance y límites
+
+## Qué falta investigar

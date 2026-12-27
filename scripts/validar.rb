@@ -16,12 +16,16 @@ def ficha(ruta)
 end
 
 temas = Dir["_temas/*.md"].map { |r| File.basename(r, ".md") }
+trabajos = begin
+  Array(YAML.safe_load(File.read("_data/trabajos.yml", encoding: "UTF-8"))).grep(Hash)
+rescue StandardError
+  [] # el error se informa más abajo, al revisar las listas
+end
 vistos = {}
 
-Dir["_resenas/**/*.md"].sort.each do |ruta|
+Dir["_resenas/*.md"].sort.each do |ruta|
   error = ->(m) { errores << "#{ruta}: #{m}" }
   nombre = File.basename(ruta, ".md")
-  carpeta = File.basename(File.dirname(ruta))
   begin
     d = ficha(ruta)
   rescue StandardError => e
@@ -38,16 +42,26 @@ Dir["_resenas/**/*.md"].sort.each do |ruta|
 
   error.("'enfoque' debe ser investigacion o iap") unless %w[investigacion iap].include?(d["enfoque"])
 
-  o = d["original"]
-  if o.is_a?(Hash)
-    %w[titulo].each { |c| error.("falta '#{c}' en 'original'") if o[c].to_s.strip.empty? }
-    error.("'autores' de 'original' debe ser una lista") unless o["autores"].is_a?(Array) && o["autores"].any?
-    error.("'anio' de 'original' debe ser un año, sin comillas") unless o["anio"].is_a?(Integer)
-    error.("'enlace' de 'original' debe empezar con http") unless o["enlace"].nil? || o["enlace"].to_s.start_with?("http")
-  else
-    error.("faltan los datos del artículo en 'original'")
-    o = {}
+  obras = d["obras"]
+  unless obras.is_a?(Array) && obras.any? && obras.all? { |o| o.is_a?(Hash) }
+    error.("falta la lista 'obras' con los trabajos reseñados")
+    obras = []
   end
+  obras.each do |o|
+    %w[clave archivo titulo anio].each { |c| error.("falta '#{c}' en la obra #{o['clave'] || o['titulo']}") if o[c].to_s.strip.empty? }
+    error.("'autores' de #{o['clave']} debe ser una lista") unless o["autores"].is_a?(Array) && o["autores"].any?
+    error.("'enlace' de #{o['clave']} debe empezar con http") unless o["enlace"].nil? || o["enlace"].to_s.start_with?("http")
+  end
+
+  # Cada trabajo del tema tiene que estar en 'obras', y cada obra, citada en el texto.
+  claves = obras.map { |o| o["clave"] }
+  error.("hay claves repetidas en 'obras'") if claves.uniq.size != claves.size
+  citadas = File.read(ruta, encoding: "UTF-8").scan(/\]\(#([a-z0-9-]+)\)/).flatten.uniq
+  (claves - citadas).each { |c| error.("el texto no cita la obra '#{c}'") }
+  (citadas - claves).each { |c| error.("el texto cita '#{c}', que no está en 'obras'") }
+  del_tema = trabajos.select { |t| t["tema"] == d["tema"] }.map { |t| t["archivo"] }
+  (del_tema - obras.map { |o| o["archivo"] }).each { |a| error.("falta en 'obras' el trabajo del tema: #{a}") }
+  (obras.map { |o| o["archivo"] } - del_tema).each { |a| error.("la obra #{a} no figura en el tema en _data/trabajos.yml") }
 
   autores = d["autores"]
   if autores.is_a?(Array) && autores.any?
@@ -60,12 +74,11 @@ Dir["_resenas/**/*.md"].sort.each do |ruta|
     error.("falta 'autores' (solo puede faltar en un borrador)")
   end
 
-  de_la_resena = Array(d["temas"])
-  error.("el primer tema debe ser la carpeta donde está el archivo (#{carpeta})") unless de_la_resena.first == carpeta
-  (de_la_resena - temas).each { |t| error.("el tema '#{t}' no existe en _temas/") }
+  error.("el archivo debe llamarse como su tema (#{d['tema']}.md)") unless d["tema"] == nombre
+  error.("el tema '#{d['tema']}' no existe en _temas/") unless temas.include?(d["tema"])
 
   versiones = Array(d["versiones"])
-  ([d["doi"], o["doi"]] + versiones.map { |v| v["doi"] if v.is_a?(Hash) }).compact.each do |doi|
+  ([d["doi"]] + obras.map { |o| o["doi"] } + versiones.map { |v| v["doi"] if v.is_a?(Hash) }).compact.each do |doi|
     error.("DOI inválido: #{doi} (va sin https://doi.org/)") unless doi.to_s =~ DOI
   end
 
@@ -97,7 +110,6 @@ cantidad = {}
     campos.each { |c| error.("falta '#{c}'") if d[c].to_s.strip.empty? }
     error.("el #{lugar} '#{d[lugar]}' no existe") unless validos.include?(d[lugar])
     error.("'enfoque' debe ser investigacion o iap") if lista == "trabajos" && !%w[investigacion iap].include?(d["enfoque"])
-    error.("la reseña '#{d['resena']}' no existe") if d["resena"] && !vistos[d["resena"]]
     error.("'enlace' debe empezar con http") unless d["enlace"].nil? || d["enlace"].to_s.start_with?("http")
     error.("el archivo ya está en #{archivos[d['archivo']]}") if d["archivo"] && archivos[d["archivo"]]
     archivos[d["archivo"]] = ruta

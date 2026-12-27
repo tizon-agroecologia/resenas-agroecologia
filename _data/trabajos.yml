@@ -1,4 +1,4 @@
-# Trabajos de los siete temas. Los que tienen reseña llevan su nombre en 'resena'. Guía: docs/agregar-un-documento.md
+# Trabajos de los siete temas. La reseña de cada tema los cita en "obras". Guía: docs/agregar-un-documento.md
 - titulo: 'Agroecología en sistemas de gran escala: la experiencia de “San Ignacio” en Bragado'
   autoria: Barbera, Melión, Vaccaro y Zamora
   anio: '2019'
@@ -6,7 +6,6 @@
   tema: transicion-en-sistemas-extensivos
   enfoque: investigacion
   pregunta: ¿Puede un campo mixto de gran escala iniciar una transición agroecológica sin perder margen económico?
-  resena: san-ignacio-bragado
   archivo: inta_bragado_agroecologia_en_sistemas_de_gran_escala_la_experiencia_de_san_ignacio_bragado.pdf
 
 - titulo: Módulo agroecológico de rotación agrícola extensiva en un suelo vertisol de la provincia de Entre Ríos
@@ -288,7 +287,6 @@
   tema: manejo-de-plagas
   enfoque: investigacion
   pregunta: ¿La biosolarización reduce el daño por nematodos en acelga bajo cubierta?
-  resena: biosolarizacion-nematodos-acelga
   archivo: inta_concordia_biosolarizacion_en_acelga_0.pdf
 
 - titulo: Investigación acción participativa. Productores del Parque Agroecológico de Estación Juárez Celman
@@ -298,7 +296,6 @@
   tema: manejo-de-plagas
   enfoque: iap
   pregunta: ¿El purín de suico sirve para manejar el bicho moro en acelga?
-  resena: suico-bicho-moro-acelga
   archivo: informe_parque_agroecologico_juarez_celman.pdf
 
 - titulo: Transición del manejo de plagas convencional hacia el agroecológico en tomate bajo cubierta en Concordia

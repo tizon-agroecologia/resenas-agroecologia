@@ -1,21 +1,19 @@
 ---
 layout: default
 ---
-{% include del-tema.html tema=page.url %}
+{% assign nombre = page.url | remove: "/temas/" | remove: "/" -%}
+{% assign lista = site.resenas | where: "tema", nombre -%}
+{% assign trabajos = site.data.trabajos | where: "tema", nombre -%}
 <h1>{{ page.title | escape }}</h1>
 <p class="entrada">{{ page.descripcion | escape }}</p>
 {{ content }}
-{% if lista.size > 0 %}
 <section class="bloque">
-  <h2>Reseñas</h2>
-  {% include lista.html resenas=lista %}
+  <h2>Reseña del tema</h2>
+  {% if lista.size > 0 %}{% include lista.html resenas=lista %}{% else %}<p>En preparación.</p>{% endif %}
 </section>
-{% endif %}
-{% assign nombre = page.url | remove: "/temas/" | remove: "/" -%}
-{% assign trabajos = site.data.trabajos | where: "tema", nombre | where_exp: "d", "d.resena == nil" -%}
 {% if trabajos.size > 0 %}
 <section class="bloque">
-  <h2>Trabajos sin reseña todavía</h2>
+  <h2>Trabajos del tema</h2>
   <ul class="lista documentos">
   {% for d in trabajos %}
     <li>

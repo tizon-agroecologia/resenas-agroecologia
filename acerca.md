@@ -11,11 +11,11 @@ descripcion: "Qué reúne este sitio y cómo se conservan y citan las reseñas."
 
 ## Qué reúne
 
-Reseñas de artículos de agroecología producidos por INTA, de cualquier fecha y organizadas por tema. Cada reseña responde una pregunta de investigación o de investigación-acción participativa (IAP).
+Reseñas de los trabajos de agroecología producidos por INTA, de cualquier fecha. Hay una por tema, que reúne sus trabajos y responde una pregunta de investigación o de investigación-acción participativa (IAP).
 
-Cada tema muestra también los trabajos que todavía no tienen reseña, con la pregunta propuesta para cada uno. Los boletines, revistas, cartillas y otros materiales están en los [apartados]({{ '/apartados/' | relative_url }}).
+Cada tema muestra también la lista de sus trabajos, con la pregunta que aborda cada uno. Los boletines, revistas, cartillas y otros materiales están en los [apartados]({{ '/apartados/' | relative_url }}).
 
-Las reseñas no reemplazan a los artículos. Cada una enlaza al original, cuya autoría y licencia se indican por separado.
+Las reseñas no reemplazan a los trabajos originales. Cada afirmación cita el suyo, y al final figura la lista completa, con enlace cuando está en línea.
 
 ## Dónde está cada cosa
 
@@ -25,4 +25,4 @@ Las reseñas no reemplazan a los artículos. Cada una enlaza al original, cuya a
 
 ## Cómo citar
 
-Para los resultados, conviene citar el artículo original. Para la lectura que hace la reseña, cada página incluye su cita sugerida.
+Para los resultados, conviene citar el trabajo original. Para la lectura que hace la reseña, cada página incluye su cita sugerida.
