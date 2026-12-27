@@ -8,6 +8,17 @@ descripcion: "Todos los documentos originales, con su texto completo, y el catá
 <p class="entrada">{{ page.descripcion }}</p>
 {% assign documentos = site.data.trabajos | concat: site.data.materiales | sort: "titulo" -%}
 <section class="bloque">
+  <h2>{{ documentos.size }} documentos</h2>
+  <ul class="lista documentos">
+  {% for d in documentos %}
+    <li>
+      {% include titulo.html d=d %}
+      {% include documento.html d=d %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+<section class="bloque">
   <h2>Para usar con IA</h2>
   <div class="texto">
     <p>Cada reseña y cada documento tiene una versión en texto simple (Markdown), que se abre agregando <code>index.md</code> a su dirección.</p>
@@ -18,17 +29,6 @@ descripcion: "Todos los documentos originales, con su texto completo, y el catá
     </ul>
     <p>Las reseñas tienen licencia CC BY 4.0. Los documentos conservan su autoría y sus propias condiciones. El texto de los documentos se extrajo de forma automática; en las páginas escaneadas se usó reconocimiento óptico y puede tener errores.</p>
   </div>
-</section>
-<section class="bloque">
-  <h2>{{ documentos.size }} documentos</h2>
-  <ul class="lista documentos">
-  {% for d in documentos %}
-    <li>
-      {% include titulo.html d=d %}
-      {% include documento.html d=d %}
-    </li>
-  {% endfor %}
-  </ul>
 </section>
 <script type="application/ld+json">
 {

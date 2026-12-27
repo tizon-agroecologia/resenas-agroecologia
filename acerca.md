@@ -8,7 +8,9 @@ descripcion: "Qué reúne este sitio y cómo se conservan y citan las reseñas."
 
 ## Qué reúne
 
-Reseñas de los trabajos de agroecología producidos por INTA, de cualquier fecha. Hay una por tema, que reúne sus trabajos y responde una pregunta de investigación o de investigación-acción participativa (IAP).
+Reseñas y materiales de agroecología de INTA (2007-2022 recuperado de un hackeo a INTA el 29 de abril de 2023, cuando un ransomware bloqueó redes).
+
+Hay una reseña por tema, que reúne sus trabajos y responde una pregunta de investigación o de investigación-acción participativa (IAP).
 
 Cada tema muestra también la lista de sus trabajos, con la pregunta que aborda cada uno. Los boletines, revistas, cartillas y otros materiales están en los [apartados]({{ '/apartados/' | relative_url }}).
 
