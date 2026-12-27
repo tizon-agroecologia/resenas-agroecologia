@@ -42,6 +42,19 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      direccion: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Avisa a Bing y otros buscadores. Si falla, el sitio queda publicado igual.
+  avisar:
+    needs: publicar
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: scripts
+      - run: ruby scripts/avisar_buscadores.rb "${{ needs.publicar.outputs.direccion }}"

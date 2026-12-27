@@ -30,6 +30,11 @@ Al publicar, `scripts/capa_ia.rb` crea una página por documento, una versión e
 
 Para verlo en una computadora: `ruby scripts/capa_ia.rb antes`, `bundle exec jekyll build` y `ruby scripts/capa_ia.rb despues`.
 
+## 5. Buscadores
+
+- **Bing y otros buscadores.** Después de cada publicación, `scripts/avisar_buscadores.rb` les envía las direcciones con [IndexNow](https://www.indexnow.org/documentation). Usa la clave del archivo `.txt` de la raíz, que no hay que borrar.
+- **Google.** No usa IndexNow. Lee `sitemap.xml`, que se carga una sola vez en Search Console.
+
 ## Documentación consultada (diciembre de 2026)
 
 - [Zenodo: reservar un DOI](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi)
