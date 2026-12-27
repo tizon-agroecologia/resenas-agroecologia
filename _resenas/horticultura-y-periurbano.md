@@ -122,7 +122,7 @@ Son catorce trabajos de Córdoba, Buenos Aires, Santa Fe, la Patagonia norte y o
 
 La producción de alimentos cerca de las ciudades retrocede. En Lules (Tucumán), la superficie hortícola bajó de 504 hectáreas en 2002 a 366 en 2017, mientras la urbana creció 58 % ([Tittonell y Giobellina, 2018, libro 1, pp. 369-371](#periurbanos-1-2018)). El suelo vale más como terreno urbano que como quinta, y por eso muchas tierras se abandonan a la espera de un loteo ([Goites y otros, 2020, p. 7](#goites-2020)). En Córdoba, además del crecimiento urbano, avanzó la soja sobre el cinturón verde ([Giobellina y Quinteros, 2015, p. 48](#giobellina-quinteros-2015)).
 
-La horticultura convencional también genera riesgos. En La Plata, el 57 % de la superficie de invernáculos, casi todos hortícolas, estaba a menos de mil metros de zonas urbanas ([Tittonell y Giobellina, 2018, libro 1, pp. 73-74](#periurbanos-1-2018)).
+La horticultura convencional también genera riesgos. En La Plata, el 57 % de la superficie de invernáculos estaba a menos de mil metros de zonas urbanas ([Tittonell y Giobellina, 2018, libro 1, pp. 73-74](#periurbanos-1-2018)).
 
 ## Qué se sabe sobre cómo producir
 
