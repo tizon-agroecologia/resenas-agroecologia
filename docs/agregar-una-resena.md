@@ -22,12 +22,6 @@ CC BY-NC-SA permite compartir con atribución, sin uso comercial y con la misma 
 
 ## DOI propio para una reseña
 
-El DOI de Zenodo es **de la reseña**. Los trabajos conservan el suyo, si tienen, y no hay que volver a subirlos.
+El DOI de Zenodo es **de la reseña**. Los trabajos conservan el suyo, si tienen, y no hay que volver a subirlos. Los pasos y los datos de cada una están en [`zenodo/`](../zenodo/README.md).
 
-1. En Zenodo, crear una carga nueva y pulsar **Get a DOI now!** para reservar el DOI antes de publicar.
-2. Poner ese DOI en el PDF de la reseña, subirlo y completar los datos. Como autores van los de la reseña.
-3. En los trabajos relacionados, agregar el DOI o enlace de cada trabajo con la relación **Reviews** (reseña a).
-4. Publicar. Un registro publicado no se puede borrar libremente, así que conviene revisar todo antes.
-5. Anotar los DOI en el archivo: en `doi:` el que reúne todas las versiones, y en `versiones:` el de cada una.
-
-Para corregir una reseña ya publicada, usar **New version** en el mismo registro. Se crea un DOI para esa versión y el DOI general no cambia.
+Si cambia una reseña antes de publicarla, hay que volver a crear su ficha con `ruby scripts/fichas_zenodo.rb`.

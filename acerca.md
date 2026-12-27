@@ -23,7 +23,7 @@ Las reseñas no reemplazan a los trabajos originales. Cada afirmación cita el s
 
 - **GitHub** guarda los originales y los textos de las reseñas, organizados por tema, y el historial de cambios.
 - **Este sitio** permite leerlos y encontrarlos.
-- **Zenodo** archiva las versiones publicadas y les asigna un DOI permanente.
+- **Zenodo** archiva las reseñas publicadas y asigna un DOI permanente a cada una. Los documentos originales no reciben un DOI nuevo: conservan el suyo, si lo tienen.
 
 ## Cómo citar
 

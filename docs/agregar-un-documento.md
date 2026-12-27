@@ -25,10 +25,11 @@ Copiar un bloque existente del archivo que corresponda, pegarlo donde deba apare
 - `enlace`: opcional. La dirección del documento en el repositorio de INTA. Se usa cuando no hay `original`.
 - `unidad`: opcional. La unidad de INTA (EEA, AER, instituto) o la región.
 - `identificador`: opcional, para el ISBN, ISSN o DOI.
+- `fuente`: opcional. Dónde se publicó por primera vez, por ejemplo la revista o la editorial, y su licencia si la indica.
 
 Mientras falte un dato se escribe `A confirmar`, o el dato seguido de `(a confirmar)`.
 
-El archivo se sube a `originales/`, en la carpeta de su tema o apartado, con nombre en minúsculas y sin tildes ni espacios. GitHub acepta hasta 100 MB por archivo (25 MB desde el navegador) y el sitio completo no puede pasar de 1 GB. No se suben los documentos que editó un tercero ni los que prohíben su reproducción, salvo permiso expreso.
+El archivo se sube a `originales/`, en la carpeta de su tema o apartado, con nombre en minúsculas y sin tildes ni espacios. GitHub acepta hasta 100 MB por archivo (25 MB desde el navegador) y el sitio completo no puede pasar de 1 GB. No se suben los documentos que editó un tercero ni los que prohíben su reproducción, salvo permiso expreso. Rodrigo Tizón confirmó el 27 de diciembre de 2026 que tiene permiso para los trece que estaban en esa situación.
 
 ## Agregar un apartado
 

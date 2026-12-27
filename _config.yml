@@ -5,7 +5,6 @@ lang: es
 timezone: America/Argentina/Buenos_Aires
 
 responsable: ""        # PENDIENTE: nombre de quien edita el repositorio
-doi_coleccion: ""      # DOI de la colección completa en Zenodo (10.5281/zenodo.XXXX)
 
 collections:
   temas:
@@ -27,4 +26,4 @@ defaults:
     values: { layout: apartado }
 
 markdown: kramdown
-exclude: [README.md, originales/README.md, docs, plantillas, scripts, Gemfile, Gemfile.lock, vendor, CITATION.cff, LICENSE]
+exclude: [README.md, originales/README.md, docs, plantillas, scripts, zenodo, Gemfile, Gemfile.lock, vendor, LICENSE]

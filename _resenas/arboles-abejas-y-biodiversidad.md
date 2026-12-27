@@ -27,6 +27,8 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: 2013
     titulo: "Servicios de regulación y prácticas de manejo: aportes para una horticultura de base agroecológica"
     publicacion: "Ecosistemas 22(1), 36-43. INTA, IPAF Región Pampeana"
+    doi: 10.7818/ECOS.2013.22-1.07
+    licencia: "Creative Commons Atribución-NoComercial"
   - clave: tizon-2019
     archivo: agroecologia._sudoeste_bonaerense_2019.pdf
     autores: ["Tizón, F. Rodrigo", "Bonvissuto, Griselda Luz", "Sierra, Juan Francisco", "Milano, Clara", "Peláez, Daniel V.", "Rodríguez, Aylén"]

@@ -15,7 +15,7 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: 2020
     titulo: "Construcción participativa en redes de conocimiento"
     publicacion: "Agrociencia Uruguay, 24. INTA, CIAP, IPAVE, IFRGV y AER Córdoba"
-    enlace: "https://doi.org/10.31285/AGRO.24.342"
+    doi: 10.31285/AGRO.24.342
   - clave: marasas-2012
     archivo: script-tmp-inta_-_el_camino_de_la_transicin_agroecolgica.pdf
     autores: ["Marasas, Mariana (comp.)", "Cap", "De Luca", "Pérez, M.", "Pérez, R."]

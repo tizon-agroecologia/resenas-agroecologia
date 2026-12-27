@@ -449,6 +449,8 @@
   grupo: Visión Rural (EEA Balcarce)
   identificador: ISSN 0328-7009
   archivo: inta_vr_135_nov_dic2020.pdf
+  original: originales/revistas/inta_vr_135_nov_dic2020.pdf
+  peso: 9,2 MB
 
 - titulo: Visión Rural n.º 138, julio-agosto 2021
   autoria: EEA Balcarce
@@ -457,6 +459,8 @@
   grupo: Visión Rural (EEA Balcarce)
   identificador: ISSN 0328-7009
   archivo: inta_visionrural_138.pdf
+  original: originales/revistas/inta_visionrural_138.pdf
+  peso: 12,7 MB
 
 - titulo: Visión Rural n.º 141, marzo-abril 2022
   autoria: EEA Balcarce
@@ -465,6 +469,8 @@
   grupo: Visión Rural (EEA Balcarce)
   identificador: ISSN 0328-7009
   archivo: inta_vision_rural_141-mar-abr2022_sp.pdf
+  original: originales/revistas/inta_vision_rural_141-mar-abr2022_sp.pdf
+  peso: 15,7 MB
 
 - titulo: Cultivos intensivos bajo cubierta, año 1 n.º 1
   autoria: EEA San Pedro
@@ -680,6 +686,9 @@
   grupo: Uso de agroquímicos
   identificador: ISBN 978-84-96023-88-8
   archivo: inta_tecnologia-de-aplicacion-de-agroquimicos.pdf
+  original: originales/cartillas-e-informes/inta_tecnologia-de-aplicacion-de-agroquimicos.pdf
+  peso: 12,5 MB
+  fuente: INTA Alto Valle
 
 - titulo: Equipo para la aplicación de agroquímicos
   autoria: INTA
@@ -861,6 +870,9 @@
   grupo: Información técnica regional
   identificador: ISSN 2346-9498
   archivo: script-tmp-inta_barrow_-_actualizacin_tcnica_en_cultivos_de_cose.pdf
+  original: originales/cartillas-e-informes/script-tmp-inta_barrow_-_actualizacin_tcnica_en_cultivos_de_cose.pdf
+  peso: 4,1 MB
+  fuente: 'Ediciones INTA, Chacra Experimental Integrada Barrow, 2014. ISBN 978-987-521-513-9'
 
 - titulo: Compendio de resúmenes de trabajo publicados 2013-2014
   autoria: Comisión de Publicaciones (recopilación)
