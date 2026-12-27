@@ -1,4 +1,4 @@
-# ¿Cómo se construye y se comparte el conocimiento que necesita la transición agroecológica, y cómo se evalúan sus resultados? (2006-2022)
+# ¿Cómo se construye y se comparte el conocimiento que necesita la transición agroecológica, y cómo se evalúan sus resultados? (2007-2022)
 
 **Todavía es un borrador.** El DOI se puede reservar ahora; publicar, recién cuando esté aprobado.
 
@@ -7,7 +7,7 @@
 | Archivo (Files) | El PDF de la reseña, ya con su DOI |
 | DOI reservado | `10.5281/zenodo.` ______ (elegir **No** y pulsar **Get a DOI now!**) |
 | Tipo (Resource type) | Publication / Other |
-| Título (Title) | ¿Cómo se construye y se comparte el conocimiento que necesita la transición agroecológica, y cómo se evalúan sus resultados? (2006-2022) |
+| Título (Title) | ¿Cómo se construye y se comparte el conocimiento que necesita la transición agroecológica, y cómo se evalúan sus resultados? (2007-2022) |
 | Fecha (Publication date) | El día en que se publica |
 | Licencia (License) | Creative Commons Attribution 4.0 International (CC BY 4.0) |
 | Idioma (Languages) | Spanish |
@@ -21,7 +21,7 @@
 
 Los trabajos coinciden en que ese conocimiento no se transfiere ya hecho: se construye entre productores, técnicos e investigadores, a partir de problemas concretos y en los propios campos. Avanza cuando hay ensayos que se pueden ver, grupos que se sostienen y asesores convencidos. Se frena cuando faltan insumos o control de las normas, y cuando se deja afuera a las mujeres. La evaluación es el punto débil: hay métodos con indicadores probados en varios sistemas, pero pocas experiencias midieron sus efectos en el tiempo.
 
-Reseña temática que reúne 23 trabajos de agroecología vinculados a INTA. Los trabajos reseñados conservan su autoría original y no se incluyen en este registro.
+Reseña temática que reúne 22 trabajos de agroecología vinculados a INTA. Los trabajos reseñados conservan su autoría original y no se incluyen en este registro.
 
 ## Palabras clave (Keywords and subjects)
 
@@ -59,7 +59,6 @@ Relación: **Reviews** (reseña a).
 - Romano, Gabriela; Cittadini, E. (2017, a confirmar). Procesos, actores y conflictos durante la implementación de la Ley de Biocidas y Agroquímicos de Chubut. INTA, EEA Chubut.
 - Romano, Gabriela (2015, a confirmar). El proceso de implementación de la Ley de Agroquímicos de la Provincia del Chubut: avances y retrocesos. Presentación. INTA, EEA Chubut.
 - Fior, Mabel; Guglielmone, Pedro (2017, a confirmar). Abordar la comunicación desde la complejidad. Capítulo de libro, 35-42. INTA, EEA Oliveros.
-- Alemany, Carlos; Sevilla Guzmán, Eduardo (2006, a confirmar). ¿Vuelve la extensión rural? Reflexiones y propuestas agroecológicas. Realidad Económica. INTA Alto Valle.
 - INTA (2014). Sembramos palabras, cosechamos derechos. Encuentro de Comunicación en los Territorios. Ediciones INTA.
 - Carosio, Norma (comp.) (2008, a confirmar). Educación a distancia, tecnología de la información y la comunicación y ruralidad. INTA, PROCADIS.
 - Iselli, Marta (2018). La comunicación del Delta entrerriano. INTA, EEA Concepción del Uruguay.

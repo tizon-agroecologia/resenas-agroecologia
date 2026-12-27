@@ -1,5 +1,5 @@
 ---
-title: "¿Cómo se construye y se comparte el conocimiento que necesita la transición agroecológica, y cómo se evalúan sus resultados? (2006-2022)"
+title: "¿Cómo se construye y se comparte el conocimiento que necesita la transición agroecológica, y cómo se evalúan sus resultados? (2007-2022)"
 enfoque: investigacion
 respuesta: "Los trabajos coinciden en que ese conocimiento no se transfiere ya hecho: se construye entre productores, técnicos e investigadores, a partir de problemas concretos y en los propios campos. Avanza cuando hay ensayos que se pueden ver, grupos que se sostienen y asesores convencidos. Se frena cuando faltan insumos o control de las normas, y cuando se deja afuera a las mujeres. La evaluación es el punto débil: hay métodos con indicadores probados en varios sistemas, pero pocas experiencias midieron sus efectos en el tiempo."
 autores:                       # quien escribe la RESEÑA
@@ -106,12 +106,6 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: "2017, a confirmar"
     titulo: "Abordar la comunicación desde la complejidad"
     publicacion: "Capítulo de libro, 35-42. INTA, EEA Oliveros"
-  - clave: alemany-sevilla-2006
-    archivo: script-tmp-realidad_ec_2006.pdf
-    autores: ["Alemany, Carlos", "Sevilla Guzmán, Eduardo"]
-    anio: "2006, a confirmar"
-    titulo: "¿Vuelve la extensión rural? Reflexiones y propuestas agroecológicas"
-    publicacion: "Realidad Económica. INTA Alto Valle"
   - clave: inta-2014
     archivo: script-tmp-inta-_libro_sembramos_palabras_cosechamos_derechos_we.pdf
     autores: ["INTA"]
@@ -155,20 +149,18 @@ borrador: true
 
 ## Qué trabajos reúne el tema
 
-Son 23 trabajos muy distintos entre sí: libros colectivos, artículos, presentaciones y actas. No todos tratan de agroecología en sentido estricto. Algunos estudian la extensión, la comunicación o las normas, que condicionan cualquier cambio en el campo.
+Son 22 trabajos muy distintos entre sí: libros colectivos, artículos, presentaciones y actas. No todos tratan de agroecología en sentido estricto. Algunos estudian la extensión, la comunicación o las normas, que condicionan cualquier cambio en el campo.
 
 | De qué trata | Trabajos |
 |---|---|
 | Construir conocimiento con productores | [Catullo y otros, 2020](#catullo-2020); [Marasas y otros, 2012](#marasas-2012); [Burkman y otros, 2012](#burkman-2012); [Forlín, 2015](#forlin-2015); [Cañadas, 2019](#canadas-2019) |
 | Aprender en grupo y en el campo | [Lageyre y otros, 2017](#lageyre-2017); [Demateis Llera y Crespo, 2017](#demateis-crespo-2017); [García y otros, 2017](#garcia-2017); [INTA, ProHuerta, 2019](#prohuerta-2019) |
-| Repensar la extensión y la formación | [Alemany y Sevilla Guzmán, 2006](#alemany-sevilla-2006); [Hernández y otros, 2014](#hernandez-2014); [Cittadini y otros, 2010](#cittadini-2010); [Biaggi, 2010](#biaggi-2010); [Carosio, 2008](#carosio-2008) |
+| Repensar la extensión y la formación | [Hernández y otros, 2014](#hernandez-2014); [Cittadini y otros, 2010](#cittadini-2010); [Biaggi, 2010](#biaggi-2010); [Carosio, 2008](#carosio-2008) |
 | Comunicar | [Fior y Guglielmone, 2017](#fior-guglielmone-2017); [Iselli, 2018](#iselli-2018); [INTA, 2014](#inta-2014) |
 | Normas y debate público | [Romano y Cittadini, 2017](#romano-cittadini-2017); [Romano, 2015](#romano-2015); [Coloquio de Mar del Plata, 2013](#coloquio-2013) |
 | Evaluar y diagnosticar | [Issaly y otros, 2022](#issaly-2022); [Iermanó y Marasas, 2007](#iermano-marasas-2007); [Moltoni y Venturelli, 2012](#moltoni-venturelli-2012) |
 
 ## El conocimiento se construye con quienes producen
-
-La extensión convencional llevaba a los productores soluciones pensadas en otro lado. [Alemany y Sevilla Guzmán (2006)](#alemany-sevilla-2006) sostienen que ese modelo terminó en la privatización, y que la historia de las extensiones alternativas en América Latina ofrece una base para otra práctica.
 
 La propuesta que más se repite es el diálogo de saberes. Los temas se acuerdan entre productores, técnicos e investigadores, y se prueban en los campos. El resultado no es una receta para copiar, sino una experiencia que cada comunidad puede recrear según sus recursos ([Marasas y otros, 2012, pp. 19-20](#marasas-2012)). Una presentación de la EEA El Colorado une esa idea con los principios agronómicos: reciclar biomasa, cuidar el suelo, diversificar y fortalecer la organización local ([Forlín, 2015](#forlin-2015)).
 
