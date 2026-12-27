@@ -8,7 +8,7 @@ descripcion: "Qué reúne este sitio y cómo se conservan y citan las reseñas."
 
 ## Qué reúne
 
-Reseñas y materiales de agroecología de INTA (2007-2022 recuperado de un hackeo a INTA el 29 de abril de 2023, cuando un ransomware bloqueó redes).
+Reseñas y materiales de agroecología de INTA (2007-2023 recuperado de un hackeo a INTA el 29 de abril de 2023, cuando un ransomware bloqueó redes).
 
 Hay una reseña por tema, que reúne sus trabajos y responde una pregunta de investigación o de investigación-acción participativa (IAP).
 

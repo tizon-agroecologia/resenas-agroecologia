@@ -1,6 +1,6 @@
 # Datos generales del sitio. Lo que está vacío no se muestra.
 title: "Reseñas en agroecología"      # PROVISORIO: título del sitio
-description: "Reseñas y materiales de agroecología de INTA (2007-2022 recuperado de un hackeo a INTA el 29 de abril de 2023, cuando un ransomware bloqueó redes). Cada reseña responde una pregunta de investigación o de acción participativa."
+description: "Reseñas y materiales de agroecología de INTA (2007-2023 recuperado de un hackeo a INTA el 29 de abril de 2023, cuando un ransomware bloqueó redes). Cada reseña responde una pregunta de investigación o de acción participativa."
 lang: es
 timezone: America/Argentina/Buenos_Aires
 
