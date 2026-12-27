@@ -30,7 +30,7 @@ Dir["_resenas/*.md"].sort.each do |ruta|
   File.write("zenodo/#{nombre}.md", <<~FICHA)
     # #{datos['title']}
 
-    #{datos['borrador'] ? '**Todavía es un borrador.** El DOI se puede reservar ahora; publicar, recién cuando esté aprobado.' : 'Aprobada para publicar.'}
+    #{datos['borrador'] ? '**Todavía es un borrador.** Publicar en Zenodo recién cuando esté aprobada la reseña.' : 'Aprobada para publicar.'}
 
     | Campo en Zenodo | Qué poner |
     |---|---|

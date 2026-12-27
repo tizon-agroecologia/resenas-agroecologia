@@ -1,11 +1,11 @@
 # ¿Cómo vender alimentos agroecológicos a un precio justo y con garantías para quien compra? (2018-2021)
 
-**Todavía es un borrador.** El DOI se puede reservar ahora; publicar, recién cuando esté aprobado.
+**Todavía es un borrador.** Publicar en Zenodo recién cuando esté aprobada la reseña.
 
 | Campo en Zenodo | Qué poner |
 |---|---|
 | Archivo (Files) | El PDF de la reseña, ya con su DOI |
-| DOI reservado | `10.5281/zenodo.` ______ (elegir **No** y pulsar **Get a DOI now!**) |
+| DOI reservado | 10.5281/zenodo.25690461 |
 | Tipo (Resource type) | Publication / Other |
 | Título (Title) | ¿Cómo vender alimentos agroecológicos a un precio justo y con garantías para quien compra? (2018-2021) |
 | Fecha (Publication date) | El día en que se publica |

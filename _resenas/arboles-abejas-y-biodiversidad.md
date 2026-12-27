@@ -59,6 +59,7 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: "2013, a confirmar"
     titulo: "Investigación, desarrollo tecnológico e innovación para la competitividad de la cadena apícola"
     publicacion: "Presentación. INTA, Programa Nacional Apícola"
+doi: 10.5281/zenodo.25690531
 licencia: "CC BY 4.0"
 licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true

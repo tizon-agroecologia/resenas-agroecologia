@@ -94,6 +94,7 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: 2017
     titulo: "Desarrollo web de un semáforo indicador de condiciones climáticas necesarias para una correcta aplicación de agroquímicos"
     publicacion: "Póster. INTA, región del Alto Valle de Río Negro y Neuquén"
+doi: 10.5281/zenodo.25690273
 licencia: "CC BY 4.0"
 licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true

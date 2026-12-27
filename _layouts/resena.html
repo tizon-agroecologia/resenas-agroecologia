@@ -30,7 +30,7 @@ layout: default
     <dl class="ficha">
       <div><dt>Reseña escrita por</dt><dd>{% if page.autores.size == 0 or page.autores == nil %}Pendiente{% endif %}{% for a in page.autores %}{% if a.orcid %}<a href="https://orcid.org/{{ a.orcid }}">{{ a.nombre }} {{ a.apellido }}</a>{% else %}{{ a.nombre }} {{ a.apellido }}{% endif %}{% if a.afiliacion %} ({{ a.afiliacion }}){% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>
       <div><dt>Publicación</dt><dd>{{ page.fecha | date: "%d/%m/%Y" }}</dd></div>
-      <div><dt>DOI de la reseña</dt><dd>{% if page.doi %}<a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>{% else %}Sin asignar{% endif %}</dd></div>
+      <div><dt>DOI de la reseña</dt><dd>{% if page.doi and page.borrador %}{{ page.doi }} (reservado; el enlace funcionará cuando se publique en Zenodo){% elsif page.doi %}<a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>{% else %}Sin asignar{% endif %}</dd></div>
       {% if page.licencia %}<div><dt>Licencia de la reseña</dt><dd>{% if page.licencia_url %}<a href="{{ page.licencia_url }}" rel="license">{{ page.licencia }}</a>{% else %}{{ page.licencia }}{% endif %}</dd></div>{% endif %}
       {% if page.pdf %}<div><dt>Descarga</dt><dd><a href="{{ page.url | append: page.pdf | relative_url }}">PDF de la reseña</a></dd></div>{% endif %}
     </dl>

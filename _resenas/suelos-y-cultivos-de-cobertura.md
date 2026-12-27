@@ -57,6 +57,7 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: 2017
     titulo: "Impacto de agroquímicos sobre la contaminación de suelos y aguas"
     publicacion: "Presentación. INTA, EEA Balcarce"
+doi: 10.5281/zenodo.25690350
 licencia: "CC BY 4.0"
 licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true

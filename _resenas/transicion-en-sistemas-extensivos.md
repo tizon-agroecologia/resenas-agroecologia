@@ -100,6 +100,7 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: "2015, a confirmar"
     titulo: "Relevamiento de prácticas productivas agrícolas en producción orgánica extensiva"
     publicacion: "Póster. INTA, AER Carhué, EEA Bordenave"
+doi: 10.5281/zenodo.25690221
 licencia: "CC BY 4.0"
 licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true

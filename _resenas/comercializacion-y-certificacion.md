@@ -33,6 +33,7 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: 2020
     titulo: "Algodón agroecológico: valor agregado y comercialización"
     publicacion: "INTA, EEA Santiago del Estero"
+doi: 10.5281/zenodo.25690461
 licencia: "CC BY 4.0"
 licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true

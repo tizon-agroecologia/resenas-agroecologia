@@ -48,6 +48,7 @@ obras:                         # los TRABAJOS del tema; 'archivo' es el de _data
     anio: "2017, a confirmar"
     titulo: "Capítulo VI: Aportes de la agroecología para evitar el uso de agroquímicos"
     publicacion: "INTA, EEA AMBA"
+doi: 10.5281/zenodo.25690091
 licencia: "CC BY 4.0"
 licencia_url: "https://creativecommons.org/licenses/by/4.0/"
 borrador: true

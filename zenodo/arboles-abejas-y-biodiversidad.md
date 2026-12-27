@@ -1,11 +1,11 @@
 # ¿Qué aportan los árboles, las abejas y la vegetación nativa a la producción? (2013-2019)
 
-**Todavía es un borrador.** El DOI se puede reservar ahora; publicar, recién cuando esté aprobado.
+**Todavía es un borrador.** Publicar en Zenodo recién cuando esté aprobada la reseña.
 
 | Campo en Zenodo | Qué poner |
 |---|---|
 | Archivo (Files) | El PDF de la reseña, ya con su DOI |
-| DOI reservado | `10.5281/zenodo.` ______ (elegir **No** y pulsar **Get a DOI now!**) |
+| DOI reservado | 10.5281/zenodo.25690531 |
 | Tipo (Resource type) | Publication / Other |
 | Título (Title) | ¿Qué aportan los árboles, las abejas y la vegetación nativa a la producción? (2013-2019) |
 | Fecha (Publication date) | El día en que se publica |
