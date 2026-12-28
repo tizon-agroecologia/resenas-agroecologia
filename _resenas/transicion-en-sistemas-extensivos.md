@@ -5,6 +5,7 @@ respuesta: "En varios casos, sí, aunque no en todos. En Barrow, Bragado y Basav
 autores:                       # quien escribe la RESEÑA
   - nombre: F. Rodrigo
     apellido: Tizón
+    afiliacion: Red de Agroecología INTA (REDAE)
 fecha: 2026-12-27
 tema: transicion-en-sistemas-extensivos
 palabras_clave: [transición agroecológica, sistemas extensivos, margen bruto, cultivos de cobertura, malezas, integración agrícola-ganadera]

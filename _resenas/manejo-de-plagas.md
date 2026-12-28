@@ -5,6 +5,7 @@ respuesta: "En parte. Los trabajos muestran que se pueden reducir mucho las apli
 autores:                       # quien escribe la RESEÑA
   - nombre: F. Rodrigo
     apellido: Tizón
+    afiliacion: Red de Agroecología INTA (REDAE)
 fecha: 2026-12-27
 tema: manejo-de-plagas
 palabras_clave: [manejo integrado de plagas, control biológico, bioinsumos, biosolarización, transición agroecológica, horticultura]

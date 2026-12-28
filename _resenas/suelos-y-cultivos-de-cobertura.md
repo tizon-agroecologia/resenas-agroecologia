@@ -5,6 +5,7 @@ respuesta: "El suelo mejora cuando está cubierto, tiene raíces vivas la mayor 
 autores:                       # quien escribe la RESEÑA
   - nombre: F. Rodrigo
     apellido: Tizón
+    afiliacion: Red de Agroecología INTA (REDAE)
 fecha: 2026-12-27
 tema: suelos-y-cultivos-de-cobertura
 palabras_clave: [suelos, cultivos de cobertura, abonos verdes, materia orgánica, nitrógeno, biología del suelo]

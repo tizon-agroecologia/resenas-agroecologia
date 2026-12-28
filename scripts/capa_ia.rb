@@ -121,7 +121,7 @@ end
 
 def resena_md(nombre, d, cuerpo, base)
   url = "#{base}/resenas/#{nombre}/"
-  autores = d["autores"].map { |a| "#{a['nombre']} #{a['apellido']}" }.join("; ")
+  autores = d["autores"].map { |a| "#{a['nombre']} #{a['apellido']}#{", #{a['afiliacion']}" if a['afiliacion']}" }.join("; ")
   originales = DOCUMENTOS.to_h { |x| [x["archivo"], x] }
   obras = d["obras"].map do |o|
     x = originales[o["archivo"]]
