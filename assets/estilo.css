@@ -50,7 +50,10 @@ th,td{vertical-align:top;text-align:left;padding:.45rem .9rem .45rem 0;border-bo
 .citar h2{margin-top:1.5rem}
 .pie{border-top:1px solid var(--linea);padding:1.25rem 0 2.5rem;font:1rem var(--sans);color:var(--suave)}
 .pie p{margin:.25rem 0}
-@media print{.cabecera,.pie,.saltar{display:none}body{max-width:none;font-size:11pt}}
+.firma{margin:0 0 1.5rem;font-size:.95rem;line-height:1.5}.firma p{margin:.3rem 0}
+@media print{.cabecera,.pie,.saltar{display:none}body{max-width:none;font-size:11pt}
+.resena h1{font-size:14pt;line-height:1.3;max-width:none;text-wrap:wrap}.resena h2{font-size:12pt}.resena h3{font-size:11pt}
+.resena .respuesta p{font-size:11pt}.resena .firma{font-size:10.5pt}.resena .firma p{max-width:none}.resena table,.resena .lista{font-size:10.5pt}}
 h1.documento{font-size:clamp(1.5rem,3.5vw,2.1rem);max-width:34ch}
 h2.pagina{font:1rem var(--sans);color:var(--suave);border-top:1px solid var(--linea);padding-top:.75rem;margin:2rem 0 .5rem}
 .extraido{font-size:1.05rem}.extraido pre{font-size:.8rem;line-height:1.35}

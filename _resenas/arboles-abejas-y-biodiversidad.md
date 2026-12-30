@@ -5,7 +5,7 @@ respuesta: "Aportan sombra, forraje, madera, miel, polinización y refugio para 
 autores:                       # quien escribe la RESEÑA
   - nombre: F. Rodrigo
     apellido: Tizón
-    afiliacion: Red de Agroecología INTA (REDAE)
+    afiliacion: "Red de Agroecología (REDAE) - AER INTA Pigüé - Cátedra de Extensión Rural, Departamento de Agronomía, Universidad Nacional del Sur"
 fecha: 2026-12-27
 tema: arboles-abejas-y-biodiversidad
 palabras_clave: [agroforestería, sistemas silvopastoriles, apicultura, biodiversidad, pastizales, cambio climático]

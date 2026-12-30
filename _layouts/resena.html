@@ -8,6 +8,10 @@ layout: default
     <p class="temas"><a href="{{ ruta | relative_url }}">{{ tema.title | escape }}</a></p>
     <h1>{{ page.title | escape }}</h1>
     <p class="fuente">{% if page.enfoque == "iap" %}Pregunta de investigación-acción participativa (IAP){% else %}Pregunta de investigación{% endif %}</p>
+    <div class="firma">{% assign meses = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," %}{% assign m = page.fecha | date: "%-m" | minus: 1 %}
+      {% for a in page.autores %}<p><strong>{{ a.nombre }} {{ a.apellido }}</strong>{% if a.afiliacion %}<br>{{ a.afiliacion | escape }}{% endif %}</p>{% endfor %}
+      <p>{{ meses[m] | capitalize }} de {{ page.fecha | date: "%Y" }}</p>
+    </div>
   </header>
   <section class="respuesta" aria-labelledby="t-respuesta">
     <h2 id="t-respuesta">Respuesta breve</h2>
@@ -28,7 +32,7 @@ layout: default
   <section class="citar" aria-labelledby="t-citar">
     <h2 id="t-citar">Sobre esta reseña</h2>
     <dl class="ficha">
-      <div><dt>Reseña escrita por</dt><dd>{% if page.autores.size == 0 or page.autores == nil %}Pendiente{% endif %}{% for a in page.autores %}{% if a.orcid %}<a href="https://orcid.org/{{ a.orcid }}">{{ a.nombre }} {{ a.apellido }}</a>{% else %}{{ a.nombre }} {{ a.apellido }}{% endif %}{% if a.afiliacion %} ({{ a.afiliacion }}){% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>
+      <div><dt>Reseña escrita por</dt><dd>{% if page.autores.size == 0 or page.autores == nil %}Pendiente{% endif %}{% for a in page.autores %}{% if a.orcid %}<a href="https://orcid.org/{{ a.orcid }}">{{ a.nombre }} {{ a.apellido }}</a>{% else %}{{ a.nombre }} {{ a.apellido }}{% endif %}{% if a.afiliacion %}. {{ a.afiliacion | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>
       <div><dt>Publicación</dt><dd>{{ page.fecha | date: "%d/%m/%Y" }}</dd></div>
       <div><dt>DOI de la reseña</dt><dd>{% if page.doi and page.doi_reservado %}{{ page.doi }} (reservado; el enlace funcionará cuando se publique en Zenodo){% elsif page.doi %}<a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>{% else %}Sin asignar{% endif %}</dd></div>
       {% if page.licencia %}<div><dt>Licencia de la reseña</dt><dd>{% if page.licencia_url %}<a href="{{ page.licencia_url }}" rel="license">{{ page.licencia }}</a>{% else %}{{ page.licencia }}{% endif %}</dd></div>{% endif %}

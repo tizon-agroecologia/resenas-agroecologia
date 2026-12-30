@@ -5,7 +5,7 @@ respuesta: "Los trabajos muestran un camino común: vender cerca, sin intermedia
 autores:                       # quien escribe la RESEÑA
   - nombre: F. Rodrigo
     apellido: Tizón
-    afiliacion: Red de Agroecología INTA (REDAE)
+    afiliacion: "Red de Agroecología (REDAE) - AER INTA Pigüé - Cátedra de Extensión Rural, Departamento de Agronomía, Universidad Nacional del Sur"
 fecha: 2026-12-27
 tema: comercializacion-y-certificacion
 palabras_clave: [comercialización, circuitos cortos, sistemas participativos de garantía, valor agregado, economía social, agricultura familiar]

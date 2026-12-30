@@ -5,7 +5,7 @@ respuesta: "Los trabajos coinciden en que ese conocimiento no se transfiere ya h
 autores:                       # quien escribe la RESEÑA
   - nombre: F. Rodrigo
     apellido: Tizón
-    afiliacion: Red de Agroecología INTA (REDAE)
+    afiliacion: "Red de Agroecología (REDAE) - AER INTA Pigüé - Cátedra de Extensión Rural, Departamento de Agronomía, Universidad Nacional del Sur"
 fecha: 2026-12-27
 tema: conocimiento-extension-y-evaluacion
 palabras_clave: [investigación-acción participativa, extensión rural, comunicación, indicadores de sustentabilidad, MESMIS, ProHuerta, políticas públicas, género]

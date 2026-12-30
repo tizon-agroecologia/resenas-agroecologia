@@ -5,7 +5,7 @@ respuesta: "Hace falta más que técnica. Un lote de papa en Traslasierra mostr�
 autores:                       # quien escribe la RESEÑA
   - nombre: F. Rodrigo
     apellido: Tizón
-    afiliacion: Red de Agroecología INTA (REDAE)
+    afiliacion: "Red de Agroecología (REDAE) - AER INTA Pigüé - Cátedra de Extensión Rural, Departamento de Agronomía, Universidad Nacional del Sur"
 fecha: 2026-12-27
 tema: horticultura-y-periurbano
 palabras_clave: [horticultura, periurbano, ordenamiento territorial, transición agroecológica, circuitos cortos, participación]
