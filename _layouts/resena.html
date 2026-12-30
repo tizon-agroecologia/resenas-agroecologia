@@ -10,7 +10,7 @@ layout: default
     <p class="fuente">{% if page.enfoque == "iap" %}Pregunta de investigación-acción participativa (IAP){% else %}Pregunta de investigación{% endif %}</p>
     <div class="firma">{% assign meses = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," %}{% assign m = page.fecha | date: "%-m" | minus: 1 %}
       {% for a in page.autores %}<p><strong>{{ a.nombre }} {{ a.apellido }}</strong>{% if a.afiliacion %}<br>{{ a.afiliacion | escape }}{% endif %}</p>{% endfor %}
-      <p>{{ meses[m] | capitalize }} de {{ page.fecha | date: "%Y" }}</p>
+      <p>{{ meses[m] | capitalize }} de {{ page.fecha | date: "%Y" }}{% if site.compilacion %} - {{ site.compilacion | escape }}{% endif %}</p>
     </div>
   </header>
   <section class="respuesta" aria-labelledby="t-respuesta">

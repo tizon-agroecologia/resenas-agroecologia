@@ -29,3 +29,4 @@ defaults:
 
 markdown: kramdown
 exclude: [README.md, textos, originales/README.md, docs, plantillas, scripts, zenodo, Gemfile, Gemfile.lock, vendor, LICENSE]
+compilacion: "Compilación trabajos de Agroecología INTA 2007-2023 perdidos en el hackeo" # va junto a la fecha de cada reseña

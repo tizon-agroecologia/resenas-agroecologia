@@ -15,7 +15,7 @@ Publicada en Zenodo.
 
 ## Autoría (Creators)
 
-- Tizón, F. Rodrigo
+- Tizón, F. Rodrigo. Afiliación: Red de Agroecología (REDAE) - AER INTA Pigüé - Cátedra de Extensión Rural, Departamento de Agronomía, Universidad Nacional del Sur
 
 ## Descripción (Description)
 
